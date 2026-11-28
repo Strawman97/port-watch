@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:30:49+00:00",
+ "generated": "2026-11-28T23:39:48+00:00",
  "projects": [
   {
    "ai": false,
@@ -1494,6 +1494,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-28",
+   "d": "Unofficial PC port of the Xbox 360 version of Army of Two: The 40th Day (2010). Online co-op supported.",
+   "g": "Army of Two: The 40th Day",
+   "id": "db:openportroid/the40thdayrecomp",
+   "k": "openportroid/the40thdayrecomp",
+   "lc": "2026-11-28T17:28:30Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "The40thDayRecomp",
+   "pre": false,
+   "rel": "1.0.1-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "Another Vibecoded PC Port of Army of Two: The Devil's Cartel, with some ideas that hopefully make the game a bit better as a solo player, giving you the option to play as Bravo and Customizing your Partner. Still not perfect, but I am trying. Demo and DLC Goodies are already included on the disk, no need for DLC files.",
    "g": "Army of Two: The Devil's Cartel",
@@ -1912,6 +1929,24 @@
    "pr": "TooieRecomp",
    "pre": true,
    "rel": "v0.1.0-p08",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-21",
+   "d": "Static recompilation of Barbie Horse Adventures: Wild Horse Rescue (original Xbox, 2003) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
+   "g": "Barbie Horse Adventures: Wild Horse Rescue",
+   "id": "db:qilin1066/barbiewildhorserescue--qilinrecomp",
+   "k": "qilin1066/barbiewildhorserescue--qilinrecomp",
+   "lc": "2026-11-28T15:05:57Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "BarbieWildHorseRescue--QilinRecomp",
+   "pre": false,
+   "rel": "v0.17.0",
    "t": "Recompilation"
   },
   {
@@ -7509,6 +7544,33 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-28",
+   "d": "Dragon Ball Z: The Legacy of Goku, The Legacy of Goku II and Buu's Fury on PC from one launcher, as static recompilations with enhanced audio, HQx upscaling, widescreen, save states, rewind and controller support. Bring your own ROMs and BIOS.",
+   "g": "Dragon Ball Z: The Legacy of Goku",
+   "games": [
+    {
+     "platform": "GBA",
+     "title": "Dragon Ball Z: The Legacy of Goku II"
+    },
+    {
+     "platform": "GBA",
+     "title": "Dragon Ball Z: Buu's Fury"
+    }
+   ],
+   "id": "db:devall96/hyperbolic",
+   "k": "devall96/hyperbolic",
+   "lc": "2026-11-28T19:21:23Z",
+   "p": "GBA",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Hyperbolic",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-19",
    "d": "Dragon Ball Z: The Legacy of Goku I - Android native recompilation for AYN Thor dual screen",
@@ -10289,6 +10351,21 @@
   },
   {
    "ai": false,
+   "at": "2026-11-28",
+   "d": "Native Nintendo Switch port of Gears of War (Xbox 360, TU5): statically recompiled, drawn with deko3d. Bring your own copy of the game",
+   "g": "Gears of War",
+   "id": "db:stevensnd/gears-nx",
+   "k": "stevensnd/gears-nx",
+   "lc": "2026-11-28T18:18:45Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "Gears-NX",
+   "pre": false,
+   "rel": "1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-10",
    "d": "Gears of War 2 PC recompilation (XenonRecomp) with HD texture pack support. WIP",
    "g": "Gears of War 2",
@@ -12727,6 +12804,23 @@
     "macOS"
    ],
    "pr": "hpcos-xbox-port",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-28",
+   "d": "Harry Potter and the Deathly Hallows – Part 1 (Xbox 360) as a native macOS app for Apple Silicon: static recompilation, installer builds it from your own disc",
+   "g": "Harry Potter and the Deathly Hallows: Part 1",
+   "id": "db:sanyokkua/hp7-dh-part1-x360-port",
+   "k": "sanyokkua/hp7-dh-part1-x360-port",
+   "lc": "2026-11-28T13:26:52Z",
+   "p": "Xbox 360",
+   "po": [
+    "macOS"
+   ],
+   "pr": "hp7-dh-part1-x360-port",
    "pre": false,
    "rel": "v0.1.0",
    "t": "Recompilation"
@@ -16619,6 +16713,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-28",
+   "d": "Purist, standalone native 64-bit PC port of The Legend of Zelda: Twilight Princess HD (Wii U) — zero GameCube ISO required. Built on TwilitRealm/Dusklight.",
+   "g": "The Legend of Zelda: Twilight Princess HD",
+   "id": "db:universalquacks/twilighteclipse",
+   "k": "universalquacks/twilighteclipse",
+   "lc": "2026-11-28T19:42:40Z",
+   "p": "Wii U",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "TwilightEclipse",
+   "pre": false,
+   "rel": "v1.0-win64",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-10-18",
    "d": "A native Windows port of Legendary Wings with revamped artwork and faithful gameplay. Requires your own compatible NES ROM; no ROM or extracted ROM assets included.",
@@ -17689,6 +17801,25 @@
   },
   {
    "ai": false,
+   "at": "2026-11-27",
+   "d": "",
+   "g": "Mario Kart: Double Dash!!",
+   "id": "db:qilin1066/mariokartdd--qilinrecomp",
+   "k": "qilin1066/mariokartdd--qilinrecomp",
+   "lc": "2026-11-28T15:13:47Z",
+   "p": "GameCube",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "MarioKartDD--QilinRecomp",
+   "pre": false,
+   "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "Rust-based build script to convert user-provided MKDS rom to native PC port.",
    "g": "Mario Kart DS",
@@ -17867,6 +17998,23 @@
    "pr": "Party9Recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-28",
+   "d": "",
+   "g": "Mario Party Superstars",
+   "id": "db:buguinha0202/marioparty-recomp",
+   "k": "buguinha0202/marioparty-recomp",
+   "lc": "2026-11-28T14:38:44Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "marioparty-recomp",
+   "pre": true,
+   "rel": "v0.1.0-alpha.4",
    "t": "Recompilation"
   },
   {
@@ -19070,6 +19218,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-21",
+   "d": "Static recompilation of Metropolis Street Racer (Dreamcast, 2000) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
+   "g": "Metropolis Street Racer",
+   "id": "db:qilin1066/metropolisstreetracer--qilinrecomp",
+   "k": "qilin1066/metropolisstreetracer--qilinrecomp",
+   "lc": "2026-11-28T15:11:52Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MetropolisStreetRacer--QilinRecomp",
+   "pre": false,
+   "rel": "v0.10.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-23",
    "d": "Moon Dancer - a from-scratch native runtime for Michael Jackson's Moonwalker (Sega System 18, 1990): FD1094 static recompilation, true widescreen, 3-player gamepad support, and a launcher with a generated synthwave soundtrack. Bring your own ROM.",
    "g": "Michael Jackson's Moonwalker",
@@ -20254,6 +20420,21 @@
    "pr": "MVP05-Plus",
    "pre": false,
    "rel": "beta-1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-28",
+   "d": "MVP Baseball 2005 (Xbox) on the Nintendo Switch: statically recompiled from the original Xbox executable, no emulator.",
+   "g": "MVP Baseball 2005",
+   "id": "db:xsaja/mvpbaseball05-nx",
+   "k": "xsaja/mvpbaseball05-nx",
+   "lc": "2026-10-28T00:58:17Z",
+   "p": "Xbox (original)",
+   "po": [],
+   "pr": "mvpbaseball05-nx",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -22835,6 +23016,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-28",
+   "d": "Native PC port of Pokemon Battle Revolution (Wii) by static recompilation - bring your own disc",
+   "g": "Pokémon Battle Revolution",
+   "id": "db:wk0t/pbr-pc-port",
+   "k": "wk0t/pbr-pc-port",
+   "lc": "2026-11-28T15:19:38Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pbr-pc-port",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-23",
    "d": "Decompiled Nintendo DS games rebuilt as native apps. Bring your own ROM.",
    "g": "Pokemon Black, White, Black 2, White 2, Platinum, HeartGold and SoulSilver",
@@ -25240,6 +25438,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-19",
+   "d": "Static recompilation of Beat the Beat: Rhythm Paradise (Wii, 2012, PAL) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
+   "g": "Rhythm Heaven Fever",
+   "id": "db:qilin1066/rhythmheavenfever--qilinrecomp",
+   "k": "qilin1066/rhythmheavenfever--qilinrecomp",
+   "lc": "2026-11-28T15:10:15Z",
+   "p": "Wii",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "RhythmHeavenFever--QilinRecomp",
+   "pre": false,
+   "rel": "v0.18.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-11",
    "d": "Native PC port of Ridge Racer Type 4 (PS1), built on the matching decompilation and PsyZ",
    "g": "Ridge Racer Type 4",
@@ -25859,6 +26075,23 @@
     "Windows"
    ],
    "pr": "Samurai-Shodown-Recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-28",
+   "d": "Samurai Shodown 64 (SNK, 1997, Hyper Neo Geo 64) rebuilt for Windows: a static recompilation with widescreen, enhanced 3D and online play. Bring your own ROMs.",
+   "g": "Samurai Shodown 64",
+   "id": "db:quietclubgames/resho64",
+   "k": "quietclubgames/resho64",
+   "lc": "2026-11-28T16:13:28Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ReSho64",
    "pre": false,
    "rel": "v0.1.0",
    "t": "Recompilation"
@@ -26662,6 +26895,23 @@
    "pr": "Izanagi",
    "pre": true,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-28",
+   "d": "Native PC port of Shining Force Neo (PS2) built with PS2Recomp. No game files included: bring your own disc.",
+   "g": "Shining Force Neo",
+   "id": "db:anyelou/shiningforceneo-recomp",
+   "k": "anyelou/shiningforceneo-recomp",
+   "lc": "2026-11-28T15:59:19Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ShiningForceNeo-Recomp",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -27948,6 +28198,23 @@
   },
   {
    "ai": true,
+   "at": "2026-11-28",
+   "d": "",
+   "g": "Sonic Heroes",
+   "id": "db:projectarchangelrecomped/recompheroes",
+   "k": "projectarchangelrecomped/recompheroes",
+   "lc": "2026-11-28T19:44:40Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "RecompHeroes",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
    "at": "2026-10-13",
    "d": "A reimplementation of Sonic R for multiple platforms.",
    "g": "Sonic R",
@@ -28750,7 +29017,7 @@
    ],
    "pr": "Spyro-Recomp-Trilogy",
    "pre": false,
-   "rel": "v0.6.1",
+   "rel": "v0.6.2",
    "t": "Recompilation"
   },
   {
@@ -30338,6 +30605,26 @@
    "pr": "SuperMonacoDuo-Remix_Recomp",
    "pre": false,
    "rel": "v0.60.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-19",
+   "d": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM.",
+   "g": "Super Monkey Ball Jr.",
+   "id": "db:gusdslara/supermonkeyballjr-recomp",
+   "k": "gusdslara/supermonkeyballjr-recomp",
+   "lc": "2026-11-28T10:49:23Z",
+   "p": "GBA",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows",
+    "Android"
+   ],
+   "pr": "supermonkeyballjr-recomp",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -32378,7 +32665,7 @@
    ],
    "pr": "ToyCommander--QilinRecomp",
    "pre": false,
-   "rel": "toycommander-v0.16.0",
+   "rel": "toycommander-v0.16.1",
    "t": "Recompilation"
   },
   {
@@ -32616,6 +32903,23 @@
    "pr": "Project-Blue-Moon",
    "pre": false,
    "rel": "v0.1.0-alpha",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-28",
+   "d": "Unofficial Windows port of Tuffy the Corgi and the Tower of Bones (PlayStation Mobile). Bring your own copy of the game.",
+   "g": "Tuffy the Corgi and the Tower of Bones",
+   "id": "db:ilariodeangelis77/tuffyrecomp",
+   "k": "ilariodeangelis77/tuffyrecomp",
+   "lc": "2026-11-28T18:20:51Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "TuffyRecomp",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -33338,6 +33642,24 @@
    "pr": "Virtua-NBA---Recompilation",
    "pre": false,
    "rel": "2026.11.07",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-28",
+   "d": "Native windows(x64), Linux, Android version of Virtua Racing arcade version with some additions.",
+   "g": "Virtua Racing",
+   "id": "db:kazuyette/vr-recomped",
+   "k": "kazuyette/vr-recomped",
+   "lc": "2026-11-28T13:13:30Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "vr-recomped",
+   "pre": true,
+   "rel": "v1.4.4",
    "t": "Recompilation"
   },
   {
