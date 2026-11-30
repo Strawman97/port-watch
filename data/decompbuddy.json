@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:17:14+00:00",
+ "generated": "2026-11-30T22:30:25+00:00",
  "projects": [
   {
    "ai": false,
@@ -2200,7 +2200,7 @@
    ],
    "pr": "Battlefield-Recompilation-Project",
    "pre": false,
-   "rel": "v0.4.1",
+   "rel": "v0.4.2",
    "t": "Recompilation"
   },
   {
@@ -5370,6 +5370,23 @@
   },
   {
    "ai": true,
+   "at": "2026-11-30",
+   "d": "SkyRoad: Crimson Skies: High Road to Revenge statically recompiled for PC. No emulator; bring your own Xbox disc. Unofficial fan project.",
+   "g": "Crimson Skies: High Road to Revenge",
+   "id": "db:shagg88/skyroad",
+   "k": "shagg88/skyroad",
+   "lc": "2026-11-30T11:09:25Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SkyRoad",
+   "pre": false,
+   "rel": "v0.5.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Croc 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
    "g": "Croc 2",
@@ -7756,6 +7773,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-12",
+   "d": "Dragon Ball Z: Burst Limit Recompiled - native ANDROID port ReXGlue static recompilation",
+   "g": "Dragon Ball Z: Burst Limit",
+   "id": "db:dfdx047/dragon-burst",
+   "k": "dfdx047/dragon-burst",
+   "lc": "2026-10-17T19:13:14Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "Dragon-Burst",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-18",
    "d": "Native PC (Windows x64) port of DBZ Extreme Butoden. All-in-one installer: just bring your own .3ds.",
    "g": "Dragon Ball Z: Extreme Butoden",
@@ -8184,6 +8218,23 @@
    "pr": "ducktales-recompiled",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-18",
+   "d": "Duke Nukem Advance (GBA) static recompilation for PC with modern options; online play planned",
+   "g": "Duke Nukem Advance",
+   "id": "db:slickamogus/dukeadvance-onlinerecomp",
+   "k": "slickamogus/dukeadvance-onlinerecomp",
+   "lc": "2026-11-30T09:06:11Z",
+   "p": "GBA",
+   "po": [
+    "Windows"
+   ],
+   "pr": "DukeAdvance-OnlineRecomp",
+   "pre": true,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -8682,6 +8733,25 @@
   },
   {
    "ai": false,
+   "at": "2026-11-30",
+   "d": "Native recompilation of Elevator Action Returns (Taito F3), built on the Taitof3Decomp decompilation",
+   "g": "Elevator Action Returns",
+   "id": "db:danimanx/projectreddoor",
+   "k": "danimanx/projectreddoor",
+   "lc": "2026-11-30T12:14:20Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "ProjectRedDoor",
+   "pre": false,
+   "rel": "0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-05",
    "d": "Elite Beat Ouendan: Music LIVES - Elite Beat Agents and both Osu! Tatakae! Ouendan games, recompiled from the DS to run natively on Windows. Bring your own cartridge dumps.",
    "g": "Elite Beat Agents",
@@ -9057,6 +9127,23 @@
    "pr": "Fable-2-Recomp-macOS",
    "pre": true,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-29",
+   "d": "Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game.",
+   "g": "Fable II",
+   "id": "db:hardsilinder/fabledroid",
+   "k": "hardsilinder/fabledroid",
+   "lc": "2026-10-29T17:46:39Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "FableDroid",
+   "pre": false,
+   "rel": "v0.6.0-beta",
    "t": "Recompilation"
   },
   {
@@ -9960,23 +10047,6 @@
    "pr": "ObeliskChamber",
    "pre": true,
    "rel": "v0.2.4t",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-11-10",
-   "d": "Native Windows recompilation of Fire Emblem: Fortune's Weave: play from your own dump with no emulator, with save editing, mods, cheats and an in-game menu. AI-assisted development.",
-   "g": "Fire Emblem: Fortune's Weave",
-   "id": "db:xiondigital/emblemweave",
-   "k": "xiondigital/emblemweave",
-   "lc": "2026-11-10T17:30:53Z",
-   "p": "Switch 2",
-   "po": [
-    "Windows"
-   ],
-   "pr": "EmblemWeave",
-   "pre": false,
-   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -11374,6 +11444,25 @@
    "pr": "GoldenEye-Recomp-SteamDeck",
    "pre": false,
    "rel": "V1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-30",
+   "d": "GoldenEye 007 with online play: deathmatch and co-op campaign across PC and Mac, with its own launcher, match server and installers. Built on the GoldenEye 007 PC port.",
+   "g": "GoldenEye 007",
+   "id": "db:joshspeakman/goldeneye-uplink",
+   "k": "joshspeakman/goldeneye-uplink",
+   "lc": "2026-11-30T05:38:20Z",
+   "p": "N64",
+   "po": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "pr": "goldeneye-uplink",
+   "pre": false,
+   "rel": "uplink-2026-11-30",
    "t": "Recompilation"
   },
   {
@@ -12942,6 +13031,23 @@
     "Windows"
    ],
    "pr": "halo2-recomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-10",
+   "d": "Port no oficial de Halo 3 (Xbox 360) a Android por recompilación estática",
+   "g": "Halo 3",
+   "id": "db:jauidev/halo3recomp",
+   "k": "jauidev/halo3recomp",
+   "lc": "2026-11-10T18:45:44Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "halo3recomp",
    "pre": false,
    "rel": "v1.0.0",
    "t": "Recompilation"
@@ -16285,7 +16391,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-20",
    "d": "Reverse-engineering Legend of Legaia (PSX, 1999): Ghidra-traced format documentation, Rust extractors for every asset on the disc, and an engine reimplementation targeting wgpu/SDL3 with optional WASM.  BYO-disc model, no assets distributed.",
    "g": "Legend of Legaia",
@@ -16927,24 +17033,6 @@
    "pre": false,
    "rel": "",
    "t": "Reimplementation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-17",
-   "d": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
-   "g": "The Legend of Zelda: Phantom Hourglass",
-   "id": "db:dguillot-gh/phantom-hourglass-recomp",
-   "k": "dguillot-gh/phantom-hourglass-recomp",
-   "lc": "2026-11-25T22:00:43Z",
-   "p": "DS",
-   "po": [
-    "Android",
-    "Windows"
-   ],
-   "pr": "phantom-hourglass-recomp",
-   "pre": false,
-   "rel": "v0.1.1",
-   "t": "Recompilation"
   },
   {
    "ai": false,
@@ -19007,6 +19095,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-25",
+   "d": "This is a port for the 2019 MediEvil Remake. The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, and more.",
+   "g": "MediEvil",
+   "id": "db:beveltipdrip/medievil_2019_pc_port",
+   "k": "beveltipdrip/medievil_2019_pc_port",
+   "lc": "2026-11-15T09:45:32Z",
+   "p": "PS4",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "medievil_2019_pc_port",
+   "pre": false,
+   "rel": "v2.4.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-11",
    "d": "Mega Man NES native recompilation with optional character and co-op enhancements",
    "g": "Mega Man",
@@ -19502,26 +19608,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-11-29",
-   "d": "Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring your own discs.",
-   "g": "Metal Gear Solid: The Twin Snakes",
-   "id": "db:gminustwo/mgs-snakes",
-   "k": "gminustwo/mgs-snakes",
-   "lc": "2026-11-29T08:22:00Z",
-   "p": "GameCube",
-   "po": [
-    "Linux",
-    "Windows",
-    "macOS",
-    "Android"
-   ],
-   "pr": "mgs-snakes",
-   "pre": false,
-   "rel": "v1.0.0",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Metal Gear Solid - VR Missions (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -19678,26 +19764,6 @@
    "pr": "MetroidFusionRecomp",
    "pre": true,
    "rel": "v0.1.0-preview",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-24",
-   "d": "Metroid: Other M (Wii) statically recompiled to run natively on PC and Steam Deck. Bring your own disc image.",
-   "g": "Metroid: Other M",
-   "id": "db:gminustwo/otherm-recomp",
-   "k": "gminustwo/otherm-recomp",
-   "lc": "2026-11-25T16:59:50Z",
-   "p": "Wii",
-   "po": [
-    "Windows",
-    "Linux",
-    "Android",
-    "macOS"
-   ],
-   "pr": "otherm-recomp",
-   "pre": false,
-   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -20544,6 +20610,23 @@
    "pr": "3u-native",
    "pre": false,
    "rel": "v1.0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-09",
+   "d": "Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game.",
+   "g": "Monster Hunter 4 Ultimate",
+   "id": "db:khorne-hub/4u-native",
+   "k": "khorne-hub/4u-native",
+   "lc": "2026-11-09T02:30:09Z",
+   "p": "3DS",
+   "po": [
+    "Android"
+   ],
+   "pr": "4u-native",
+   "pre": false,
+   "rel": "v0.1.8",
    "t": "Recompilation"
   },
   {
@@ -23583,6 +23666,23 @@
    "t": "Decompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Static recompilation of Pikmin 4 to native x86-64 with a Vulkan renderer",
+   "g": "Pikmin 4",
+   "id": "db:thedemandingninja/pluckomp",
+   "k": "thedemandingninja/pluckomp",
+   "lc": "2026-11-30T04:38:53Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Pluckomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-17",
    "d": "Static recompilation of Pirates of the Caribbean: At World's End (Xbox 360) to Windows x64 with ReXGlue.",
@@ -23836,23 +23936,6 @@
    "pr": "suiCune",
    "pre": false,
    "rel": "",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-19",
-   "d": "Pokemon Emerald ported to multiple platforms",
-   "g": "Pokemon Emerald",
-   "id": "db:goldoire/pokeemerald-dualscreen",
-   "k": "goldoire/pokeemerald-dualscreen",
-   "lc": "2026-10-13T06:09:42Z",
-   "p": "GBA",
-   "po": [
-    "Android"
-   ],
-   "pr": "pokeemerald-dualscreen",
-   "pre": false,
-   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -24711,6 +24794,23 @@
    "pr": "pes2013-recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-10-27",
+   "d": "",
+   "g": "Pro Evolution Soccer 2017",
+   "id": "db:dzakyraf/pes2017-recomp",
+   "k": "dzakyraf/pes2017-recomp",
+   "lc": "2026-10-24T19:01:59Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "pes2017-recomp",
+   "pre": false,
+   "rel": "0.1.1",
    "t": "Recompilation"
   },
   {
@@ -25914,25 +26014,6 @@
   },
   {
    "ai": false,
-   "at": "2026-11-10",
-   "d": "native port of Resident Evil Code Veronica X decompilation",
-   "g": "Resident Evil Code: Veronica X",
-   "id": "db:patt92/recvx-native",
-   "k": "patt92/recvx-native",
-   "lc": "2026-11-07T17:54:28Z",
-   "p": "PS2",
-   "po": [
-    "Windows",
-    "Android",
-    "Linux"
-   ],
-   "pr": "recvx-native",
-   "pre": true,
-   "rel": "build-0.7.250",
-   "t": "Decompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-26",
    "d": "Resident Evil Code: Veronica X decomp - native Windows PC port (requires your own disc)",
    "g": "Resident Evil Code: Veronica X",
@@ -26197,6 +26278,23 @@
    "pr": "RidgeRacer7--QilinRecomp",
    "pre": false,
    "rel": "v0.14.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Recompilação estática do Ridge Racer Slipstream (iOS) para Windows x64. Sem arquivos do jogo.",
+   "g": "Ridge Racer Slipstream",
+   "id": "db:defaultdotcfg/sliprecompiled",
+   "k": "defaultdotcfg/sliprecompiled",
+   "lc": "2026-11-30T05:52:19Z",
+   "p": "Mobile",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SlipRecompiled",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -28270,6 +28368,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-30",
+   "d": "The Sims 2 Castway PC-Port(PS2)",
+   "g": "The Sims 2: Castaway",
+   "id": "db:supertimmothy/sims2castway-pc-port",
+   "k": "supertimmothy/sims2castway-pc-port",
+   "lc": "2026-11-30T08:04:46Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Sims2Castway-PC-Port",
+   "pre": true,
+   "rel": "v0.2.9-1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-20",
    "d": "An unofficial native PC port of the original Xbox release of The Sims: Bustin' Out (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. Windows uses Direct3D 12 and XAudio2; Linux is a native Vulkan and SDL3 build, no Wine. No game code or assets: bring your own disc.",
    "g": "The Sims: Bustin' Out",
@@ -29185,6 +29300,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-30",
+   "d": "Sonic the Fighters (Xbox 360 XBLA) static PowerPC-to-C++ recompilation for Windows/Linux PC and Android (arm64-v8a + Vulkan) with custom launchers, widescreen, and optimizations.",
+   "g": "Sonic the Fighters",
+   "id": "db:zinexda/sonic-the-fighters-recomp",
+   "k": "zinexda/sonic-the-fighters-recomp",
+   "lc": "2026-11-30T08:45:50Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows",
+    "Android"
+   ],
+   "pr": "sonic-the-fighters-recomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-05",
    "d": "A modification of the 2013 mobile port, based on the 2021 decompilation",
    "g": "Sonic the Hedgehog",
@@ -29900,7 +30033,7 @@
    ],
    "pr": "Spyro-Recomp-Trilogy",
    "pre": false,
-   "rel": "v0.7.1",
+   "rel": "v0.8.1",
    "t": "Recompilation"
   },
   {
@@ -30879,6 +31012,26 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Super Mario 3D World + Bowser's Fury, statically recompiled for Windows and Linux (Steam Deck). Bring your own game files.",
+   "g": "Super Mario 3D World + Bowser's Fury",
+   "id": "db:gminustwo/3dnew-world",
+   "k": "gminustwo/3dnew-world",
+   "lc": "2026-11-30T07:59:57Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "Android"
+   ],
+   "pr": "3dnew-world",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-18",
    "d": "Native standalone SM64 Co-Op DX VR port for Meta Quest, with motion controls and physical climbing.",
@@ -31133,6 +31286,23 @@
    "pr": "mushroomrecompiled",
    "pre": true,
    "rel": "v1.4.0-exp",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Static recompiler that turns Super Mario Bros. 3 (NES) 6502 code into a native Windows program. Tools only - no ROM included.",
+   "g": "Super Mario Bros. 3",
+   "id": "db:rafaeldcromao-lab/smb3-native-recomp",
+   "k": "rafaeldcromao-lab/smb3-native-recomp",
+   "lc": "2026-11-30T08:50:28Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "smb3-native-recomp",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -31448,6 +31618,23 @@
    "pr": "arkos-sms",
    "pre": false,
    "rel": "v0.1.0-rg351p",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-12",
+   "d": "Super Mario Sunshine native port for Android (ARM64, OpenGLES 3.0) with on-screen touch controls",
+   "g": "Super Mario Sunshine",
+   "id": "db:jbcgames/sms-android",
+   "k": "jbcgames/sms-android",
+   "lc": "2026-10-07T05:34:36Z",
+   "p": "GameCube",
+   "po": [
+    "Android"
+   ],
+   "pr": "sms-android",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -34150,6 +34337,33 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-02",
+   "d": "Unofficial native Windows port of Uncharted: The Nathan Drake Collection (PS4). UC3 at 60 FPS, UC2 playable, UC1 experimental. No game files included.",
+   "g": "Uncharted: Drake's Fortune",
+   "games": [
+    {
+     "platform": "PS4",
+     "title": "Uncharted 2: Among Thieves"
+    },
+    {
+     "platform": "PS4",
+     "title": "Uncharted 3: Drake's Deception"
+    }
+   ],
+   "id": "db:zorde23/uncharted_collection_pc",
+   "k": "zorde23/uncharted_collection_pc",
+   "lc": "2026-10-30T20:22:24Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Uncharted_Collection_PC",
+   "pre": false,
+   "rel": "v0.3.9",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-22",
    "d": "Uncharted: Golden Abyss PC port. Unofficial native Windows port of the PS Vita game, recompiled from your own copy: no game files included.",
@@ -34164,6 +34378,40 @@
    "pr": "abyssport",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-10-17",
+   "d": "Uncharted: The Nathan Drake Collection PC port (no game files)",
+   "g": "Uncharted: The Nathan Drake Collection",
+   "id": "db:bc160201983/uncharted-the-nathan-drake-collection-pc-port",
+   "k": "bc160201983/uncharted-the-nathan-drake-collection-pc-port",
+   "lc": "2026-10-16T16:57:43Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Uncharted-The-Nathan-Drake-Collection-PC-port",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-10",
+   "d": "Uncharted: The Nathan Drake Collection (PS4) on Android with Adreno GPUs: uncharted_pc on FEXCore and Turnip. No game files included.",
+   "g": "Uncharted: The Nathan Drake Collection",
+   "id": "db:revvv991/uncharted-android",
+   "k": "revvv991/uncharted-android",
+   "lc": "2026-11-09T22:21:07Z",
+   "p": "PS4",
+   "po": [
+    "Android"
+   ],
+   "pr": "uncharted-android",
+   "pre": false,
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -34339,6 +34587,23 @@
    "pr": "urban-chaos-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-10-17",
+   "d": "Urban Chaos: Riot Response Burner Edition — PC port powered by XboxXBERecomp. Bring your own Xbox ISO.",
+   "g": "Urban Chaos: Riot Response",
+   "id": "db:linkssy2/urbanchaosriotresponseburneredition",
+   "k": "linkssy2/urbanchaosriotresponseburneredition",
+   "lc": "2026-10-16T14:56:20Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "UrbanChaosRiotResponseBurnerEdition",
+   "pre": false,
+   "rel": "v0.04",
    "t": "Recompilation"
   },
   {
@@ -34540,6 +34805,23 @@
    "pr": "vanguard-bandits-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-30",
+   "d": "Vay (Sega CD) native Linux recomp: 240 Hz smooth scrolling, Easy on the Eyes options. Bring your own disc + BIOS.",
+   "g": "Vay",
+   "id": "db:gabbycat4/vayrecomp-easyontheeyes",
+   "k": "gabbycat4/vayrecomp-easyontheeyes",
+   "lc": "2026-11-30T08:07:46Z",
+   "p": "Sega CD",
+   "po": [
+    "Linux"
+   ],
+   "pr": "VayRecomp-EasyOnTheEyes",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
