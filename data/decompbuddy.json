@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:48:42+00:00",
+ "generated": "2026-11-30T00:10:57+00:00",
  "projects": [
   {
    "ai": false,
@@ -837,6 +837,23 @@
    "pr": "AliceMacnessReturns",
    "pre": true,
    "rel": "0.1.a",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "A native ARM64 Android port of Alice: Madness Returns, powered by Xbox 360 static recompilation through ReXGlue, with Vulkan rendering via Renut. Bringing Wonderland to Android.",
+   "g": "Alice: Madness Returns",
+   "id": "db:wonderland123-pts/almr-liddell",
+   "k": "wonderland123-pts/almr-liddell",
+   "lc": "2026-11-29T16:54:55Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "ALMR-Liddell",
+   "pre": true,
+   "rel": "v0.1.0-beta",
    "t": "Recompilation"
   },
   {
@@ -2570,6 +2587,23 @@
    "pr": "ReBruised",
    "pre": false,
    "rel": "v0.5.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-13",
+   "d": "Blades of Steel (NES) recompiled: no flicker, gentle highlights, eased camera, 120/180 Hz",
+   "g": "Blades of Steel",
+   "id": "db:gabbycat4/bosrecomp",
+   "k": "gabbycat4/bosrecomp",
+   "lc": "2026-11-29T10:07:02Z",
+   "p": "NES",
+   "po": [
+    "Linux"
+   ],
+   "pr": "BOSRecomp",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -5731,6 +5765,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-29",
+   "d": "Release Page for Daytona2 multiplayer port",
+   "g": "Daytona USA 2: Power Edition",
+   "id": "db:wanszai/daytonausa2",
+   "k": "wanszai/daytonausa2",
+   "lc": "2026-11-27T21:53:47Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "DaytonaUSA2",
+   "pre": false,
+   "rel": "0.0.16",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-10-04",
    "d": "Decompilation of the Toshi engine and Toshi games like de blob.",
@@ -7084,6 +7135,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Standalone arcade reimplementation by edremix. ROM-free source and Windows installer; requires a user-supplied supported dkong.zip. No ROMs or extracted game assets are distributed.",
+   "g": "Donkey Kong",
+   "id": "db:edremix/donkey-kong-arcade-pc-port",
+   "k": "edremix/donkey-kong-arcade-pc-port",
+   "lc": "2026-11-29T13:49:50Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Donkey-Kong-Arcade-PC-Port",
+   "pre": false,
+   "rel": "v1.0.2",
+   "t": "Reimplementation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Unofficial static recompilation of Donkey Kong (Game Boy, 1994) to native Linux/Windows, with Super Game Boy palettes, border, SNES sound and widescreen. No ROM or BIOS included.",
    "g": "Donkey Kong (1994)",
@@ -7386,6 +7454,24 @@
    "pr": "double-steal-2-recompiled",
    "pre": true,
    "rel": "v0.1.0-alpha",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "Citra-based Dr. Mario: Miracle Cure HD for Windows and Android. ROM-free import editions only.",
+   "g": "Dr. Mario: Miracle Cure",
+   "id": "db:edremix/dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix",
+   "k": "edremix/dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix",
+   "lc": "2026-11-29T13:53:15Z",
+   "p": "3DS",
+   "po": [
+    "Android",
+    "Windows"
+   ],
+   "pr": "Dr-Mario-Miracle-Cure-3DS-HD-PC-Port-by-edremix",
+   "pre": false,
+   "rel": "v1.1",
    "t": "Recompilation"
   },
   {
@@ -12178,7 +12264,7 @@
    ],
    "pr": "prj-gd-engine",
    "pre": false,
-   "rel": "gdul/v1.1.17",
+   "rel": "gdul/v1.1.18",
    "t": "Reimplementation"
   },
   {
@@ -12264,6 +12350,21 @@
    "pr": "GH2Recomp-GHDS",
    "pre": true,
    "rel": "Official_Release1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-29",
+   "d": "GH Classic (Guitar Hero II recompilé) sur PS4 jailbreakée : 60 fps, guitare Guitar Hero PS3 / GH Classic on jailbroken PS4: 60 fps, GH PS3 guitar",
+   "g": "Guitar Hero II",
+   "id": "db:metisnc/ghclassic-ps4",
+   "k": "metisnc/ghclassic-ps4",
+   "lc": "2026-11-29T17:39:24Z",
+   "p": "PS2",
+   "po": [],
+   "pr": "GHClassic-PS4",
+   "pre": false,
+   "rel": "ps4-v1.0",
    "t": "Recompilation"
   },
   {
@@ -13696,6 +13797,23 @@
    "pr": "VCThunder",
    "pre": false,
    "rel": "v0.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "Hydro Thunder (Dreamcast) recompiled for Apple silicon Macs: widescreen, 60 fps, modern graphics. Bring your own disc; no game data included.",
+   "g": "Hydro Thunder",
+   "id": "db:patheticaesthetic94/water-storm",
+   "k": "patheticaesthetic94/water-storm",
+   "lc": "2026-11-29T16:17:30Z",
+   "p": "Dreamcast",
+   "po": [
+    "macOS"
+   ],
+   "pr": "water-storm",
+   "pre": false,
+   "rel": "v2026.11.29",
    "t": "Recompilation"
   },
   {
@@ -15283,6 +15401,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-20",
+   "d": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+   "g": "The King of Fighters XI",
+   "id": "db:letramchi/kofxi-port",
+   "k": "letramchi/kofxi-port",
+   "lc": "2026-11-29T15:45:13Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "kofxi-port",
+   "pre": false,
+   "rel": "v9.6",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-26",
    "d": "Kingdom Hearts 358/2 Days native port for Android (AYN Thor, two screens), following khdays-port",
@@ -15995,7 +16130,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-20",
    "d": "Reverse-engineering Legend of Legaia (PSX, 1999): Ghidra-traced format documentation, Rust extractors for every asset on the disc, and an engine reimplementation targeting wgpu/SDL3 with optional WASM.  BYO-disc model, no assets distributed.",
    "g": "Legend of Legaia",
@@ -20406,6 +20541,23 @@
    "pre": true,
    "rel": "v1.0.22",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-09",
+   "d": "MK Gold PC Port.",
+   "g": "Mortal Kombat Gold",
+   "id": "db:maryncrt/mortal-kombat-gold-decompiled",
+   "k": "maryncrt/mortal-kombat-gold-decompiled",
+   "lc": "2026-11-29T08:05:41Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "MORTAL-KOMBAT-GOLD-DECOMPILED",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -27877,6 +28029,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Native PC port of Skate (2007) for Windows and Linux, built from a decompilation. Bring your own game data.",
+   "g": "Skate",
+   "id": "db:5c8/sk8pcport",
+   "k": "5c8/sk8pcport",
+   "lc": "2026-11-29T09:43:25Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "sk8pcport",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-13",
    "d": "Skate 2 PC (Xbox 360 recompilation) with a one-file ISO setup and a PowerShell-free launcher for Proton / Steam Deck. Fork of christianortel/skate2-recompile-pc.",
    "g": "Skate 2",
@@ -31552,6 +31722,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "A native PC port of Tales of the Abyss (PlayStation 2), statically recompiled. Bring your own disc.",
+   "g": "Tales of the Abyss",
+   "id": "db:lostthecodeinside/tales-of-the-abyss-rebirth-pc",
+   "k": "lostthecodeinside/tales-of-the-abyss-rebirth-pc",
+   "lc": "2026-11-29T14:29:49Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "tales-of-the-abyss-rebirth-pc",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-17",
    "d": "WIP Tank Battles (PS3) static recompilation project using ps3recomp. No game files included; requires your own purchased game decrypted dump.",
    "g": "Tank Battles",
@@ -33122,7 +33309,7 @@
    ],
    "pr": "ToyCommander--QilinRecomp",
    "pre": false,
-   "rel": "toycommander-v0.16.1",
+   "rel": "toycommander-v0.16.2",
    "t": "Recompilation"
   },
   {
@@ -35702,6 +35889,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Native Linux & Windows x86_64 static recompilation port & dump-based installer for Xenoblade Chronicles X: Definitive Edition (Switch 2 Edition)",
+   "g": "Xenoblade Chronicles X: Definitive Edition",
+   "id": "db:leitoga/xcx-switch2-port",
+   "k": "leitoga/xcx-switch2-port",
+   "lc": "2026-11-29T14:07:08Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "xcx-switch2-port",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "Xenogears decomp, enhanced native client, and modding tools.",
    "g": "Xenogears",
@@ -35776,7 +35981,7 @@
    ],
    "pr": "xenosaga-trilogy-port",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.1.5",
    "t": "Decompilation"
   },
   {
