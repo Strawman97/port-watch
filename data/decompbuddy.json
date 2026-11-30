@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:10:57+00:00",
+ "generated": "2026-11-30T08:17:14+00:00",
  "projects": [
   {
    "ai": false,
@@ -3101,6 +3101,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-25",
+   "d": "Boogerman: A Pick and Flick Adventure - web port framework + native static-recompilation port (PC / Steam Deck). ROM not included.",
+   "g": "Boogerman: A Pick and Flick Adventure",
+   "id": "db:demerest/boogerman-pc",
+   "k": "demerest/boogerman-pc",
+   "lc": "2026-11-29T21:30:40Z",
+   "p": "Mega Drive",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "boogerman-pc",
+   "pre": false,
+   "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-15",
    "d": "Native Windows PC recompilation of Boom Boom Rocket for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
    "g": "Boom Boom Rocket",
@@ -4207,6 +4225,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-17",
+   "d": "Vulkan PC static recompilation research for Chou Jikuu Yousai Macross (PS2)",
+   "g": "Chou Jikuu Yousai Macross",
+   "id": "db:tzeentchnet/sdf_macross",
+   "k": "tzeentchnet/sdf_macross",
+   "lc": "2026-11-30T00:28:33Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "macOS"
+   ],
+   "pr": "SDF_Macross",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-02",
    "d": "Replacement game engine for Chrono Cross: The Radical Dreamers Edition",
    "g": "Chrono Cross: The Radical Dreamers Edition",
@@ -4837,6 +4873,23 @@
    "pr": "crackdown-recomp",
    "pre": false,
    "rel": "v1.3.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "",
+   "g": "Crash Bandicoot",
+   "id": "db:codershah212/crash-bandicoot-recomp",
+   "k": "codershah212/crash-bandicoot-recomp",
+   "lc": "2026-11-29T21:08:45Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Crash-Bandicoot-Recomp",
+   "pre": false,
+   "rel": "Release",
    "t": "Recompilation"
   },
   {
@@ -10338,6 +10391,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "Unofficial Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix. Windows x64, HD graphics and ultrawide support. Without-ROM installer; requires your own matching XBLA game data.",
+   "g": "Frogger: Hyper Arcade Edition",
+   "id": "db:edremix/frogger-hyper-arcade-hd-pc-port-by-edremix",
+   "k": "edremix/frogger-hyper-arcade-hd-pc-port-by-edremix",
+   "lc": "2026-11-29T19:57:16Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Frogger-Hyper-Arcade-HD-PC-Port-by-edremix",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-16",
    "d": "Frogger's Adventures: Temple of the Frog (GBA) on PC: a static recompilation with enhanced audio, filters, save states, rewind, controller support and five languages. Bring your own ROM and BIOS. Made with AI (Claude).",
@@ -13326,6 +13396,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Clean-room static recompilation of MeadowValley BackToEarth (SLUS-01115) powered by reSlate v0.4.0, reEngine v0.7.0, and Foundation v0.6.0.",
+   "g": "Harvest Moon: Back to Nature",
+   "id": "db:streamitallgit/hmbacktonature-recomp",
+   "k": "streamitallgit/hmbacktonature-recomp",
+   "lc": "2026-11-29T20:22:41Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "HMBackToNature-Recomp",
+   "pre": true,
+   "rel": "v0.5.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "",
    "g": "Harvest Moon: Magical Melody",
@@ -13961,6 +14048,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-30",
+   "d": "Illbleed (Dreamcast) recompiled to native C++ for Windows, built from your own disc",
+   "g": "Illbleed",
+   "id": "db:dcrecomp/illbleedrecomp",
+   "k": "dcrecomp/illbleedrecomp",
+   "lc": "2026-11-30T04:02:04Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "IllbleedRecomp",
+   "pre": true,
+   "rel": "v0.14.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-11",
    "d": "Illusion of Time / Gaia SNES Recompiled (Native PC & Linux Port) - Widescreen 16:9 FOV, High-DPI Launcher, 60/144/240Hz, Modern Presets & Shaders",
    "g": "Illusion of Gaia",
@@ -14011,6 +14115,21 @@
    "pr": "babel-recomp-companion",
    "pre": false,
    "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "Import Tuner Challenge (Shutokou Battle X) Nintendo Switch static recompilation (ReXGlue / reNut deko3d)",
+   "g": "Import Tuner Challenge",
+   "id": "db:en07z/itc-nx",
+   "k": "en07z/itc-nx",
+   "lc": "2026-11-29T16:29:07Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "itc-nx",
+   "pre": true,
+   "rel": "v0.5.0",
    "t": "Recompilation"
   },
   {
@@ -14130,6 +14249,25 @@
    "pr": "inFAMOUS-US",
    "pre": false,
    "rel": "v20261118.060842Z",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-20",
+   "d": "inFAMOUS 2 native PC port: PS3 static recompilation to Linux, Vulkan renderer, up to 4K, unlocked fps, no emulator. Bring your own disc.",
+   "g": "inFAMOUS 2",
+   "id": "db:thiagofraga761/infamous2-pc",
+   "k": "thiagofraga761/infamous2-pc",
+   "lc": "2026-11-29T23:54:31Z",
+   "p": "PS3",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "infamous2-pc",
+   "pre": false,
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -15144,6 +15282,23 @@
     "Windows"
    ],
    "pr": "KidoRecomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
+   "g": "Kidou Senshi Gundam: Gihren no Yabou: Axis no Kyoui V",
+   "id": "db:bolidbake/gihren-axis-v-pc-port",
+   "k": "bolidbake/gihren-axis-v-pc-port",
+   "lc": "2026-11-30T04:18:30Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "gihren-axis-v-pc-port",
    "pre": false,
    "rel": "v1.0.0",
    "t": "Recompilation"
@@ -20669,6 +20824,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-23",
+   "d": "Native Linux port of PS3 Motorstorm Apocalypse. No game files included. ",
+   "g": "MotorStorm Apocalypse",
+   "id": "db:millennium-h4x0r/motorstorm-apocalypse-pc",
+   "k": "millennium-h4x0r/motorstorm-apocalypse-pc",
+   "lc": "2026-11-29T21:54:07Z",
+   "p": "PS3",
+   "po": [
+    "Linux"
+   ],
+   "pr": "motorstorm-apocalypse-pc",
+   "pre": false,
+   "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-05",
    "d": "A static recompilation framework for PSP software",
    "g": "MotorStorm: Arctic Edge",
@@ -20682,6 +20854,23 @@
    "pr": "PSPRecomp-MSAE",
    "pre": false,
    "rel": "v0.1.0-beta.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-11",
+   "d": "MotorStorm: Pacific Rift (PS3) native Linux/Vulkan port via static recompilation — bring your own game dump",
+   "g": "MotorStorm: Pacific Rift",
+   "id": "db:millennium-h4x0r/motorstorm-pacific-rift-pc",
+   "k": "millennium-h4x0r/motorstorm-pacific-rift-pc",
+   "lc": "2026-11-29T21:54:13Z",
+   "p": "PS3",
+   "po": [
+    "Linux"
+   ],
+   "pr": "motorstorm-pacific-rift-pc",
+   "pre": false,
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -22802,6 +22991,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Paper Boi: a native PC and Android port of Paperboy (Sega Genesis), statically recompiled from 68000 to C. Bring your own ROM.",
+   "g": "Paperboy",
+   "id": "db:fantsypants/paper-boi",
+   "k": "fantsypants/paper-boi",
+   "lc": "2026-11-30T03:14:32Z",
+   "p": "Mega Drive",
+   "po": [
+    "Windows",
+    "Android"
+   ],
+   "pr": "Paper-Boi",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-20",
    "d": "Paprium on PC: turns your own, legally obtained Paprium game file into a game that runs on Windows. No game included.",
    "g": "Paprium",
@@ -24664,6 +24871,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-19",
+   "d": "W.I.P. static recomp of Project Gotham Racing 3 using ReGPU and ReXenon, based off of the PGR4 and FM3 projects",
+   "g": "Project Gotham Racing 3",
+   "id": "db:braaap-stututu/pgr3-regpu-recomp",
+   "k": "braaap-stututu/pgr3-regpu-recomp",
+   "lc": "2026-11-29T15:43:41Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PGR3-ReGPU-recomp",
+   "pre": true,
+   "rel": "v0.4.0-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-30",
    "d": "Recompilation of Xbox 360 title Project Gotham Racing 4 to work in Windows 10/11",
    "g": "Project Gotham Racing 4",
@@ -26164,6 +26388,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-29",
+   "d": "Rock Band 2 (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, drums and microphone (or any PC microphone), up to 240 FPS, ultrawide, achievements, DLC and the songs exported from the first Rock Band, and a launcher that installs the game from your own ISO.",
+   "g": "Rock Band 2",
+   "id": "db:elguslml/rb2recomp",
+   "k": "elguslml/rb2recomp",
+   "lc": "2026-11-29T19:40:16Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "RB2Recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-05",
    "d": "Rock n' Roll Racing (SNES) native PC port for Windows: widescreen 16:9 / 21:9 ultrawide, 4K, 144 Hz smooth motion, shaders, Xbox controller, save states. Bring your own ROM. En español.",
@@ -26390,6 +26631,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-29",
+   "d": "Static recompilation of Rugrats in Paris: The Movie (Game Boy Color) to native C, built from your own ROM. SameBoy-accurate hardware, frame-exact vs the interpreter.",
+   "g": "Rugrats in Paris: The Movie",
+   "id": "db:goblinbutler-was-taken/rugratsparisrecomp",
+   "k": "goblinbutler-was-taken/rugratsparisrecomp",
+   "lc": "2026-11-29T22:18:57Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "RugratsParisRecomp",
+   "pre": false,
+   "rel": "v0.1.6",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-22",
    "d": "A native PC port of the cult classic survival horror game Rule of Rose",
    "g": "Rule of Rose",
@@ -26581,6 +26839,24 @@
    "pre": false,
    "rel": "v0.1",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Native Windows and Linux port of Sakura Wars: So Long, My Love (Wii), built from its decompilation. Mirror of the GitLab project.",
+   "g": "Sakura Wars: So Long, My Love",
+   "id": "db:johnnydcat/sakura-wars-v-pc-port",
+   "k": "johnnydcat/sakura-wars-v-pc-port",
+   "lc": "2026-11-30T04:32:06Z",
+   "p": "Wii",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "sakura-wars-v-pc-port",
+   "pre": false,
+   "rel": "v1.0.2",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -27327,6 +27603,23 @@
     "Windows"
    ],
    "pr": "ShadowGreat",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Unofficial native PC port of Shaolin (PS1, Europe) by static recompilation. Bring your own disc image.",
+   "g": "Shaolin",
+   "id": "db:hotwire114/shaolin-recomp",
+   "k": "hotwire114/shaolin-recomp",
+   "lc": "2026-11-30T00:16:51Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "shaolin-recomp",
    "pre": false,
    "rel": "v1.0.0",
    "t": "Recompilation"
@@ -30969,6 +31262,40 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Super Mario Land 2 DX GBC PC-Port by edremix. Sharp pixel scaling, display formats, cheats, rewind and fast-forward. Windows x64 release 2.2; your own matching DX ROM is required.",
+   "g": "Super Mario Land 2: 6 Golden Coins DX",
+   "id": "db:edremix/super-mario-land-2-dx-hd-pc-port",
+   "k": "edremix/super-mario-land-2-dx-hd-pc-port",
+   "lc": "2026-11-30T01:10:52Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Super-Mario-Land-2-DX-HD-PC-Port",
+   "pre": false,
+   "rel": "v2.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Super Mario Land DX GBC PC-Port by edremix. Sharp pixel scaling, display formats, cheats, rewind and fast-forward. Windows x64 release 2.2; your own matching DX ROM is required.",
+   "g": "Super Mario Land DX",
+   "id": "db:edremix/super-mario-land-dx-hd-pc-port",
+   "k": "edremix/super-mario-land-dx-hd-pc-port",
+   "lc": "2026-11-30T01:08:20Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Super-Mario-Land-DX-HD-PC-Port",
+   "pre": false,
+   "rel": "v2.2",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-10",
    "d": "SMM2 DX - the Super Mario Maker 2 recomp",
@@ -33976,6 +34303,23 @@
    "pr": "unnamed-sdvx-clone",
    "pre": false,
    "rel": "v0.6.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-30",
+   "d": "Native Linux port of Unreal Championship 2 (Xbox) by static recompilation. Bring your own disc; no game data included.",
+   "g": "Unreal Championship 2: The Liandri Conflict",
+   "id": "db:linuxopt/uc2-linux",
+   "k": "linuxopt/uc2-linux",
+   "lc": "2026-11-30T03:50:28Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Linux"
+   ],
+   "pr": "uc2-linux",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
