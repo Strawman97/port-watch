@@ -19,7 +19,7 @@
   "xess": "XeSS"
  },
  "format": "port-watch-catalog",
- "generated": "2026-12-02T07:31:46Z",
+ "generated": "2026-12-02T07:48:59Z",
  "projects": [
   {
    "archived": false,
@@ -850,17 +850,17 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-02T06:28:35Z",
+   "pushed": "2026-12-02T07:42:23Z",
    "release": {
-    "date": "2026-12-01T07:36:11Z",
+    "date": "2026-12-02T07:42:24Z",
     "pre": false,
-    "tag": "v0.2.6",
-    "url": "https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.2.6"
+    "tag": "v0.2.7",
+    "url": "https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.2.7"
    },
    "risk": null,
    "runsOn": [
-    "Linux",
-    "Windows"
+    "Windows",
+    "Linux"
    ],
    "runsOnFrom": "release",
    "series": [
@@ -2024,7 +2024,7 @@
    "planned": [],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2026-12-01T05:34:19Z",
+   "pushed": "2026-12-02T07:29:02Z",
    "release": {
     "date": "2026-11-28T23:07:50Z",
     "pre": true,
@@ -7025,14 +7025,19 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/sc8b0v.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Alundra%202%20-%20A%20New%20Legend%20Begins%20%28USA%29.png",
    "coverThumb": "",
    "desc": "Static recompilation of Alundra 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
    "features": [],
    "firstSeen": "2026-11-16",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Action RPG",
+    "RPG"
+   ],
    "hack": "",
    "k": "alexbeavs-ps1-ports/alundra-2-recomp",
    "link": "https://github.com/alexbeavs-ps1-ports/alundra-2-recomp",
@@ -7060,15 +7065,30 @@
     "Steam Deck"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Alundra"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/745406fb5adbbaf4904806ea9f76f858.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/5cf804803360a972e4d810f6bd181881.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/2ca2f2883873b256532b5e0cba354cff.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/7a7338ef00146590a3e2d10d1713e176.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/ff49f616df583a617f20a6a4669508bf.png"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b0v.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b0z.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b0q.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b0w.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b0r.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8b10.jpg"
+    ],
     "port": []
    },
    "source": "Decomp Buddy",
    "stars": 0,
-   "title": "Alundra 2",
+   "title": "Alundra 2: A New Legend Begins",
    "type": "Recompilation"
   },
   {
@@ -8210,7 +8230,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "Animal Crossing for MacOS, iOS, and iPadOS.",
+   "desc": "Animal Crossing for macOS, iOS, and iPadOS.",
    "features": [
     "kbm",
     "res"
@@ -12312,7 +12332,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-11-30T20:21:44Z",
+   "pushed": "2026-12-02T07:28:30Z",
    "release": {
     "date": "2026-11-29T22:09:36Z",
     "pre": false,
@@ -13551,7 +13571,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 7,
+   "stars": 8,
    "title": "Azure Dreams",
    "type": "Recompilation"
   },
@@ -14285,7 +14305,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-11-27T00:01:36Z",
+   "pushed": "2026-12-02T07:37:29Z",
    "release": {
     "date": "2026-11-27T00:01:36Z",
     "pre": false,
@@ -14550,6 +14570,85 @@
    "stars": 35,
    "title": "Banjo-Kazooie",
    "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7ut.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7uf.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Banjo-Kazooie%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "res",
+    "rt",
+    "tex"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Platformer",
+    "Quiz"
+   ],
+   "hack": "",
+   "k": "oneup03/banjorecomp3d",
+   "link": "https://github.com/oneup03/BanjoRecomp3D",
+   "mirrors": [],
+   "note": "Stereoscopic 3D version of Banjo: Recompiled.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "N64",
+   "playable": true,
+   "pushed": "2026-11-25T22:05:31Z",
+   "release": {
+    "date": "2026-11-25T22:05:32Z",
+    "pre": false,
+    "tag": "rolling",
+    "url": "https://github.com/oneup03/BanjoRecomp3D/releases/tag/rolling"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "3DS",
+    "macOS",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Banjo-Kazooie",
+    "Banjo & Kazooie"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/a154a70f923c579313aa9c47ed7c34e2.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/17326d10d511828f6b34fa6d751739e2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/c133fb1bb634af68c5088f3438848bfd.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/ce5193a069bea027a60e06c57a106eb6.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/2f966883d44c88b9059c90bea7eda7d5.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/b5eifmw6szhfwujkunh7.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xernbdnxgismr6g4mmhv.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/cjqlxtfmxnu5ns4cl5gd.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tfypjmqp62zyntnrina8.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tv6ibveyf0es8z2lcqfk.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/eih1k9ywsbxneckzul2x.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 35,
+   "title": "Banjo-Kazooie",
+   "type": "Recompilation"
   },
   {
    "archived": false,
@@ -14831,61 +14930,6 @@
    "source": "Port Watch",
    "stars": 254,
    "title": "Banjo-Kazooie: Nuts & Bolts",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "res",
-    "rt",
-    "tex"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "oneup03/banjorecomp3d",
-   "link": "https://github.com/oneup03/BanjoRecomp3D",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "N64",
-   "playable": true,
-   "pushed": "2026-11-25T22:05:31Z",
-   "release": {
-    "date": "2026-11-25T22:05:32Z",
-    "pre": false,
-    "tag": "rolling",
-    "url": "https://github.com/oneup03/BanjoRecomp3D/releases/tag/rolling"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "3DS",
-    "macOS",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 35,
-   "title": "banjo kazooie recompiled stereoscopic 3d",
    "type": "Recompilation"
   },
   {
@@ -21592,7 +21636,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 2057,
+   "stars": 2058,
    "title": "Bloodborne",
    "type": "Recompilation"
   },
@@ -22388,7 +22432,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 4249,
+   "stars": 4250,
    "title": "Bloodborne (bbport)",
    "type": "Decompilation"
   },
@@ -24562,12 +24606,12 @@
    "planned": [],
    "platform": "Mega Drive",
    "playable": true,
-   "pushed": "2026-12-02T06:29:12Z",
+   "pushed": "2026-12-02T07:35:31Z",
    "release": {
-    "date": "2026-12-01T19:50:04Z",
+    "date": "2026-12-02T07:35:13Z",
     "pre": false,
-    "tag": "v0.5.3",
-    "url": "https://github.com/demerest/boogerman-pc/releases/tag/v0.5.3"
+    "tag": "v0.6.0",
+    "url": "https://github.com/demerest/boogerman-pc/releases/tag/v0.6.0"
    },
    "risk": null,
    "runsOn": [
@@ -25752,59 +25796,6 @@
    "stars": 24,
    "title": "Brute Force",
    "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "A Claude-powered disassembly, decompilation, and recompilation of Excitebike: Bun Bun Mario Battle for the SNES.",
-   "features": [
-    "aspect",
-    "mods"
-   ],
-   "firstSeen": "2026-11-24T23:52:59Z",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "tenome/excitebike--bun-bun-mario-battle",
-   "link": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "SNES",
-   "playable": true,
-   "pushed": "2026-11-24T15:45:02Z",
-   "release": {
-    "date": "2026-11-24T15:45:03Z",
-    "pre": false,
-    "tag": "Release",
-    "url": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/releases/tag/Release"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": [
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/title.png",
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/player-select.png",
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-start.png",
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-ramps.png",
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-pack.png",
-     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/jump-contest.png"
-    ]
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 12,
-   "title": "BS Excitebike: Mario Bun Bun Battle Stadium (Excitebike: Bun Bun Mario Battle decompilation and native PC port)",
-   "type": "Decompilation"
   },
   {
    "archived": false,
@@ -32711,7 +32702,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 51,
+   "stars": 52,
    "title": "Castlevania: Lament of Innocence",
    "type": "Recompilation"
   },
@@ -35024,7 +35015,7 @@
    "planned": [],
    "platform": "Dreamcast",
    "playable": true,
-   "pushed": "2026-12-02T07:25:37Z",
+   "pushed": "2026-12-02T07:46:04Z",
    "release": {
     "date": "2026-12-01T21:50:43Z",
     "pre": false,
@@ -37194,7 +37185,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 59,
+   "stars": 60,
    "title": "Conker: Live & Reloaded (Live & Recompiled)",
    "type": "Recompilation"
   },
@@ -41212,12 +41203,12 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-01T22:59:54Z",
+   "pushed": "2026-12-02T07:29:12Z",
    "release": {
-    "date": "2026-12-01T14:39:19Z",
+    "date": "2026-12-02T07:29:50Z",
     "pre": false,
-    "tag": "v1.20.2",
-    "url": "https://github.com/Decryptu/ctr-decrypted/releases/tag/v1.20.2"
+    "tag": "v1.20.3",
+    "url": "https://github.com/Decryptu/ctr-decrypted/releases/tag/v1.20.3"
    },
    "risk": null,
    "runsOn": [
@@ -45679,7 +45670,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-02T07:02:23Z",
+   "pushed": "2026-12-02T07:39:26Z",
    "release": {
     "date": "2026-12-02T02:36:42Z",
     "pre": false,
@@ -47162,7 +47153,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 128,
+   "stars": 129,
    "title": "Dead or Alive 4 Online",
    "type": "Recompilation"
   },
@@ -50422,8 +50413,11 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6owc.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/arz3u.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Destroy%20All%20Humans%21%20%28USA%29.png",
    "coverThumb": "",
    "desc": "This is a vibe coded Destroy All Humans Static Recompilation, yeah I know it might bum some people out but nobody is gonna do and I at least want to make sure this is as accurate as humanly possible and as mod friendly as possible. ",
    "features": [
@@ -50433,7 +50427,11 @@
    ],
    "firstSeen": "2026-11-17T15:57:56Z",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Adventure",
+    "Open world",
+    "Sci-fi"
+   ],
    "hack": "",
    "k": "zippingrocks/destroy-all-humans-2005-static-recompilation",
    "link": "https://github.com/Zippingrocks/Destroy-All-Humans-2005-Static-Recompilation",
@@ -50456,15 +50454,28 @@
     "Windows"
    ],
    "runsOnFrom": "readme",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Destroy All Humans"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/90f9388de7f129ff99055c748ad57050.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/e0c1f2508311072fcbae0d49539e9eca.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/2354ec2849bd2954df8dd2f2199d58a2.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/6ebaea9076291d5b4ce3bf24a1c59395.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/392c071fb32b1da665da55ceda711c43.png"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/souipu1anrjt6lvpf7p1.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/iuv0ffne91f4wvem60ma.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/lksejolfrmscixv3r5x1.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/noskf6xawmacefyqg9bi.jpg"
+    ],
     "port": []
    },
    "source": "Awesome Decomp Games",
    "stars": 15,
-   "title": "Destroy All Humans! (Destroy All Humans! (2005) Recompilation)",
+   "title": "Destroy All Humans! (2005)",
    "type": "Recompilation"
   },
   {
@@ -51879,7 +51890,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 134,
+   "stars": 135,
    "title": "Diablo III: Eternal Collection",
    "type": "Recompilation"
   },
@@ -56608,7 +56619,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 1546,
+   "stars": 1547,
    "title": "Donkey Kong Bananza",
    "type": "Recompilation"
   },
@@ -58112,6 +58123,106 @@
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar2osf.jpg",
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar1vir.jpg"
    ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Double%20Dragon%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Unofficial PC port of Double Dragon, Double Dragon II and Double Dragon III (NES) by static recompilation - 16:9, 4K, 120 Hz, CRT shaders, no flicker/slowdown, rewind. Bring your own ROMs.",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "res"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1p13.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar2osj.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Double%20Dragon%20II%20-%20The%20Revenge%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/f6d49f4d032763d60265b1aa50cf537e.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/8f2e65c2d5797956636c41203cf99426.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/167860fcfc4ed488e7432fe8f6a3024f.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/0df6570042b58ec026e899f45b8e840a.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/34ae5b69cdf218ed285dbbb699441634.png"
+     },
+     "title": "Double Dragon II: The Revenge"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1p14.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1kng.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Double%20Dragon%20III%20-%20The%20Sacred%20Stones%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/9f0876a200701e5fdece2e58aa965574.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/62509b585210b8dd3e871ca3c23f186b.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/901930bbbf0445195ec8df83381db565.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/89fa6381ba826051ade4a373eba5d567.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/525054066e1d6e94a6ad56078f4b212d.png"
+     },
+     "title": "Double Dragon III: The Sacred Stones"
+    }
+   ],
+   "genres": [
+    "Arcade",
+    "Beat 'em up",
+    "Fighting"
+   ],
+   "hack": "",
+   "k": "scandro1d/doubledragon-nes-collection-pc-recomp",
+   "link": "https://github.com/scandro1d/DoubleDragon-NES-Collection-PC-recomp",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "NES",
+   "playable": true,
+   "pushed": "2026-12-01T00:58:41Z",
+   "release": {
+    "date": "2026-12-01T00:58:41Z",
+    "pre": false,
+    "tag": "v0.1",
+    "url": "https://github.com/scandro1d/DoubleDragon-NES-Collection-PC-recomp/releases/tag/v0.1"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Double Dragon"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/c6b5359f37fa977e7f9e4d1c533bc1c0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/9e7a3b6fbfa4f7c2052f776f1b4eab35.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/913975c2f972ba6bbf5ba593c68a5dc5.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/132af5e482483ff69c642974b3ec23a7.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f6314555b6350eef4e9fd0bc32929117.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuz1s.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuz1t.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuz1u.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 1,
+   "title": "Double Dragon",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar2osf.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar1vir.jpg"
+   ],
    "cover": "https://cdn2.steamgriddb.com/grid/c6b5359f37fa977e7f9e4d1c533bc1c0.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/c6b5359f37fa977e7f9e4d1c533bc1c0.jpg",
    "desc": "SNES port of the NES game Double Dragon",
@@ -58294,54 +58405,6 @@
    "source": "Decomp Buddy",
    "stars": 2,
    "title": "Double Dragon III: The Sacred Stones",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Unofficial PC port of Double Dragon, Double Dragon II and Double Dragon III (NES) by static recompilation - 16:9, 4K, 120 Hz, CRT shaders, no flicker/slowdown, rewind. Bring your own ROMs.",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "res"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "scandro1d/doubledragon-nes-collection-pc-recomp",
-   "link": "https://github.com/scandro1d/DoubleDragon-NES-Collection-PC-recomp",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "NES",
-   "playable": true,
-   "pushed": "2026-12-01T00:58:41Z",
-   "release": {
-    "date": "2026-12-01T00:58:41Z",
-    "pre": false,
-    "tag": "v0.1",
-    "url": "https://github.com/scandro1d/DoubleDragon-NES-Collection-PC-recomp/releases/tag/v0.1"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 1,
-   "title": "Double Dragon NES Collection",
    "type": "Recompilation"
   },
   {
@@ -68393,14 +68456,25 @@
      ],
      "cover": "https://cdn2.steamgriddb.com/grid/e8ebabefcf3fa9459cd3e632b7b03b0b.png",
      "platform": "Arcade",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/e8ebabefcf3fa9459cd3e632b7b03b0b.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/34a91290e3416a59ad8e5aa0f9e4b0c2.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/af8e600dc7b9d186560061e3e73cbe57.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/1287e140a6f3db31ca57f391a915c022.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/a5259ac98725e329b095c0172c7fd706.png"
+     },
      "title": "Ibara"
     },
     {
      "art": [],
      "cover": "https://cdn2.steamgriddb.com/grid/8a48256455198330e1ffd09db9e9ffae.jpg",
      "platform": "Arcade",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/8a48256455198330e1ffd09db9e9ffae.jpg",
+      "hero": "https://cdn2.steamgriddb.com/hero/56499f22dc09351d31d3fd0d0bd80877.jpg",
+      "logo": "https://cdn2.steamgriddb.com/logo/d5f80c0b0f3a51e415ac24e6e49a8b77.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/b4fc5d99e8fefd3619fa7d37cd04f29d.jpg"
+     },
      "title": "Pink Sweets: Ibara Sorekara"
     }
    ],
@@ -68817,7 +68891,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 232,
+   "stars": 233,
    "title": "Eternal Sonata",
    "type": "Recompilation"
   },
@@ -69416,6 +69490,64 @@
    "stars": 13,
    "title": "Excitebike 64",
    "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/b7f794d6b3227b1fdd44e8cba1750549.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/b7f794d6b3227b1fdd44e8cba1750549.jpg",
+   "desc": "A Claude-powered disassembly, decompilation, and recompilation of Excitebike: Bun Bun Mario Battle for the SNES.",
+   "features": [
+    "aspect",
+    "mods"
+   ],
+   "firstSeen": "2026-11-24T23:52:59Z",
+   "games": [],
+   "genres": [],
+   "hack": "",
+   "k": "tenome/excitebike--bun-bun-mario-battle",
+   "link": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "SNES",
+   "playable": true,
+   "pushed": "2026-11-24T15:45:02Z",
+   "release": {
+    "date": "2026-11-24T15:45:03Z",
+    "pre": false,
+    "tag": "Release",
+    "url": "https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/releases/tag/Release"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/b7f794d6b3227b1fdd44e8cba1750549.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/e4f35af6c7627ab220711fb6ae6c7fd5.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e01424d29df5d592322f8bf1881cc31d.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/cf7c4191486a2d4dea84ef425c390a89.png"
+   },
+   "shots": {
+    "original": [],
+    "port": [
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/title.png",
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/player-select.png",
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-start.png",
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-ramps.png",
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/race-pack.png",
+     "https://raw.githubusercontent.com/Tenome/Excitebike--Bun-Bun-Mario-Battle/HEAD/docs/screenshots/jump-contest.png"
+    ]
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 12,
+   "title": "Excitebike: Bun Bun Mario Battle Stadium",
+   "type": "Decompilation"
   },
   {
    "archived": false,
@@ -77022,7 +77154,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 205,
+   "stars": 204,
    "title": "Fire Emblem: Fortune's Weave (EmblemWeave)",
    "type": "Recompilation"
   },
@@ -78643,7 +78775,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-02T05:46:18Z",
+   "pushed": "2026-12-02T07:33:22Z",
    "release": {
     "date": "2026-11-29T19:05:42Z",
     "pre": true,
@@ -79492,7 +79624,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-02T05:46:18Z",
+   "pushed": "2026-12-02T07:33:22Z",
    "release": {
     "date": "2026-11-29T19:05:42Z",
     "pre": true,
@@ -79682,7 +79814,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 89,
+   "stars": 90,
    "title": "Forza Motorsport 2 (Forza Motorsport 2 ReGPU)",
    "type": "Recompilation"
   },
@@ -79758,7 +79890,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 137,
+   "stars": 138,
    "title": "Forza Motorsport 2 (Forza2-Native)",
    "type": "Recompilation"
   },
@@ -80247,7 +80379,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 212,
+   "stars": 213,
    "title": "Forza Motorsport 4 (fm4-static-recomp)",
    "type": "Recompilation"
   },
@@ -82215,7 +82347,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-02T03:43:00Z",
+   "pushed": "2026-12-02T07:45:01Z",
    "release": {
     "date": "2026-10-29T07:01:06Z",
     "pre": false,
@@ -82405,7 +82537,13 @@
      ],
      "cover": "https://cdn2.steamgriddb.com/grid/b8feb3cce1b12e57ed29dba92abb169a.png",
      "platform": "Xbox 360",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/b8feb3cce1b12e57ed29dba92abb169a.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/ac627ab1ccbdb62ec96e702f07f6425b.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/9be310f54c3004098374a788f6bd77d4.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/8446920106785cf38221e8fc4a13c4c0.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/aef3445987dcca28bb225b1351a76277.png"
+     },
      "title": "Gears of War 3"
     }
    ],
@@ -86714,7 +86852,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 415,
+   "stars": 416,
    "title": "God of War III: Remastered",
    "type": "Recompilation"
   },
@@ -89114,7 +89252,7 @@
    ],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-11-28T02:35:50Z",
+   "pushed": "2026-12-02T07:39:35Z",
    "release": {
     "date": "2026-11-15T23:49:36Z",
     "pre": false,
@@ -90210,7 +90348,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gran%20Turismo%202%20%28USA%29.png",
      "platform": "PS1",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/47cd68598781647f7bd34ebb8428d5a0.jpg",
+      "hero": "https://cdn2.steamgriddb.com/hero/e7fbb55818def36977ba4a90d82958af.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/4f3942c89955fc7ec98eb5b61d2d6534.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/ce7c0dcb707083a5953857be0416db44.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/4b0d4e4cc4d5d6329427e9319c901750.png"
+     },
      "title": "Gran Turismo 2"
     }
    ],
@@ -92716,7 +92860,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 329,
+   "stars": 330,
    "title": "Grand Theft Auto IV (Liberty Pro Max)",
    "type": "Recompilation"
   },
@@ -93551,7 +93695,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 373,
+   "stars": 374,
    "title": "Grand Theft Auto V (gtav-recomp)",
    "type": "Recompilation"
   },
@@ -94248,64 +94392,6 @@
    "source": "Port Watch",
    "stars": 65,
    "title": "Grandia III",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Longshot's static recompilation, ported to the jailbroken PS5. Built on your own PC, from your own copy of the game: no game files here.",
-   "features": [
-    "aa",
-    "aspect",
-    "dlss",
-    "fg",
-    "fsr",
-    "gyro",
-    "hdr",
-    "hfr",
-    "kbm",
-    "mods",
-    "res",
-    "xess"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "morpheus302/ps5_grapnel",
-   "link": "https://github.com/morpheus302/PS5_Grapnel",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "Switch 2",
-   "playable": true,
-   "pushed": "2026-11-25T20:20:03Z",
-   "release": {
-    "date": "2026-11-25T20:27:03Z",
-    "pre": false,
-    "tag": "v0.2.6",
-    "url": "https://github.com/morpheus302/PS5_Grapnel/releases/tag/v0.2.6"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "Linux",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 23,
-   "title": "Grapnel",
    "type": "Recompilation"
   },
   {
@@ -97209,7 +97295,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-02T00:09:09Z",
+   "pushed": "2026-12-02T07:29:25Z",
    "release": {
     "date": "2026-11-28T01:14:46Z",
     "pre": false,
@@ -97596,53 +97682,6 @@
    "source": "Decomp Buddy",
    "stars": 5,
    "title": "Gumshoe",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "A recomp of the original Gun Ball (also known as Nitro Ball in the US)",
-   "features": [
-    "kbm",
-    "res"
-   ],
-   "firstSeen": "2026-11-28",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "alexgbor/gunball-recomp",
-   "link": "https://github.com/alexgbor/GunBall-Recomp",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "Arcade",
-   "playable": true,
-   "pushed": "2026-11-28T01:53:33Z",
-   "release": {
-    "date": "2026-11-28T01:53:36Z",
-    "pre": false,
-    "tag": "v0.2.0",
-    "url": "https://github.com/alexgbor/GunBall-Recomp/releases/tag/v0.2.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 0,
-   "title": "Gun Ball",
    "type": "Recompilation"
   },
   {
@@ -98504,9 +98543,11 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/k6sp9em2cpwvkkwov8cm.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/26a6d47f3e01f6428a7467ad6f08f798.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/26a6d47f3e01f6428a7467ad6f08f798.jpg",
    "desc": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
    "features": [
     "aspect",
@@ -98515,8 +98556,60 @@
     "res"
    ],
    "firstSeen": "2026-10-19",
-   "games": [],
-   "genres": [],
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/sc8cbb.jpg"
+     ],
+     "cover": "https://cdn2.steamgriddb.com/grid/9cd42c9ea9067251293184bf49a12982.png",
+     "platform": "PS2",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/9cd42c9ea9067251293184bf49a12982.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/bb33fbc7e4a865286ce7a66a47a6f74d.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/bae876e53dab654a3d9d9768b1b7b91a.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/4c995bfed07d43f568f36ddaf12edebe.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/36acb34afa8318d3e64f4904d659c3e4.png"
+     },
+     "title": ".hack//Mutation"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/sc8cbu.jpg"
+     ],
+     "cover": "https://cdn2.steamgriddb.com/grid/ab149ac1d55785f5fdafe1d43fd4026c.png",
+     "platform": "PS2",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/ab149ac1d55785f5fdafe1d43fd4026c.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/857c00e5e7481f131b40d64990775898.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/e9cb54cbc877fe2cf2bc1293d2ec1254.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/0b0f9e4246da3cb433b6f55dcbb5640a.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/f93377eb0523ea6a0cb96d6b7c780f59.png"
+     },
+     "title": ".hack//Outbreak"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/sc8cc1.jpg"
+     ],
+     "cover": "https://cdn2.steamgriddb.com/grid/27580af98cd9196210a71b02bf93a280.png",
+     "platform": "PS2",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/27580af98cd9196210a71b02bf93a280.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/bdc163b2e233eaf36e67d2fa2531bb75.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/c0db7643410e1a667d5e01868827a9af.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/58b5e1181aef482ae9d3f57afb3baa76.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/81461fe69cd10717207ac4001a06ed26.png"
+     },
+     "title": ".hack//Quarantine"
+    }
+   ],
+   "genres": [
+    "Action RPG",
+    "Beat 'em up",
+    "JRPG",
+    "RPG",
+    "Sci-fi"
+   ],
    "hack": "",
    "k": "toyz/piney_apples",
    "link": "https://github.com/Toyz/piney_apples",
@@ -98542,10 +98635,25 @@
     "Steam Deck"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Project .Hack",
+    ".Hack"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/26a6d47f3e01f6428a7467ad6f08f798.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4cf298280fa338aa99601829a948bf35.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/77dbda525242a07339101a7c6ac73495.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/9dc1fd73bd6dd81511860317734d2a74.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/63aa6680ffdbedff257a2c5bcb2cc27f.png"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/k6sp9em2cpwvkkwov8cm.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bkyrgmqrlxnksddoqjvi.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tvwarkyhlvlhbj8wqpuf.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/fhnpbiemldadjehgfr0a.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/awtmkowiw1desw0x6bgk.jpg"
+    ],
     "port": [
      "https://raw.githubusercontent.com/Toyz/piney_apples/HEAD/docs/images/launcher/library.png",
      "https://raw.githubusercontent.com/Toyz/piney_apples/HEAD/docs/images/launcher/building.png",
@@ -98557,7 +98665,7 @@
    },
    "source": "Decomp Buddy",
    "stars": 37,
-   "title": ".hack",
+   "title": ".hack//Infection",
    "type": "Recompilation"
   },
   {
@@ -99900,7 +100008,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 157,
+   "stars": 156,
    "title": "Halo: Combat Evolved",
    "type": "Recompilation"
   },
@@ -103842,7 +103950,7 @@
    "planned": [],
    "platform": "PC",
    "playable": true,
-   "pushed": "2026-12-02T07:05:18Z",
+   "pushed": "2026-12-02T07:38:17Z",
    "release": {
     "date": "2026-07-23T12:18:23Z",
     "pre": false,
@@ -106551,7 +106659,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 13,
+   "stars": 14,
    "title": "Illusion of Gaia",
    "type": "Recompilation"
   },
@@ -115232,7 +115340,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 126,
+   "stars": 128,
    "title": "Killzone",
    "type": "Recompilation"
   },
@@ -115440,7 +115548,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 189,
+   "stars": 190,
    "title": "Killzone 2 (Project Pyrrhus)",
    "type": "Recompilation"
   },
@@ -115515,7 +115623,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 198,
+   "stars": 199,
    "title": "Killzone 3",
    "type": "Recompilation"
   },
@@ -117735,7 +117843,7 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-02T07:14:24Z",
+   "pushed": "2026-12-02T07:26:22Z",
    "release": {
     "date": "2026-12-01T21:53:10Z",
     "pre": false,
@@ -119566,7 +119674,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-02T07:05:21Z",
+   "pushed": "2026-12-02T07:43:22Z",
    "release": {
     "date": "2026-12-01T17:14:09Z",
     "pre": false,
@@ -119599,7 +119707,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 39,
+   "stars": 40,
    "title": "Koudelka",
    "type": "Recompilation"
   },
@@ -120245,7 +120353,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 2057,
+   "stars": 2058,
    "title": "Lantern Engine",
    "type": "Recompilation"
   },
@@ -121332,7 +121440,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-11-29T02:31:01Z",
+   "pushed": "2026-12-02T07:32:21Z",
    "release": {
     "date": "2026-11-29T02:31:01Z",
     "pre": false,
@@ -127654,7 +127762,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 0,
+   "stars": 1,
    "title": "Mario Kart: Double Dash!!",
    "type": "Recompilation"
   },
@@ -128160,7 +128268,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Kart%20Wii%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "Mario Kart Wii and Retro Rewind, native for iOS, iPadOS, macOS, tvOS, and Android.",
+   "desc": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "features": [
     "hfr",
     "kbm",
@@ -134755,8 +134863,11 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar47k4.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar1teh.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20%28USA%29.png",
    "coverThumb": "",
    "desc": "Megaman 1-6 NES Recompile",
    "features": [
@@ -134764,8 +134875,91 @@
     "kbm"
    ],
    "firstSeen": "2026-11-29",
-   "games": [],
-   "genres": [],
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1vkd.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3nw9.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%202%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/16266c6156a9fda5bbd9ea9a566042bd.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/4eb82f891b344474e99cab5955f075d7.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/bc4cf560a9a3cdedc711f36c1eb6dc24.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/1d47a22cf09ca6de619b7623f90b40b5.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/216c7a1fad5dc4b1a2be2df9820337af.png"
+     },
+     "title": "Mega Man 2"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3p52.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3p53.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%203%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/d497074d65a576a26b5f1a9e1a2306ce.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/dcf3219715a7c9cd9286f19db46f2384.jpg",
+      "icon": "https://cdn2.steamgriddb.com/icon/c95192fae3dee1111325172a910a2fb4.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/bcfa8a783aaf938cdef361634d5f9289.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/90b48f1349008108b07d293210fec411.png"
+     },
+     "title": "Mega Man 3"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1vht.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%204%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/f98e878a46c6cf03660a2ee4ed9925b4.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/b6c6b4ece51209d4144d55b6bd569293.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/4b8e7d883cab11f330259c93a813a960.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/89d29b60192d1138df19ad3521fe5a29.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/61d9bc3d1e7f56bd7c4e71a11581d43b.png"
+     },
+     "title": "Mega Man 4"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1ktb.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%205%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/d875f401fc66d7fe96649715edda117a.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/4042483f5c2c4015e2a6abd47aa76b6f.jpg",
+      "icon": "https://cdn2.steamgriddb.com/icon/8420d359404024567b5aefda1231af24.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/32eb8eda89071d04050d7d6020c5c920.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/e6e2a0dc8cd78a041463c07171c460b3.png"
+     },
+     "title": "Mega Man 5"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1tek.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3pcu.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%206%20%28USA%29.png",
+     "platform": "NES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/a0b8baaadb45895ea51d461f7d9670ff.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/62dc8116091a39428cf634860718926c.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/7c4bf50b715509a963ce81b168ca674b.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/81dae96e79ec97a41a71b87f6abd8968.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/8852c526a9fc69b287837b28ca90fb2f.png"
+     },
+     "title": "Mega Man 6"
+    }
+   ],
+   "genres": [
+    "Platformer",
+    "Sci-fi",
+    "Shooter"
+   ],
    "hack": "",
    "k": "oo-00/hippoman",
    "link": "https://github.com/oo-00/HippoMan",
@@ -134789,10 +134983,25 @@
     "Linux"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Mega Man"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/20f16dbde9f389fb902074b9a48881a3.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/8f187f643090a53e52550571a8e92ad8.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/41ab1b1d6bf108f388dfb5cd282fb76c.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/8767bccb1ff4231a9962e3914f4f1f8f.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f8bd0d04f5c94f491f4a422b4e6ad4ba.png"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bek1gfoerr7bxd9yc395.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/df1ya05xqaqpjykn44uw.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/u1znlefssdqbdy6mjg3r.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dxfw4jlkle63fpi5mwhe.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/pgdmmwmni3ihpjcsvasc.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/heqe4qdhqlcnafxuvyaj.jpg"
+    ],
     "port": [
      "https://raw.githubusercontent.com/oo-00/HippoMan/HEAD/docs/screenshots/collage.png",
      "https://raw.githubusercontent.com/oo-00/HippoMan/HEAD/docs/screenshots/widescreen-mm3.png",
@@ -134804,7 +135013,7 @@
    },
    "source": "Decomp Buddy",
    "stars": 0,
-   "title": "Mega Man 1-6",
+   "title": "Mega Man",
    "type": "Recompilation"
   },
   {
@@ -136272,6 +136481,111 @@
    },
    "source": "Port Watch",
    "stars": 247,
+   "title": "Mega Man X",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar64s7.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar64s9.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Native port of three SNES action platformers, recompiled from your own ROMs",
+   "features": [
+    "aspect",
+    "kbm"
+   ],
+   "firstSeen": "2026-11-20",
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar64rt.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar64ru.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X2%20%28USA%29.png",
+     "platform": "SNES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/57f4d23254d9780556c05dd9e5bf1deb.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/6b45cf467a9c88001159a826e92c7437.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/2e310f292c162dece16e5936ffde36e8.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/abc99d6b9938aa86d1f30f8ee0fd169f.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/fffe56994e6be696722539f962415cd2.png"
+     },
+     "title": "Mega Man X2"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar64rp.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar64rh.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X3%20%28USA%29.png",
+     "platform": "SNES",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/5efae0e101b4cd69f60057c3ac7e81d7.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/c55b6c80b9a641b3e91d6d261b43039a.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/4c1062cc42d7e3c64306cbee964db44f.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/1109f8734e117143a570a8bf9f8c47b2.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/0247bae5e9f86be8dea02eb34b6ad8f1.png"
+     },
+     "title": "Mega Man X3"
+    }
+   ],
+   "genres": [
+    "Adventure",
+    "Platformer",
+    "Sci-fi",
+    "Shooter"
+   ],
+   "hack": "",
+   "k": "y4my4my4m/trio",
+   "link": "https://github.com/y4my4my4m/trio",
+   "mirrors": [],
+   "note": "The README calls them game 1-3; the ROM checksums are Mega Man X, X2 and X3 (USA).",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "SNES",
+   "playable": true,
+   "pushed": "2026-11-20T18:18:27Z",
+   "release": {
+    "date": "2026-11-20T18:18:28Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/y4my4my4m/trio/releases/tag/v0.1.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Mega Man",
+    "Mega Man X"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/fc633988c24c64a9e18168a7c035d3ba.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/87fb64db8a74fa38e6778aea4d9e0f6c.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/6a461cf7f5c0a4c39fa55aad0067f12f.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/83187550749e6b8024a097630f9d4722.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/d7788854e8fd88bc1225f1deaa1fc994.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/smgixjoe71icmdvjpgyu.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xjahpsle0291kbpuvdeu.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/vw3co8pwtssoirtrkzd8.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/elpd7fhc1anuj2qvlmud.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ene5wnuk10hwxdrroyta.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/pbm3cfwearef4ryug9yh.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 1,
    "title": "Mega Man X",
    "type": "Recompilation"
   },
@@ -138817,7 +139131,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 303,
+   "stars": 304,
    "title": "Metal Gear Solid: The Twin Snakes",
    "type": "Recompilation"
   },
@@ -138855,7 +139169,7 @@
    ],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-02T07:14:54Z",
+   "pushed": "2026-12-02T07:28:37Z",
    "release": {
     "date": "2026-12-02T07:14:36Z",
     "pre": false,
@@ -141397,7 +141711,7 @@
    "planned": [],
    "platform": "3DS",
    "playable": true,
-   "pushed": "2026-12-02T06:33:30Z",
+   "pushed": "2026-12-02T07:31:13Z",
    "release": {
     "date": "2026-11-28T23:00:31Z",
     "pre": false,
@@ -147612,14 +147926,22 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar3n9t.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar3n9r.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/d1264032e531cc6ad88aaa7413314bb5.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/d1264032e531cc6ad88aaa7413314bb5.jpg",
    "desc": "recomp",
    "features": [],
    "firstSeen": "2026-12-01",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Horror",
+    "Shoot 'em up",
+    "Shooter",
+    "Third-person shooter"
+   ],
    "hack": "",
    "k": "maxdeadbear/monster-madness-revenge-of-suburbia",
    "link": "https://github.com/MaxDeadBear/Monster-Madness-revenge-of-suburbia",
@@ -147642,15 +147964,29 @@
     "Windows"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Monster Madness"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/d1264032e531cc6ad88aaa7413314bb5.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/3761c0f57062b5922495d57f1d638a34.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e9b2bb8a987ae27a05fd0607d3905a42.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/40d386005d33c35149f64cbedc741d6c.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/6a9072ae665c731bf5a5585169cab99e.jpg"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/e743jvdm0vh93y1ii8tq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx5r0.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx5qy.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx5qz.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx5r1.jpg"
+    ],
     "port": []
    },
    "source": "Decomp Buddy",
    "stars": 3,
-   "title": "Monster Madness",
+   "title": "Monster Madness: Battle for Suburbia",
    "type": "Recompilation"
   },
   {
@@ -150327,17 +150663,23 @@
    "games": [
     {
      "art": [],
-     "cover": "",
+     "cover": "https://cdn2.steamgriddb.com/grid/45a1d3689367622a794c989734bc71d9.png",
      "platform": "Arcade",
-     "sgdb": {},
-     "title": "Mushihimesama Futari Ver 1.5"
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/45a1d3689367622a794c989734bc71d9.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/f3b62dad1673133797b415fd613eda34.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/af5ac7432f2b60611a2b2081da85bdc0.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/d83db5f35f6ff3433edc33b58e6af6e0.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/52b230b9a9bdc6d42d3944566d615916.png"
+     },
+     "title": "Mushihimesama Futari"
     },
     {
      "art": [],
      "cover": "",
      "platform": "Arcade",
      "sgdb": {},
-     "title": "Mushihimesama Futari Black Label - Another Ver"
+     "title": "Mushihimesama Futari Black Label"
     }
    ],
    "genres": [
@@ -153203,10 +153545,10 @@
    "playable": true,
    "pushed": "2026-12-02T07:20:45Z",
    "release": {
-    "date": "2026-12-01T05:12:09Z",
+    "date": "2026-12-02T07:28:31Z",
     "pre": false,
-    "tag": "v0.3.0",
-    "url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/tag/v0.3.0"
+    "tag": "v0.3.1",
+    "url": "https://github.com/PlayingKarrde/NBAShowtime-Recomp/releases/tag/v0.3.1"
    },
    "risk": null,
    "runsOn": [
@@ -159385,7 +159727,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 379,
+   "stars": 380,
    "title": "Ninja Gaiden II",
    "type": "Recompilation"
   },
@@ -159522,6 +159864,73 @@
    },
    "source": "Port Watch",
    "stars": 90,
+   "title": "Ninja Gaiden II",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7mp.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/952316a1c27f03d5b6cd9d6d530d1ee2.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/952316a1c27f03d5b6cd9d6d530d1ee2.jpg",
+   "desc": "Ninja Gaiden II (Xbox 360) statically recompiled for PS5 homebrew - a PS5 port of Ninja's Dawn. Bring your own copy of the game.",
+   "features": [
+    "dlc",
+    "hfr",
+    "res"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Beat 'em up"
+   ],
+   "hack": "",
+   "k": "yaibakamikaze/ninjas-dawn-ps5",
+   "link": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [
+    "tex"
+   ],
+   "platform": "Xbox 360",
+   "playable": true,
+   "pushed": "2026-10-18T16:48:31Z",
+   "release": {
+    "date": "2026-10-18T04:46:17Z",
+    "pre": false,
+    "tag": "v0.1.4-alpha",
+    "url": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5/releases/tag/v0.1.4-alpha"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "PS5"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Ninja Gaiden"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/952316a1c27f03d5b6cd9d6d530d1ee2.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/2b763a9f0c775cd353c1bea1c613ef49.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/a952ddeda0b7e2c20744e52e728e5594.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/cffa2aeddbf5f50f1d93641db49a68c2.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/513cbbafd10c0f1ca4ad37ba2ebd7e2e.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8kx3.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8kx4.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/mdrfjj6xcvwoc8jwvcyq.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 3,
    "title": "Ninja Gaiden II",
    "type": "Recompilation"
   },
@@ -159924,56 +160333,6 @@
   {
    "archived": false,
    "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Ninja Gaiden II (Xbox 360) statically recompiled for PS5 homebrew - a PS5 port of Ninja's Dawn. Bring your own copy of the game.",
-   "features": [
-    "dlc",
-    "hfr",
-    "res"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "yaibakamikaze/ninjas-dawn-ps5",
-   "link": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [
-    "tex"
-   ],
-   "platform": "Xbox 360",
-   "playable": true,
-   "pushed": "2026-10-18T16:48:31Z",
-   "release": {
-    "date": "2026-10-18T04:46:17Z",
-    "pre": false,
-    "tag": "v0.1.4-alpha",
-    "url": "https://github.com/YaibaKamikaze/ninjas-dawn-ps5/releases/tag/v0.1.4-alpha"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "PS5"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 3,
-   "title": "Ninja's Dawn for PS5",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Ninja%20-%20Shadow%20of%20Darkness%20%28USA%29.png",
    "coverThumb": "",
    "desc": "Static recompilation of Ninja - Shadow of Darkness (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -160023,6 +160382,67 @@
    "source": "Decomp Buddy",
    "stars": 0,
    "title": "Ninja: Shadow of Darkness",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar5tuk.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar5tul.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/5a0d91cfb5130f9df5af12d46450f6f9.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/5a0d91cfb5130f9df5af12d46450f6f9.jpg",
+   "desc": "A recomp of the original Gun Ball (also known as Nitro Ball in the US)",
+   "features": [
+    "kbm",
+    "res"
+   ],
+   "firstSeen": "2026-11-28",
+   "games": [],
+   "genres": [
+    "Arcade",
+    "Sci-fi",
+    "Shooter"
+   ],
+   "hack": "",
+   "k": "alexgbor/gunball-recomp",
+   "link": "https://github.com/alexgbor/GunBall-Recomp",
+   "mirrors": [],
+   "note": "Gun Ball in Japan.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "Arcade",
+   "playable": true,
+   "pushed": "2026-11-28T01:53:33Z",
+   "release": {
+    "date": "2026-11-28T01:53:36Z",
+    "pre": false,
+    "tag": "v0.2.0",
+    "url": "https://github.com/alexgbor/GunBall-Recomp/releases/tag/v0.2.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/5a0d91cfb5130f9df5af12d46450f6f9.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/647b2160eb4e6908a9ddb2e1ad796aae.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/46e951b4afac82bcc49cc3fa8065f65b.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/04e5d992d17eae3885fd00137a0b7316.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc137ty.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 0,
+   "title": "Nitro Ball",
    "type": "Recompilation"
   },
   {
@@ -162714,7 +163134,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 88,
+   "stars": 89,
    "title": "Panzer Dragoon Orta",
    "type": "Recompilation"
   },
@@ -162954,7 +163374,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-02T06:09:08Z",
+   "pushed": "2026-12-02T07:41:29Z",
    "release": {
     "date": "2026-12-02T05:53:17Z",
     "pre": false,
@@ -165464,6 +165884,78 @@
     "mods",
     "online"
    ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "First-person shooter",
+    "Sci-fi",
+    "Shooter",
+    "Stealth",
+    "Tactics"
+   ],
+   "hack": "",
+   "k": "oneup03/perfect_dark_3d",
+   "link": "https://github.com/oneup03/perfect_dark_3D",
+   "mirrors": [],
+   "note": "Stereoscopic 3D version of the Perfect Dark port.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "N64",
+   "playable": true,
+   "pushed": "2026-09-04T20:11:22Z",
+   "release": {
+    "date": "2026-05-20T05:25:52Z",
+    "pre": true,
+    "tag": "ci-dev-build",
+    "url": "https://github.com/oneup03/perfect_dark_3D/releases/tag/ci-dev-build"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Perfect Dark"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/f2eaa301f9c53bb10fb8e5b9d3d0ea9c.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/eb454ad6be830064d49727814426bb6e.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/64314c17210c549a854f1f1c7adce8b6.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/5590ca803d2831d2a3dff3fa3eaca6f4.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/9df811bc0ec3cd1b8ce8e8f1bab30be4.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/qgymwdn8d4eumgy3sinr.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/wbt0qr3k2yc5ekwmqgjm.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/hclz5xo5lajlfflmqvcr.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/oonmhnivi2rbdwusgdox.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 4,
+   "title": "Perfect Dark",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar21zm.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Perfect%20Dark%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "work in progress port of n64decomp/perfect_dark to modern platforms",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "online"
+   ],
    "firstSeen": "before",
    "games": [],
    "genres": [
@@ -165597,57 +166089,6 @@
    "stars": 62,
    "title": "Perfect Dark (Perfect Dark XBLA PC Recomp)",
    "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "work in progress port of n64decomp/perfect_dark to modern platforms",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "online"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "oneup03/perfect_dark_3d",
-   "link": "https://github.com/oneup03/perfect_dark_3D",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "N64",
-   "playable": true,
-   "pushed": "2026-09-04T20:11:22Z",
-   "release": {
-    "date": "2026-05-20T05:25:52Z",
-    "pre": true,
-    "tag": "ci-dev-build",
-    "url": "https://github.com/oneup03/perfect_dark_3D/releases/tag/ci-dev-build"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "macOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 4,
-   "title": "perfect dark recompiled stereoscopic 3d",
-   "type": "Decompilation"
   },
   {
    "archived": false,
@@ -170298,7 +170739,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 1476,
+   "stars": 1478,
    "title": "Pokémon Fulldex",
    "type": "Recompilation"
   },
@@ -171589,6 +172030,82 @@
    "source": "Decomp Buddy",
    "stars": 31,
    "title": "Pokémon Pinball: Ruby & Sapphire",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar5ijo.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar5myb.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/508a5546c79a5098d121e81010e9bfd0.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/508a5546c79a5098d121e81010e9bfd0.jpg",
+   "desc": "",
+   "features": [
+    "dlss",
+    "fsr",
+    "hdr",
+    "hfr",
+    "kbm",
+    "mods",
+    "online",
+    "res"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Sandbox",
+    "Simulation"
+   ],
+   "hack": "",
+   "k": "969981/recompia",
+   "link": "https://github.com/969981/Recompia",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [
+    "aspect",
+    "tex"
+   ],
+   "platform": "Switch 2",
+   "playable": true,
+   "pushed": "2026-12-02T02:45:03Z",
+   "release": {
+    "date": "2026-12-01T22:56:06Z",
+    "pre": true,
+    "tag": "v0.22.1-rc.3051",
+    "url": "https://github.com/969981/Recompia/releases/tag/v0.22.1-rc.3051"
+   },
+   "risk": null,
+   "runsOn": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Pokémon"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/508a5546c79a5098d121e81010e9bfd0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4451fa5f04be94bb9bf84086319bada0.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/94b073bcf6fe7503ef412efce51726c9.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/b2169bea68921bc0f0bfa9a964494a6b.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/d317e81b7a62f1ea314d54e4057af13a.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz3wg.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz3wh.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 0,
+   "title": "Pokémon Pokopia",
    "type": "Recompilation"
   },
   {
@@ -173006,7 +173523,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mischief%20Makers%20%28USA%29.png",
      "platform": "N64",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/9f393794277e9179468aad98ce4eb57f.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/6af4fc014bd8b2c00572f5149fc7f522.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/3980c69a4aef759ee74a882fe274dc84.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/b16e8712b35e498857df08af3944b127.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/b8dd669b1ae9049e3101e504cfa86911.png"
+     },
      "title": "Mischief Makers"
     }
    ],
@@ -173388,7 +173911,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Black%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
      "platform": "DS",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/72568a7a2d08578a55a17cd420488d12.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/0adbfc15ded7e9d183c206ecf5681b15.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/f4cbadcb99fd2c1fc88b97adfae24854.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/d9b1655c134b831076d6c45620a78c33.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/badd19632187c6ce058e95cd04cb85fe.png"
+     },
      "title": "Pokémon Black Version 2"
     }
    ],
@@ -173527,6 +174056,74 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20X%20%28USA%29.png",
    "coverThumb": "",
+   "desc": "",
+   "features": [
+    "hfr",
+    "mods",
+    "tex"
+   ],
+   "firstSeen": "2026-12-02T07:13:54Z",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "JRPG",
+    "Open world",
+    "RPG",
+    "Sci-fi",
+    "Strategy"
+   ],
+   "hack": "",
+   "k": "jhounson77/pokemonx-recompandroid",
+   "link": "https://github.com/jhounson77/PokemonX-RecompAndroid",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "3DS",
+   "playable": true,
+   "pushed": "2026-11-16T14:27:18Z",
+   "release": {
+    "date": "2026-11-16T14:27:18Z",
+    "pre": false,
+    "tag": "v0.1.2",
+    "url": "https://github.com/jhounson77/PokemonX-RecompAndroid/releases/tag/v0.1.2"
+   },
+   "risk": null,
+   "runsOn": [
+    "Android"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Pokémon"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/db5b8809adfe08d1a09022ef03516cf0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/0a4050ad129d064cf623202aabec8949.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/cde10036088c0b7354dcc9ae662f154d.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/cd87e7d315277657c77ea32ec11321ad.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/644caa5ff1e3ae07e414b40192f47807.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ieqymo6txpycohvgfrbz.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/hkxnbcx1zxgnuwbf7qhv.jpg"
+    ],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 11,
+   "title": "Pokémon X",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar1i1g.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Pokemon%20X%20%28USA%29.png",
+   "coverThumb": "",
    "desc": "RE:DEX: Pokémon X and Y (3DS) recompiled to native PC, with a shared X/Y cross-play online world. Rust. Bring your own dump.",
    "features": [
     "hfr",
@@ -173604,53 +174201,6 @@
    "source": "Decomp Buddy",
    "stars": 0,
    "title": "Pokémon X",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "",
-   "features": [
-    "hfr",
-    "mods",
-    "tex"
-   ],
-   "firstSeen": "2026-12-02T07:13:54Z",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "jhounson77/pokemonx-recompandroid",
-   "link": "https://github.com/jhounson77/PokemonX-RecompAndroid",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "3DS",
-   "playable": true,
-   "pushed": "2026-11-16T14:27:18Z",
-   "release": {
-    "date": "2026-11-16T14:27:18Z",
-    "pre": false,
-    "tag": "v0.1.2",
-    "url": "https://github.com/jhounson77/PokemonX-RecompAndroid/releases/tag/v0.1.2"
-   },
-   "risk": null,
-   "runsOn": [
-    "Android"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 11,
-   "title": "Pokémon X and Y (Pokémon X Recomp Android)",
    "type": "Recompilation"
   },
   {
@@ -173785,7 +174335,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 127,
+   "stars": 128,
    "title": "Pokémon XD: Gale of Darkness",
    "type": "Recompilation"
   },
@@ -175994,7 +176544,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mischief%20Makers%20%28USA%29.png",
      "platform": "N64",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/9f393794277e9179468aad98ce4eb57f.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/6af4fc014bd8b2c00572f5149fc7f522.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/3980c69a4aef759ee74a882fe274dc84.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/b16e8712b35e498857df08af3944b127.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/b8dd669b1ae9049e3101e504cfa86911.png"
+     },
      "title": "Mischief Makers"
     }
    ],
@@ -176079,9 +176635,15 @@
      "art": [
       "https://images.igdb.com/igdb/image/upload/t_1080p/ar3vl5.jpg"
      ],
-     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5sfi.jpg",
+     "cover": "https://cdn2.steamgriddb.com/grid/181426fbde5526374ea654b59c16577e.png",
      "platform": "Switch",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/181426fbde5526374ea654b59c16577e.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/de98be2c4c6a599dc862cac42b8e0566.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/c7df17fec7f8dd06225ca0ddba90449e.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/30d228abb9fff86574a9c26c5e00ec73.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/083ea321dc858429dc0368ecc003a480.png"
+     },
      "title": "Pokemon Scarlet"
     }
    ],
@@ -176238,6 +176800,7 @@
    "features": [
     "aa",
     "aspect",
+    "gyro",
     "hfr",
     "kbm",
     "mods",
@@ -176259,12 +176822,12 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2026-11-10T00:49:20Z",
+   "pushed": "2026-12-02T07:30:03Z",
    "release": {
-    "date": "2026-11-10T00:48:17Z",
+    "date": "2026-12-02T07:29:27Z",
     "pre": true,
-    "tag": "v0.3.0-alpha",
-    "url": "https://github.com/Dvrkie13/SparkPark/releases/tag/v0.3.0-alpha"
+    "tag": "v0.4.0-alpha",
+    "url": "https://github.com/Dvrkie13/SparkPark/releases/tag/v0.4.0-alpha"
    },
    "risk": null,
    "runsOn": [
@@ -176480,64 +177043,6 @@
    "source": "Decomp Buddy",
    "stars": 3,
    "title": "Poker Smash",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "",
-   "features": [
-    "dlss",
-    "fsr",
-    "hdr",
-    "hfr",
-    "kbm",
-    "mods",
-    "online",
-    "res"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "969981/recompia",
-   "link": "https://github.com/969981/Recompia",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [
-    "aspect",
-    "tex"
-   ],
-   "platform": "Switch 2",
-   "playable": true,
-   "pushed": "2026-12-02T02:45:03Z",
-   "release": {
-    "date": "2026-12-01T22:56:06Z",
-    "pre": true,
-    "tag": "v0.22.1-rc.3051",
-    "url": "https://github.com/969981/Recompia/releases/tag/v0.22.1-rc.3051"
-   },
-   "risk": null,
-   "runsOn": [
-    "macOS",
-    "Windows",
-    "Linux",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 0,
-   "title": "Pokopia",
    "type": "Recompilation"
   },
   {
@@ -182064,7 +182569,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 216,
+   "stars": 217,
    "title": "Ratchet & Clank: A Crack in Time",
    "type": "Recompilation"
   },
@@ -182805,7 +183310,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 188,
+   "stars": 189,
    "title": "Ratchet & Clank: Tools of Destruction",
    "type": "Recompilation"
   },
@@ -187756,7 +188261,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 154,
+   "stars": 155,
    "title": "Resistance: Fall of Man",
    "type": "Recompilation"
   },
@@ -194791,7 +195296,7 @@
    "planned": [],
    "platform": "Virtual Boy",
    "playable": true,
-   "pushed": "2026-12-02T07:12:10Z",
+   "pushed": "2026-12-02T07:33:47Z",
    "release": {
     "date": "2026-11-01T21:18:25Z",
     "pre": true,
@@ -197843,7 +198348,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 32,
+   "stars": 33,
    "title": "Shadow Tower Abyss",
    "type": "Recompilation"
   },
@@ -198748,7 +199253,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-02T07:00:39Z",
+   "pushed": "2026-12-02T07:45:05Z",
    "release": {
     "date": "2026-11-27T10:06:29Z",
     "pre": true,
@@ -198855,7 +199360,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 9,
+   "stars": 10,
    "title": "Shining Force EXA",
    "type": "Recompilation"
   },
@@ -199004,7 +199509,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 12,
+   "stars": 13,
    "title": "Shining Force Neo",
    "type": "Recompilation"
   },
@@ -199868,6 +200373,79 @@
   {
    "archived": false,
    "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6e7t.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Silent Hill Online: co-op and online play for the Silent Hill 1 PC port, with automatic builds on every push.",
+   "features": [
+    "kbm",
+    "mods",
+    "online"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Puzzle",
+    "Survival",
+    "Survival horror"
+   ],
+   "hack": "",
+   "k": "slickamogus/silenthill-online",
+   "link": "https://github.com/SlickAmogus/silenthill-online",
+   "mirrors": [],
+   "note": "Co-op and online play for the Silent Hill PC port.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "PS1",
+   "playable": true,
+   "pushed": "2026-11-30T22:10:55Z",
+   "release": {
+    "date": "2026-10-28T13:11:37Z",
+    "pre": true,
+    "tag": "server",
+    "url": "https://github.com/SlickAmogus/silenthill-online/releases/tag/server"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "iOS",
+    "Android"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Silent Hill"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/1aed88b7fdc56b77d7971de724e7c6d0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/b7d0858d41a6c29b873e4aba411e6d04.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/4734ba6f3de83d861c3176a6273cac6d.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/8d34201a5b85900908db6cae92723617.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/26b4c226cdeb353c5b49ca993af3456e.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89pv.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89pu.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89pt.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89ps.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89px.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc89pr.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 7,
+   "title": "Silent Hill",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar4kdv.jpg",
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar4kdy.jpg"
    ],
@@ -200530,56 +201108,6 @@
    "source": "Decomp Buddy",
    "stars": 7,
    "title": "Silent Hill: Homecoming",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Silent Hill Online: co-op and online play for the Silent Hill 1 PC port, with automatic builds on every push.",
-   "features": [
-    "kbm",
-    "mods",
-    "online"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "slickamogus/silenthill-online",
-   "link": "https://github.com/SlickAmogus/silenthill-online",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "PS1",
-   "playable": true,
-   "pushed": "2026-11-30T22:10:55Z",
-   "release": {
-    "date": "2026-10-28T13:11:37Z",
-    "pre": true,
-    "tag": "server",
-    "url": "https://github.com/SlickAmogus/silenthill-online/releases/tag/server"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "iOS",
-    "Android"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 7,
-   "title": "Silent Hill Online",
    "type": "Recompilation"
   },
   {
@@ -206252,12 +206780,12 @@
    "planned": [],
    "platform": "Dreamcast",
    "playable": true,
-   "pushed": "2026-12-02T07:10:54Z",
+   "pushed": "2026-12-02T07:46:06Z",
    "release": {
-    "date": "2026-12-02T07:10:55Z",
+    "date": "2026-12-02T07:46:06Z",
     "pre": true,
-    "tag": "research-9838aeded6c4-6411a556",
-    "url": "https://github.com/wigwoo1/Sonic-Adventure-DC-Decomp/releases/tag/research-9838aeded6c4-6411a556"
+    "tag": "research-c546897ccd35-432da106",
+    "url": "https://github.com/wigwoo1/Sonic-Adventure-DC-Decomp/releases/tag/research-c546897ccd35-432da106"
    },
    "risk": null,
    "runsOn": [
@@ -208755,7 +209283,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 1023,
+   "stars": 1024,
    "title": "Sonic the Hedgehog (2006)",
    "type": "Recompilation"
   },
@@ -210361,7 +210889,13 @@
    "series": [
     "South Park"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/854f9c56ec74ac40c9275ef89924b65e.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/34d040f18b62a4161727b96a6e87a2b1.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/185c61d8cf01c01ddf5f7ba337f72084.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/d3205d8cbe0734795e252aada48f23a8.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f81398ac7249eab440df0219892f3dd5.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6h2q.jpg",
@@ -212706,7 +213240,13 @@
     "Splinter Cell",
     "Tom Clancy’s"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/0a2344aa9cd83016f0066d8f316709f7.jpg",
+    "hero": "https://cdn2.steamgriddb.com/hero/eed7c97a9088131b8728a09585df953b.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/1d7be124bc3120bfc297c9978349f919.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/2d5f5eeb6cc682eb0fc3e18955791e51.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/c499c3b45528cfeadc515cfc584fadce.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dnlhcjmuzjpd4cpvs3iq.jpg",
@@ -212774,7 +213314,13 @@
     "Splinter Cell",
     "Tom Clancy’s"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/0a2344aa9cd83016f0066d8f316709f7.jpg",
+    "hero": "https://cdn2.steamgriddb.com/hero/eed7c97a9088131b8728a09585df953b.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/1d7be124bc3120bfc297c9978349f919.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/2d5f5eeb6cc682eb0fc3e18955791e51.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/c499c3b45528cfeadc515cfc584fadce.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scerot.jpg",
@@ -214173,7 +214719,13 @@
    "series": [
     "SSX"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/4f43d7bebba69c5ff517f4eeb08d37e1.jpg",
+    "hero": "https://cdn2.steamgriddb.com/hero/475820c2296dc914143683e9edbce43b.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/7c72b3b74029b369b7a04864b098456d.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/eb453b86e59bbc3c6c3ec9f352469319.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f8904f7a89042deb440499caae194d40.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc9e6i.jpg",
@@ -214380,7 +214932,13 @@
    "series": [
     "SSX"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/14a7008203a7a8e4ebb7abb51a4b4637.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/eecccd8ff4107946c78d42265cd474b5.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/274876dfa85389aab17964b8766c37fc.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/7792a0500b5aabb4b072d113a160d200.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/634c0039156f3bd945009a9f8ebcb255.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/yxzkoi3pnvxkg7b5xdh3.jpg",
@@ -215115,7 +215673,13 @@
    "series": [
     "Star Fox"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/59b1f821289f6c9d5780419bc58c81e9.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/9520d48be4ddbdfa432cb99ce1ad66ac.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9d7929981ee34fdd2d0096997655d721.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/f60a85fd51a24ee0f10af815a61cc252.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/4c4bab2b2c83b4d9c2d1a4acabec78cd.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc137rj.jpg",
@@ -215873,7 +216437,13 @@
    "series": [
     "Star Fox"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/9122b7acc2588eff1d20211ce8fb8798.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/44adaadb095f40b587f4b409ac55799b.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9fbcbcb41e52efd7dbcb96e8a5c4cb63.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/ad3019b856147c17e82a5bead782d2a8.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/2c42c18f166d989a8a9127ab8e190dc4.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/jtsefknmlxh6p47b5cci.jpg",
@@ -216464,7 +217034,13 @@
    "series": [
     "Star Ocean"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/982d9c958a5295307675ebff615d7523.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/0707e862381ff0fc0615e66bdd70d712.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/9c07be70dc811ca856a2ed8dfa52d5e9.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/844ed663fb3414e2edf80e71a87fa5ae.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f169d65bf47a006cdbe1b7d92d0fa682.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ag0yfckepzuskv9c8gqo.jpg",
@@ -217821,7 +218397,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Star%20Wars%20-%20Episode%20I%20-%20Racer%20%28USA%29.png",
      "platform": "Dreamcast",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/8eca87f2599ea6fbd451a71efb9139fe.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/4494e258294a0d913365852a55df4306.jpg",
+      "icon": "https://cdn2.steamgriddb.com/icon/32639db9ccbc0455d0fb654e7bbdfc05.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/948d25d346008436180931cd87fb5cf1.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/43f6a5ba0d51c9c26359ee4bb97ee5dc.png"
+     },
      "title": "Star Wars Episode I: Racer"
     }
    ],
@@ -217858,7 +218440,12 @@
     "Star Wars: Racer",
     "Star Wars"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/c16c88b97d52dccae6324e5ce52f9de6.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/7bf5fce64259322e1ba2775fc88ec85b.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/fa13feb612109054f4cf3e24678326f5.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/1104eb2213fe05ad89a42cf780dc15f8.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/swmo0bhvzbp4wlcwhv9k.jpg",
@@ -219054,7 +219641,7 @@
    "planned": [],
    "platform": "Arcade",
    "playable": true,
-   "pushed": "2026-12-02T06:25:34Z",
+   "pushed": "2026-12-02T07:39:16Z",
    "release": {
     "date": "2026-12-01T19:18:41Z",
     "pre": true,
@@ -219146,7 +219733,13 @@
     "Street Fighter Alpha",
     "Street Fighter"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/462f3e90d719b84b542de1d768d97110.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/697782646a61d39ff18134e51fe7db85.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/fbf98c63c28f6361176e8ffeffa5d993.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/331cc28f8747a032890d0429b5a5f0e5.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/df193a49317e95704244d5e88c7a6902.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/a8j9exyykl3tmqmas5bd.jpg",
@@ -219409,7 +220002,13 @@
     "Street Fighter",
     "Street Fighter Alpha"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/ae6a4a6014477b7bd45df64152491e23.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/06a15eb1c3836723b53e4abca8d9b879.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9c4bb5ae42649e38328ce95c07849ed6.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/30ee748d38e21392de740e2f9dc686b6.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/3506709108e107543aa9fcf845daf0a6.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmivu.jpg",
@@ -221401,7 +222000,11 @@
    "series": [
     "Summer Carnival"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/9c5328edbfa6c1f8b33d604d895bde4b.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/a23931f8b93e01217c0951469015e3eb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/cd96dc3d2d26a64261c61c90717dbba9.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/chjfp2jfa2xxmiyvl4od.jpg",
@@ -221521,7 +222124,13 @@
    ],
    "runsOnFrom": "release",
    "series": [],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/0385463adce5f1040bb43d3ecfdc36c2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/c41a05ccfc63f388f051f64ba7d2337d.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/21d58309d158bcb0e3e70a3827221e7c.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/62b13042064da04e84da9adb4af5c341.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10wot.jpg",
@@ -221647,7 +222256,13 @@
     "Super Bomberman",
     "Bomberman"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/8b3a2e3f0b1a70be18606deff4841ae6.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/7c0036e55c70abef8439cf4a0b559ad9.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/008db531e809001f9e54d6ab03d0b264.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/c0f52c6624ae1359e105c8a5d8cd956a.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a56aaa84688618331d4b0e77756d6c0f.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dbdgrlyp3rz347yg4iuw.jpg",
@@ -222218,7 +222833,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-02T07:17:40Z",
+   "pushed": "2026-12-02T07:43:02Z",
    "release": {
     "date": "2026-11-30T07:59:57Z",
     "pre": false,
@@ -223493,7 +224108,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-12-02T07:11:49Z",
+   "pushed": "2026-12-02T07:44:22Z",
    "release": {
     "date": "2026-12-02T07:11:50Z",
     "pre": true,
@@ -224808,7 +225423,13 @@
     "Super Mario",
     "Mario Bros."
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/c5279e07367ef7ba59d6e772bfd9ac5d.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/07e1cd7dca89a1678042477183b7ac3f.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/6fc427bb84d8b27142a4519a5a9f3b9f.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/495dabfd0ca768a3c3abd672079f48b6.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/5d8dc5dbd84f605017f1c835da6031d7.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc856r.jpg",
@@ -225822,7 +226443,7 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2026-12-02T07:15:51Z",
+   "pushed": "2026-12-02T07:26:33Z",
    "release": {
     "date": "2026-11-23T23:15:40Z",
     "pre": false,
@@ -225873,7 +226494,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Mario%20Galaxy%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "Super Mario Galaxy: native for iOS, iPadOS, and MacOS.",
+   "desc": "Super Mario Galaxy, native on iPhone and iPad.",
    "features": [
     "aspect",
     "gyro",
@@ -226202,7 +226823,13 @@
     "Super Mario Bros.",
     "Super Mario"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/b2dcc16d7aa00b3a832b75dee5cba74c.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/8f87d4b94113d31b79513839ae5dbc3f.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/809317de9254f7fcbbd5f4e0788843e7.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/c54bc2ded4480856dc9f39bdcf35a3e7.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/e5e67491148eaa8690248e835173f0dc.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc85cd.jpg",
@@ -226261,7 +226888,13 @@
     "Super Mario Bros.",
     "Super Mario"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/634939760577ca8da325de06151f6281.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/6f43ca9ef6cd328df991fdcebd2be91c.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/f8901656b0f02a487c453b1479be1f46.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/b294504229c668e750dfcc4ea9617f0a.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f9815531bed3204d3efc14f39af84aa2.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc85m1.jpg",
@@ -227642,7 +228275,7 @@
    ],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-11-20T14:18:09Z",
+   "pushed": "2026-12-02T07:43:24Z",
    "release": {
     "date": "2026-11-20T14:18:10Z",
     "pre": false,
@@ -228064,7 +228697,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Mario%20Sunshine%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "Super Mario Sunshine on iPhone, iPad, Apple Silicon Mac, and tVOS through static recompilation and Metal.",
+   "desc": "Super Mario Sunshine on iPhone and iPad, running the game's decompiled code natively.",
    "features": [
     "aspect",
     "hfr",
@@ -228088,7 +228721,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-11-28T11:28:32Z",
+   "pushed": "2026-12-02T07:43:21Z",
    "release": {
     "date": "2026-11-28T10:51:56Z",
     "pre": false,
@@ -228324,7 +228957,13 @@
     "Mario Bros.",
     "Mario"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/f5e97c0193978d636807084bf658fc1c.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/3e04f019562baeb10f41e7b9fb14c6be.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9f98b5d11a0bf5d210347980d6f4c1e5.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/b33128cb0089003ddfb5199e1b679652.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/9a77ff2e2cc7f4a01f24f4d8779a12b9.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc882o.jpg",
@@ -229446,7 +230085,7 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-02T07:13:55Z",
+   "pushed": "2026-12-02T07:31:07Z",
    "release": {
     "date": "2026-11-25T20:01:30Z",
     "pre": false,
@@ -230053,7 +230692,13 @@
    "series": [
     "Super Robot Wars"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/a04d537e3370cbd34354661625535f51.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/1f77742aedaf308398dee85515b02990.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/1e42dfb8806e0516e7477527393ea48c.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/ec3ee47269256e060759e78dcd9ec866.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/990655a15baf09947bbf1e1d31427e28.png"
+   },
    "shots": {
     "original": [],
     "port": []
@@ -230111,7 +230756,12 @@
     "Gundam",
     "SD Gundam"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/d56414e75f4a46a315b93cc28bd181e5.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a52ddaefabd7928cc05b937bb19d98df.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/ccf4bb519754fa8ab8dbcec9960ab45a.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/102fae3568fdf6886bc74c449a105fd2.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sclld0.jpg",
@@ -230716,24 +231366,7 @@
     "online"
    ],
    "firstSeen": "2026-12-01",
-   "games": [
-    {
-     "art": [
-      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3p8d.jpg"
-     ],
-     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co214m.jpg",
-     "platform": "Wii",
-     "sgdb": {},
-     "title": "Project+"
-    },
-    {
-     "art": [],
-     "cover": "",
-     "platform": "Wii",
-     "sgdb": {},
-     "title": "Super Smash REX 0.5"
-    }
-   ],
+   "games": [],
    "genres": [
     "Fighting",
     "Platformer"
@@ -230742,7 +231375,7 @@
    "k": "760hdz-creator/project-nexus",
    "link": "https://github.com/760hdz-creator/Project-Nexus",
    "mirrors": [],
-   "note": "",
+   "note": "Also runs the Project+ and REX mods of Brawl.",
    "nsfw": false,
    "pcRelease": "",
    "planned": [],
@@ -230767,7 +231400,13 @@
     "Metroid",
     "Donkey Kong"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/d24296a1f65e4eedeb7b0426f1411cba.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a019af77fec797e53a29ce057455df30.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/2ca65f58e35d9ad45bf7f3ae5cfd08f1.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/c6f32964ed71a81a16b0c3e047350c06.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/7ae274a28e24581cfbfb60ec4ba722c2.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88fd.jpg",
@@ -231115,7 +231754,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Smash%20Bros.%20Melee%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "Super Smash Bros Melee, native on iOS and iPadOS.",
+   "desc": "Super Smash Bros. Melee, native on iPhone, iPad and Apple silicon Mac, with Slippi online play.",
    "features": [
     "aspect",
     "hfr",
@@ -231156,7 +231795,13 @@
     "Mario",
     "Donkey Kong"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6bc12f11f086c6c9dd8d09f936775fce.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d1a2a78180205c620020b4a4629607b2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/20f817b9520d57dd7b9f725537816cbb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a749e38f556d5eb1dc13b9221d1f994f.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bq.jpg",
@@ -231169,6 +231814,72 @@
    },
    "source": "Decomp Buddy",
    "stars": 59,
+   "title": "Super Smash Bros. Melee",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6gto.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6hjg.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Smash%20Bros.%20Melee%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Workspace for GD's Melee: launcher, release tooling, tests and research. The engine is at GurekamDhillon/melee (rust-port). No game data.",
+   "features": [],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Fighting",
+    "Platformer"
+   ],
+   "hack": "",
+   "k": "gurekamdhillon/gd-melee-workspace",
+   "link": "https://github.com/GurekamDhillon/gd-melee-workspace",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "GameCube",
+   "playable": true,
+   "pushed": "2026-11-30T06:24:01Z",
+   "release": {
+    "date": "2026-11-23T04:58:01Z",
+    "pre": true,
+    "tag": "rust-prealpha-2",
+    "url": "https://github.com/GurekamDhillon/gd-melee-workspace/releases/tag/rust-prealpha-2"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "Linux"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Super Smash Bros.",
+    "Mario",
+    "Donkey Kong"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6bc12f11f086c6c9dd8d09f936775fce.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d1a2a78180205c620020b4a4629607b2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/20f817b9520d57dd7b9f725537816cbb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a749e38f556d5eb1dc13b9221d1f994f.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bo.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bp.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bm.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bn.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 30,
    "title": "Super Smash Bros. Melee",
    "type": "Recompilation"
   },
@@ -231435,7 +232146,13 @@
     "Mario",
     "Donkey Kong"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6bc12f11f086c6c9dd8d09f936775fce.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d1a2a78180205c620020b4a4629607b2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/20f817b9520d57dd7b9f725537816cbb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a749e38f556d5eb1dc13b9221d1f994f.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bq.jpg",
@@ -231774,7 +232491,13 @@
     "Mario",
     "Donkey Kong"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6bc12f11f086c6c9dd8d09f936775fce.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d1a2a78180205c620020b4a4629607b2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e0688d13958a19e087e123148555e4b4.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/20f817b9520d57dd7b9f725537816cbb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a749e38f556d5eb1dc13b9221d1f994f.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc88bq.jpg",
@@ -232069,50 +232792,6 @@
    "source": "Port Watch",
    "stars": 226,
    "title": "Super Smash Bros. Melee (Melee Unlocked)",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Workspace for GD's Melee: launcher, release tooling, tests and research. The engine is at GurekamDhillon/melee (rust-port). No game data.",
-   "features": [],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "gurekamdhillon/gd-melee-workspace",
-   "link": "https://github.com/GurekamDhillon/gd-melee-workspace",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "GameCube",
-   "playable": true,
-   "pushed": "2026-11-30T06:24:01Z",
-   "release": {
-    "date": "2026-11-23T04:58:01Z",
-    "pre": true,
-    "tag": "rust-prealpha-2",
-    "url": "https://github.com/GurekamDhillon/gd-melee-workspace/releases/tag/rust-prealpha-2"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "Linux"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 30,
-   "title": "super smash bros. melee recompilation gds melee with rollback netplay",
    "type": "Recompilation"
   },
   {
@@ -233634,7 +234313,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-02T07:25:35Z",
+   "pushed": "2026-12-02T07:40:00Z",
    "release": {
     "date": "2026-12-02T07:25:35Z",
     "pre": true,
@@ -234057,7 +234736,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-02T06:59:05Z",
+   "pushed": "2026-12-02T07:43:45Z",
    "release": {
     "date": "2026-12-01T19:36:56Z",
     "pre": true,
@@ -234602,7 +235281,13 @@
    "series": [
     "Teenage Mutant Ninja Turtles"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/ed8ed7dd7e0836bc79f7543fca7de56f.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/c5c7f9399d1aab6cd84120add111c5c0.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/6962448d565dc65ce98caf5e51e1dfec.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/5e85f91833eebc0cf8ea2d7f6364bc57.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/07f2ba036c5ded6951dc2500d066f638.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuhi7.jpg",
@@ -235455,7 +236140,13 @@
    "series": [
     "Tekken"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/5ac473a513f5ab85e56d4f4efeb85379.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a89cf525e1d9f04d16ce31165e139a4b.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/d408ced47d919401fe52dcda518bd962.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/e620e32a8fb45a92d9e0cd2d018bd932.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/bf65b3bc9270854013ec5132c5b59723.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12gao.jpg",
@@ -244603,18 +245294,19 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-02T07:19:36Z",
+   "pushed": "2026-12-02T07:39:14Z",
    "release": {
-    "date": "2026-12-02T05:26:42Z",
-    "pre": false,
-    "tag": "v0.2.0",
-    "url": "https://github.com/peiikai/ReTri/releases/tag/v0.2.0"
+    "date": "2026-11-21T20:20:28Z",
+    "pre": true,
+    "tag": "nightly",
+    "url": "https://github.com/peiikai/ReTri/releases/tag/nightly"
    },
    "risk": null,
    "runsOn": [
     "macOS",
     "Windows",
-    "Linux"
+    "Linux",
+    "Android"
    ],
    "runsOnFrom": "release",
    "series": [
@@ -244899,12 +245591,12 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-02T07:09:10Z",
+   "pushed": "2026-12-02T07:46:04Z",
    "release": {
-    "date": "2026-12-02T06:07:41Z",
-    "pre": false,
-    "tag": "v0.6.2",
-    "url": "https://github.com/peiikai/LASRecomp/releases/tag/v0.6.2"
+    "date": "2026-11-15T08:12:05Z",
+    "pre": true,
+    "tag": "nightly",
+    "url": "https://github.com/peiikai/LASRecomp/releases/tag/nightly"
    },
    "risk": null,
    "runsOn": [
@@ -246651,6 +247343,89 @@
   {
    "archived": false,
    "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6knj.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6zby.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/2644a3967c43b879d262ec0d06de3801.jpg",
+   "desc": "timeLink: a static recompilation of a supported console game, running natively on Windows and Linux. Developed by HanYolo1; a hard fork of Longshot. GPL-3.0-or-later.",
+   "features": [
+    "aspect",
+    "dlss",
+    "fg",
+    "fsr",
+    "gyro",
+    "hdr",
+    "hfr",
+    "kbm",
+    "mods",
+    "res"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Puzzle"
+   ],
+   "hack": "",
+   "k": "hanyolo1/timelink",
+   "link": "https://github.com/HanYolo1/timeLink",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [
+    "aa"
+   ],
+   "platform": "Switch 2",
+   "playable": true,
+   "pushed": "2026-11-22T17:51:10Z",
+   "release": {
+    "date": "2026-11-22T17:55:29Z",
+    "pre": true,
+    "tag": "v0.6.0-rc.1",
+    "url": "https://github.com/HanYolo1/timeLink/releases/tag/v0.6.0-rc.1"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "The Legend of Zelda",
+    "The Legend of Zelda: Ocarina of Time"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9a9a5236ed43446ec3749c2b8b75ea35.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/0021cb833341b225afaf367e32781cf2.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153eu.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13qrq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ew.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ev.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ex.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153et.jpg"
+    ],
+    "port": [
+     "https://raw.githubusercontent.com/HanYolo1/timeLink/HEAD/assets/timeLink.png"
+    ]
+   },
+   "source": "Decomp Buddy",
+   "stars": 1,
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar1t7u.jpg",
     "https://images.igdb.com/igdb/image/upload/t_1080p/ar1t80.jpg"
    ],
@@ -246954,6 +247729,87 @@
    ],
    "cover": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/2644a3967c43b879d262ec0d06de3801.jpg",
+   "desc": "Longshot's static recompilation, ported to the jailbroken PS5. Built on your own PC, from your own copy of the game: no game files here.",
+   "features": [
+    "aa",
+    "aspect",
+    "dlss",
+    "fg",
+    "fsr",
+    "gyro",
+    "hdr",
+    "hfr",
+    "kbm",
+    "mods",
+    "res",
+    "xess"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Puzzle"
+   ],
+   "hack": "",
+   "k": "morpheus302/ps5_grapnel",
+   "link": "https://github.com/morpheus302/PS5_Grapnel",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "Switch 2",
+   "playable": true,
+   "pushed": "2026-11-25T20:20:03Z",
+   "release": {
+    "date": "2026-11-25T20:27:03Z",
+    "pre": false,
+    "tag": "v0.2.6",
+    "url": "https://github.com/morpheus302/PS5_Grapnel/releases/tag/v0.2.6"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "Linux",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "The Legend of Zelda",
+    "The Legend of Zelda: Ocarina of Time"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/e1557e72fd5a8da1b41dff46f228cf28.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9a9a5236ed43446ec3749c2b8b75ea35.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/373ca39d0a5c1dc1141f9f279d92280f.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/0021cb833341b225afaf367e32781cf2.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153eu.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13qrq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ew.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ev.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ex.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153et.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 23,
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6knj.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6zby.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/2644a3967c43b879d262ec0d06de3801.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/2644a3967c43b879d262ec0d06de3801.jpg",
    "desc": "A native PC build of The Legend of Zelda: Ocarina of Time (Switch 2) from your own copy of the game. No game files included.",
    "features": [
     "dlss",
@@ -247094,6 +247950,96 @@
    },
    "source": "Decomp Buddy",
    "stars": 3,
+   "title": "The Legend of Zelda: Ocarina of Time",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar1t7u.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar1t80.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "libultraship-based OoT+MM combo randomizer",
+   "features": [
+    "kbm",
+    "mods"
+   ],
+   "firstSeen": "2026-12-01",
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1t86.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/frqpjac9t20b1wv2if7p.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png",
+     "platform": "N64",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/958c6e525626a72dc5722a63f638a80b.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/25fa2d39a0143f1f30c36eece145a526.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/30b4f25f536778f198568a0030e8a586.ico",
+      "logo": "https://cdn2.steamgriddb.com/logo/fe8c15fed5f808006ce95eddb7366e35.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/3d6b02b940b8ae35eeb7fccb4b983084.png"
+     },
+     "title": "The Legend of Zelda: Majora's Mask"
+    }
+   ],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Open world",
+    "Puzzle",
+    "Sandbox"
+   ],
+   "hack": "",
+   "k": "penelopeduncan/redshipblueship",
+   "link": "https://github.com/penelopeduncan/redshipblueship",
+   "mirrors": [],
+   "note": "Ocarina of Time + Majora's Mask combo randomizer.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "N64",
+   "playable": true,
+   "pushed": "2026-12-01T23:52:00Z",
+   "release": {
+    "date": "2026-11-20T11:40:05Z",
+    "pre": true,
+    "tag": "v0.5.3-alpha",
+    "url": "https://github.com/penelopeduncan/redshipblueship/releases/tag/v0.5.3-alpha"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "The Legend of Zelda: Ocarina of Time",
+    "The Legend of Zelda"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/f711cc70dbdab88f32389ec84e56a242.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/f3d0c38aba71c170a70fc61c71db4e6f.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/a896144046a1b5bd6e3e034d00b4f73a.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/e440113dde9d989caff2c0f405ad1334.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/feb4a4c17f693c4368d7ce83ea192c95.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeaj.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeag.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeap.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeah.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeai.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckeaf.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 1,
    "title": "The Legend of Zelda: Ocarina of Time",
    "type": "Recompilation"
   },
@@ -247897,7 +248843,7 @@
    ],
    "platform": "Switch 2",
    "playable": true,
-   "pushed": "2026-12-02T06:42:15Z",
+   "pushed": "2026-12-02T07:30:24Z",
    "release": {
     "date": "2026-11-29T20:39:34Z",
     "pre": false,
@@ -247936,7 +248882,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 319,
+   "stars": 320,
    "title": "The Legend of Zelda: Ocarina of Time (2026)",
    "type": "Recompilation"
   },
@@ -248463,54 +249409,6 @@
    "source": "Awesome Decomp Games",
    "stars": 142,
    "title": "The Legend of Zelda: Ocarina of Time (GreenKid-MV)",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "libultraship-based OoT+MM combo randomizer",
-   "features": [
-    "kbm",
-    "mods"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "penelopeduncan/redshipblueship",
-   "link": "https://github.com/penelopeduncan/redshipblueship",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "N64",
-   "playable": true,
-   "pushed": "2026-12-01T23:52:00Z",
-   "release": {
-    "date": "2026-11-20T11:40:05Z",
-    "pre": true,
-    "tag": "v0.5.3-alpha",
-    "url": "https://github.com/penelopeduncan/redshipblueship/releases/tag/v0.5.3-alpha"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "Linux",
-    "macOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 1,
-   "title": "The Legend of Zelda: Ocarina of Time + Majora's Mask",
    "type": "Recompilation"
   },
   {
@@ -249176,7 +250074,13 @@
      ],
      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Seasons%20%28USA%2C%20Australia%29.png",
      "platform": "Game Boy Color",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/1f218b10871e882b90a8dd82996cbdca.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/781875806d0ec961e50faa879b057e97.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/49d4b2faeb4b7b9e745775793141e2b2.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/c16882e007c5c7a773acd7c5e8869ab7.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/85e58e1fb1cff34ce08cd7a39292bd6f.png"
+     },
      "title": "The Legend of Zelda: Oracle of Seasons"
     }
    ],
@@ -250966,7 +251870,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 8653,
+   "stars": 8654,
    "title": "The Legend of Zelda: Tears of the Kingdom",
    "type": "Recompilation"
   },
@@ -251931,7 +252835,7 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.",
+   "desc": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
    "features": [
     "aspect",
     "dlss",
@@ -252601,7 +253505,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 1830,
+   "stars": 1831,
    "title": "The Legend of Zelda: The Wind Waker HD",
    "type": "Recompilation"
   },
@@ -257093,7 +257997,13 @@
    "series": [
     "The Warriors"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/4d895b36f6022d8abc0a30249da4df56.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/69f6ffd71cf2dc9146e752ec559a9b06.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/c60d060b946d6dd6145dcbad5c4ccf6f.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/613e4b45be59f778a80853ebed1031e7.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a6af97562aa296024bdb9789c322771f.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc87an.jpg",
@@ -258339,66 +259249,6 @@
    "source": "Decomp Buddy",
    "stars": 0,
    "title": "Time Pilot",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "timeLink: a static recompilation of a supported console game, running natively on Windows and Linux. Developed by HanYolo1; a hard fork of Longshot. GPL-3.0-or-later.",
-   "features": [
-    "aspect",
-    "dlss",
-    "fg",
-    "fsr",
-    "gyro",
-    "hdr",
-    "hfr",
-    "kbm",
-    "mods",
-    "res"
-   ],
-   "firstSeen": "2026-12-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "hanyolo1/timelink",
-   "link": "https://github.com/HanYolo1/timeLink",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [
-    "aa"
-   ],
-   "platform": "Switch",
-   "playable": true,
-   "pushed": "2026-11-22T17:51:10Z",
-   "release": {
-    "date": "2026-11-22T17:55:29Z",
-    "pre": true,
-    "tag": "v0.6.0-rc.1",
-    "url": "https://github.com/HanYolo1/timeLink/releases/tag/v0.6.0-rc.1"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": [
-     "https://raw.githubusercontent.com/HanYolo1/timeLink/HEAD/assets/timeLink.png"
-    ]
-   },
-   "source": "Decomp Buddy",
-   "stars": 1,
-   "title": "timeLink",
    "type": "Recompilation"
   },
   {
@@ -260145,7 +260995,13 @@
    ],
    "runsOnFrom": "release",
    "series": [],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/f9d71ca7819be84f5ec83659fc8934d3.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/c4819d06b0ca810d38506453cfaae9d8.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/28d50693bf6468465b80ff533f183d6c.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/79cae1be0fbae74dafbf8399ee2209cb.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/7acb6ed855e938e9bfa956a51554b61e.png"
+   },
    "shots": {
     "original": [],
     "port": [
@@ -261344,7 +262200,13 @@
    "series": [
     "Tom and Jerry"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/faaefd89ee208626ec0d134a8353f5dd.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/73f9ddba165b5c59c61dd64960ba8b2d.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/e6691ec6ea3844262e0470e827774ff0.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/96fca94df72984fc97ee5095410d4dec.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/6d6ad80cd8ef81e63cab7c8689334d69.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ab576jr0to9mo1ybuxjc.jpg",
@@ -263355,7 +264217,13 @@
    "series": [
     "Tony Hawk's"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/02aeed0dbac789507db95655c84c81d3.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/6c1082f6f2e1bcfd84619e05e79833a4.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/03e17dbf92c96771d35b3271f4a49899.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/c0bb2254b1f0aacbc932cd923f9ba496.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/d0d7861372c4b545496c2a2b5c4a62e3.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/jculbfbcgvsg76ekewrs.jpg",
@@ -265562,54 +266430,6 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Native port of three SNES action platformers, recompiled from your own ROMs",
-   "features": [
-    "aspect",
-    "kbm"
-   ],
-   "firstSeen": "2026-11-20",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "y4my4my4m/trio",
-   "link": "https://github.com/y4my4my4m/trio",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "SNES",
-   "playable": true,
-   "pushed": "2026-11-20T18:18:27Z",
-   "release": {
-    "date": "2026-11-20T18:18:28Z",
-    "pre": false,
-    "tag": "v0.1.0",
-    "url": "https://github.com/y4my4my4m/trio/releases/tag/v0.1.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "Linux",
-    "macOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 1,
-   "title": "Trio",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/scmimf.jpg"
    ],
@@ -266135,7 +266955,7 @@
   {
    "archived": false,
    "art": [],
-   "cover": "",
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9h5h.jpg",
    "coverThumb": "",
    "desc": "Unofficial Windows port of Tuffy the Corgi and the Tower of Bones (PlayStation Mobile). Bring your own copy of the game.",
    "features": [
@@ -266143,16 +266963,18 @@
    ],
    "firstSeen": "2026-11-28",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Platformer"
+   ],
    "hack": "",
    "k": "ilariodeangelis77/tuffyrecomp",
    "link": "https://github.com/ilariodeangelis77/TuffyRecomp",
    "mirrors": [],
-   "note": "",
+   "note": "A PlayStation Mobile game.",
    "nsfw": false,
    "pcRelease": "",
    "planned": [],
-   "platform": "PS1",
+   "platform": "PS Vita",
    "playable": true,
    "pushed": "2026-11-28T18:22:03Z",
    "release": {
@@ -268409,7 +269231,13 @@
    "series": [
     "Uncharted"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6374abaaafb1a4c0832a34ffa29b15b0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a5329a91ef79db75900bd9cab3d96e43.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/da173c9a620a3fa4fb1142fd6c2db919.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/2aca752107ac2bde4cd02805118de503.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/e65aa5222b922173350fcdd41a0b1eb3.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/oyb4up4ur3hpdjcjbqww.jpg",
@@ -268551,7 +269379,13 @@
    "series": [
     "Uncharted"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6374abaaafb1a4c0832a34ffa29b15b0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a5329a91ef79db75900bd9cab3d96e43.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/da173c9a620a3fa4fb1142fd6c2db919.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/2aca752107ac2bde4cd02805118de503.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/e65aa5222b922173350fcdd41a0b1eb3.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/oyb4up4ur3hpdjcjbqww.jpg",
@@ -269523,7 +270357,13 @@
     "Unreal Tournament",
     "Unreal"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/640105bca8a4f6a03586af718a3841a8.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/009c434cab57de48a31f6b669e7ba266.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/650cfd773949162abff9d025cc7497ab.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/ce65f40e3a20ad19fe352c52ce3bcf51.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/ac4d92c9c13fcb05aafcc10e6ec298fb.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/u9ap0sasv7gnlujanwim.jpg",
@@ -270037,12 +270877,12 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-01T21:23:39Z",
+   "pushed": "2026-12-02T07:39:19Z",
    "release": {
-    "date": "2026-12-01T21:02:08Z",
+    "date": "2026-12-02T07:39:20Z",
     "pre": true,
-    "tag": "v0.1.0-preview.main.46742827868",
-    "url": "https://github.com/RakuenSoftware/vagrant/releases/tag/v0.1.0-preview.main.46742827868"
+    "tag": "v0.1.0-preview.main.46833720174",
+    "url": "https://github.com/RakuenSoftware/vagrant/releases/tag/v0.1.0-preview.main.46833720174"
    },
    "risk": null,
    "runsOn": [
@@ -271417,7 +272257,13 @@
    "series": [
     "Vib-Ribbon"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/5be3bea579f9573b558382aa434128e5.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/2bec3f7f8208e144c8fa1484d642eb47.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/cadc05a1cd428a9f7e66915eb109f4f9.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/d7416380bea3deeffaa942591263d351.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/51c68dc084cb0b8467eafad1330bce66.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8lbe.jpg",
@@ -271866,9 +272712,15 @@
      "art": [
       "https://images.igdb.com/igdb/image/upload/t_1080p/sc8a7n.jpg"
      ],
-     "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8op9.jpg",
+     "cover": "https://cdn2.steamgriddb.com/grid/e12d3a6c52de24214ca0ad7fea396382.png",
      "platform": "Arcade",
-     "sgdb": {},
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/e12d3a6c52de24214ca0ad7fea396382.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/7551617774bcd665e4abe990db4f6f83.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/6288223da59e5363fc1f08db0494b200.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/aae094199bf30b0b1a58e8ec1bbad5ec.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/5e7cefa9b606dcd7b0faa082d82cdb1d.png"
+     },
      "title": "The House of the Dead III"
     }
    ],
@@ -273299,7 +274151,9 @@
    "runsOn": [],
    "runsOnFrom": "readme",
    "series": [],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/8bfe8cb3d82183ff32155610f2c1b6e5.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scp4pq.jpg",
@@ -273954,7 +274808,13 @@
     "Wario Land",
     "Wario"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/94660ba370475fe98e282dda34476d93.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4350ee1e7124070f1f5088825be75fb9.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/699b15244ae879c728b313782703a4d7.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/a0b286be4319741767e21c8c2216fa77.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/520e6273a538e124ba6ea20077587d1a.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scheap.jpg",
@@ -275710,7 +276570,13 @@
    "series": [
     "WET"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/fc60d6b831c51fa39e7fefd8b7479064.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/9a088300736195bea246b3fe4e3e64bb.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/bb8fbba83e94ed1b810468317bf9d286.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/ed71773d43d53fa70ecf593c6582d9cc.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/6f52e2228d9700a0fd0a785ee6262df7.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/rdqvcc2t2blq3qa4fpaq.jpg",
@@ -279559,7 +280425,13 @@
     "WWE SmackDown vs. Raw",
     "WWE"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/9bcc55f2146b211f2cc87e59ec6b39c2.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/daf62c02e2ffc916461462634fcf4ae0.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/7d54b4aa7cf58b91cfdeb51b235739b2.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/6def9da7f04a4bb4d727b97cb4c3d179.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/09bec653f7ea767998624982e7d32980.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/uehxhzeprwjyjdz97fpj.jpg"
@@ -280063,7 +280935,13 @@
     "WWE SmackDown vs. Raw",
     "WWE"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/816f5f6b759e7ebdebb05e34a3506308.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/38bf2544f0bde18e6a3fc3bc13e2409d.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/4819cb6499a58830f6309d138de97405.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/78211247db84d96acf4e00092a7fba80.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/b7090f5b1ae200614b1be7123f411f27.jpg"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/mnag3ua2xuvqinywao1s.jpg",
@@ -280796,7 +281674,13 @@
    ],
    "runsOnFrom": "release",
    "series": [],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/bbf9bc732392ab9793f8b63b7a6793b7.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/a7930d030ebb7a111f8e3adcb9d6a10c.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/991d70959133735c15f5ae628fa08d55.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/dfde5b8982878930c73d9da2cacc19a2.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/d651798bd3df91429d2e3fa21f904321.png"
+   },
    "shots": {
     "original": [],
     "port": []
@@ -282378,7 +283262,13 @@
     "Xeno",
     "Xenoblade"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/5ef6efaa8d75619baf4cb6a9cf2df5a6.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/0baa10f95ef302bf877f1f11e8ffef58.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/273928cb4859a0db86ba8aefd34c1755.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/8ccf849734993abe369360d16d262328.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/6231291d604f83f0011928b2c8ba8bb8.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/syug9kgrtmuqynmu7uqg.jpg",
@@ -283620,14 +284510,25 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/jmv4kbhb8ofpyrmbziwx.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/az2jptgvezm7qlna3czh.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20%28USA%29.png",
    "coverThumb": "",
    "desc": "Matching decompilation of Xenosaga Episode I (PS2)",
    "features": [],
    "firstSeen": "2026-12-01",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "JRPG",
+    "Mecha",
+    "RPG",
+    "Sci-fi",
+    "Strategy"
+   ],
    "hack": "",
    "k": "designgears/xsg-i-decomp",
    "link": "https://github.com/designgears/xsg-i-decomp",
@@ -283651,15 +284552,27 @@
     "Linux"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Xenosaga",
+    "Xeno"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/a91757461d495da516c9ced3bf57eaa0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/f89b10e626692ac7a87c19d69f261db2.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/0bae6e6182d08d4cb16f87505dcb60ca.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/9c4ab73ab173dbacc3fa5849e0b20922.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/5732c8f48b699d91047d62ad16125a72.jpg"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc96eg.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc96eh.jpg"
+    ],
     "port": []
    },
    "source": "Decomp Buddy",
    "stars": 11,
-   "title": "Xenosaga Episode I",
+   "title": "Xenosaga Episode I: Der Wille zur Macht",
    "type": "Decompilation"
   },
   {
@@ -283748,7 +284661,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 39,
+   "stars": 40,
    "title": "Xenosaga Episode I: Der Wille zur Macht",
    "type": "Decompilation"
   },
@@ -284058,18 +284971,79 @@
    "firstSeen": "2026-11-17",
    "games": [
     {
-     "art": [],
-     "cover": "",
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1ixm.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Yo-Kai%20Watch%202%20-%20Bony%20Spirits%20%28USA%29.png",
      "platform": "3DS",
-     "sgdb": {},
-     "title": "Yo-kai Watch 2"
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/ab061071c0b2905bd52b9a29ce27dcd9.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/f3a47880becfd299cf2a1886f5a0ec52.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/bf499a12e998d178afd964adf64a60cb.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/9e92c56b07777926189cdffe9110dffd.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/2cbc1b72a24986f5ed9947be882f2e28.png"
+     },
+     "title": "Yo-kai Watch 2: Bony Spirits"
     },
     {
-     "art": [],
-     "cover": "",
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1ixn.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Yo-Kai%20Watch%202%20-%20Fleshy%20Souls%20%28USA%29.png",
      "platform": "3DS",
-     "sgdb": {},
-     "title": "Yo-kai Watch Blasters"
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/212870a797a7b5b8a7e5f752d2d8ae9c.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/4111a04b7bd9fd81883144024da3b13c.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/a4d3af69a34ee0822adcbfc50bf1ded5.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/be745ec132d6b2f4db43aa8f94324ebf.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/10f47119eb43c5438d945d5be4b759f1.png"
+     },
+     "title": "Yo-kai Watch 2: Fleshy Souls"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1kv3.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Yo-Kai%20Watch%202%20-%20Psychic%20Specters%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+     "platform": "3DS",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/b65e0f95c93770c46afaac2a51f876c8.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/14c31b2ebc49eaf271d65ff4522eae4e.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/d7243874a7b55c8ae90bbc0f39129c32.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/0ad107d9b3eb14ab0f786cfa1217d0cf.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/2012a273915072b283ccfc0b51529fa1.png"
+     },
+     "title": "Yo-kai Watch 2: Psychic Specters"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1kar.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Yo-Kai%20Watch%20Blasters%20-%20Red%20Cat%20Corps%20%28USA%29.png",
+     "platform": "3DS",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/54d93d203dbbb7d46e95a89a26ee1d6c.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/1ad5d5a521189401e5c9b2a75e055eb1.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/5a60ef6c95c5b149b4ef96d9a0dffce5.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/d0c3abc0d36958186285dfe4487d141c.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/f0e785382f5da0318678befb922a60b9.png"
+     },
+     "title": "Yo-kai Watch Blasters: Red Cat Corps"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar1kaq.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Yo-Kai%20Watch%20Blasters%20-%20White%20Dog%20Squad%20%28USA%29.png",
+     "platform": "3DS",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/1acdd8bc7f50838aa2d8031506d6db83.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/7b854e1c9778aa8ff839837766cf71d3.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/ed18370ab753647f8aa890dab473e6b7.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/0c180d1d0ff46288eb328882812c3f79.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/bc028e3ef6a6d257c0fed6990c4b268b.png"
+     },
+     "title": "Yo-kai Watch Blasters: White Dog Squad"
     },
     {
      "art": [
@@ -285100,7 +286074,13 @@
    "series": [
     "Ys"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/4e2b695e165365b19acbc179eb3c05a9.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/f05b89782a7449f1242cf971dfee5724.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/14bcbd36696059065c1d20b957f6bd59.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/f321d1828715ef2d889efb20b8c706b0.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/50edc3dda82e76ae2da8032c56e4c314.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc1039e.jpg",
@@ -285157,7 +286137,13 @@
     "Yu-Gi-Oh! Duel Monsters",
     "Yu-Gi-Oh!"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/ee49fc17ad398449ef3cd00373d90327.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4b359a63f01ead402c3c6b2933dfec92.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9b3283db416902b9c8912bc05b9fee78.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/4d0385d538aa7ad7a927759e4d8aa75a.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/fd5328d85c3022dd0185dfafda073624.png"
+   },
    "shots": {
     "original": [],
     "port": []
@@ -285277,7 +286263,13 @@
     "Yu-Gi-Oh! True Duel Monsters",
     "Yu-Gi-Oh!"
    ],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/fb3fb416095812f23a22302e9efe50b6.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d45b6d92e35ff59d3f5a1861e431d581.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/efe937780e95574250dabe07151bdc23.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/0599212ac5b4670c30619bac376c189c.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/07470878bde1b126f2cc4b0f9d9b9798.png"
+   },
    "shots": {
     "original": [
      "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scbuft.jpg",
