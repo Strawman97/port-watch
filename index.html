@@ -514,7 +514,7 @@ const OS_TEXT = [
   {id:"Linux",re:/\blinux\b|appimage|flatpak/i},
   {id:"macOS",re:/\bmacos\b|\bmac os\b|apple silicon|\bmac\b/i},
   {id:"Steam Deck",re:/steam ?deck|steamos/i},
-  {id:"Android",re:/\bandroid\b|\.apk\b/i},
+  {id:"Android",re:/\bandroid\b|\.apk\b|\bmeta quest\b|\bquest [23]\b/i},
   {id:"iOS",re:/\bios\b|\bipados\b|\biphone\b|\bipad\b/i},
   {id:"Browser",re:/webassembly|\bwasm\b|\bin (?:the|your|a) (?:web )?browser\b|\bweb ?browser\b|\bbrowser (?:port|version|build)\b|\bplayable (?:online|on the web)\b|\bbuilt in scratch\b/i}
 ];
@@ -1024,6 +1024,16 @@ function viewRaw(p){
   for(const x in sa.os)put(weak,x,"project notes");
   let os=Object.keys(strong).length?strong:weak;
   if(os===strong&&(strong.Windows||strong.Linux||strong.macOS))for(const x of ["Windows","Linux","macOS","Steam Deck"]){if(ra&&ra.os[x])put(strong,x,"README");else if(sa.os[x])put(strong,x,"project notes");}
+  // A port that names only phones, tablets, headsets or Macs as its targets runs only there ("for Apple Silicon",
+  // "natively on Android"): Windows, Linux and Steam Deck picked up from an upstream README, build files or the old list are
+  // dropped. It counts when the repo name says so ("-android", "mac-port") and the description names no desktop system,
+  // or when the description names only those targets. "Also on macOS" / "macOS support" means an extra build, not the only one.
+  if(!mobileOrig){const MOB=new Set(["Android","iOS","macOS","Browser"]),dtxt=[p.custom?"":p.d,aw&&aw.d,m.repo&&m.repo.desc].filter(Boolean).join("\n");
+    const nm=Object.keys(nameDescOS(p.pr||p.k,"")),ndk=Object.keys(nd),extra=/\b(?:mac ?os|mac|android|ios) support\b|\balso (?:making|available|on|for|runs?)\b|\bas well\b|\beventual(?:ly)?\b|\bplanned\b|\bdesktop\b/i.test(dtxt);
+    const byName=nm.length&&nm.every(x=>MOB.has(x))&&!/\bwindows\b|\blinux\b|steam ?deck|steamos/i.test(dtxt);
+    const byDesc=ndk.length&&ndk.every(x=>MOB.has(x));
+    if(!extra&&(byName||byDesc)){const keep=new Set([...nm,...ndk].filter(x=>MOB.has(x)));
+      if([...keep].some(x=>x!=="Browser")){const o2={};for(const x in os)if(keep.has(x)||(MOB.has(x)&&os[x]==="release files"))o2[x]=os[x];for(const x of keep)if(!o2[x])o2[x]="repo name or description";os=o2;}}}
   if(Array.isArray(ov.os)){os={};for(const x of ov.os)os[x]="you";}
   else if(Array.isArray(so.runsOn)){os={};for(const x of so.runsOn)if(OSLIST.includes(x))os[x]="Port Watch's shared fixes";}
   // latest release + dates
