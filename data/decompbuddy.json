@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:39:51+00:00",
+ "generated": "2026-12-04T20:48:05+00:00",
  "projects": [
   {
    "ai": false,
@@ -1310,6 +1310,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-06",
+   "d": "HaniwaBridge — Experimental ACGC x86 Decompilation Host + 64-Bit Godot 4 Forward+ Hybrid Engine (Zero Proprietary Assets / BYO-ROM)",
+   "g": "Animal Crossing",
+   "id": "db:jaluradev/haniwa-bridge",
+   "k": "jaluradev/haniwa-bridge",
+   "lc": "2026-11-09T04:41:48Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "haniwa-bridge",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Decompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-16",
    "d": "Animal Crossing: City Folk/Animal Crossing: Let's go to the City PC Port through Aurora",
@@ -1575,6 +1592,24 @@
    "pr": "ArmoredcoreV-Port",
    "pre": false,
    "rel": "v1.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Static recompilation of Armored Core V (PS3 BLUS30516 v01.03) to native Linux & Windows",
+   "g": "Armored Core V",
+   "id": "db:shameless-vibecoder/overedv",
+   "k": "shameless-vibecoder/overedv",
+   "lc": "2026-12-04T11:52:52Z",
+   "p": "PS3",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "OveredV",
+   "pre": true,
+   "rel": "v0.1.0-alpha",
    "t": "Recompilation"
   },
   {
@@ -3004,7 +3039,7 @@
    "ai": false,
    "at": "2026-10-29",
    "d": "BLiNX: the time sweeper — xbox recomp",
-   "g": "BLiNX: The Time Sweeper",
+   "g": "BLiNX: the time sweeper",
    "id": "db:apexjcl/blinx1-recomp",
    "k": "apexjcl/blinx1-recomp",
    "lc": "2026-10-30T05:36:08Z",
@@ -3827,7 +3862,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-21",
    "d": "Buriki One (SNK, 1999, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Bring your own ROMs.",
    "g": "Buriki One",
@@ -4043,7 +4078,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-18",
    "d": "PC Port of Call of Duty 2: Big Red One using static recompilation.",
    "g": "Call of Duty 2: Big Red One",
@@ -4861,6 +4896,23 @@
    "pr": "OpenCross",
    "pre": false,
    "rel": "v0.4.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-16",
+   "d": "HD-2D-style native port built on ct-recomp (GPL-3.0-or-later). Bring your own ROM: no game data included.",
+   "g": "Chrono Trigger",
+   "id": "db:dittobyte/triggered-chrono-recomphd2d",
+   "k": "dittobyte/triggered-chrono-recomphd2d",
+   "lc": "2026-11-16T14:11:53Z",
+   "p": "SNES",
+   "po": [
+    "Linux"
+   ],
+   "pr": "Triggered-Chrono-RecompHD2D",
+   "pre": true,
+   "rel": "v0.1.0-alpha.1",
    "t": "Recompilation"
   },
   {
@@ -6399,6 +6451,29 @@
    "pr": "darksector-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Bonfire: native Android ports of DS1 and DS2 SotFS (Xbox 360 static recompilation, ReXGlue, Vulkan). Bring your own disc. · Nativo no Android · Nativo en Android",
+   "g": "Dark Souls",
+   "games": [
+    {
+     "platform": "Xbox 360",
+     "title": "Dark Souls II: Scholar of the First Sin"
+    }
+   ],
+   "id": "db:dfdx047/bonfire",
+   "k": "dfdx047/bonfire",
+   "lc": "2026-12-04T07:29:28Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "Bonfire",
+   "pre": true,
+   "rel": "v0.4.3",
    "t": "Recompilation"
   },
   {
@@ -8159,6 +8234,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-04",
+   "d": "Lanzador arcade en desarrollo para Windows y Android, con Arcade Bros 1983 Recomp como base de referencia.",
+   "g": "Donkey Kong",
+   "id": "db:jojitagamerhd/arcadekong-recomp",
+   "k": "jojitagamerhd/arcadekong-recomp",
+   "lc": "2026-12-04T06:40:23Z",
+   "p": "NES",
+   "po": [
+    "Android",
+    "Windows"
+   ],
+   "pr": "ArcadeKong-Recomp",
+   "pre": false,
+   "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Unofficial static recompilation of Donkey Kong (Game Boy, 1994) to native Linux/Windows, with Super Game Boy palettes, border, SNES sound and widescreen. No ROM or BIOS included.",
    "g": "Donkey Kong (1994)",
@@ -8347,6 +8440,23 @@
    "pr": "DKC-3-Recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-11-22",
+   "d": "",
+   "g": "Donkey Kong Country Returns HD",
+   "id": "db:williamlavant7-dev/dkcr-recomp",
+   "k": "williamlavant7-dev/dkcr-recomp",
+   "lc": "2026-11-22T08:11:25Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "DKCR-Recomp",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -8892,7 +9002,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-04",
    "d": "PS Vita port of Dragon Ball Z: Infinite World (PS2), its code recompiled for the Vita",
    "g": "Dragon Ball Z: Infinite World",
@@ -10466,6 +10576,29 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Unofficial native Android port of Fatal Frame and Fatal Frame II: Crimson Butterfly (Original Xbox), built by static recompilation. Bring your own game files.",
+   "g": "Fatal Frame",
+   "games": [
+    {
+     "platform": "Xbox (original)",
+     "title": "Fatal Frame II: Crimson Butterfly Director's Cut"
+    }
+   ],
+   "id": "db:potatorecomp/fatal-frame-collection-android",
+   "k": "potatorecomp/fatal-frame-collection-android",
+   "lc": "2026-12-04T11:04:45Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Android"
+   ],
+   "pr": "Fatal-Frame-Collection-Android",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-14",
    "d": "PC Port Of Fatal Frame 2 Based On AI Code Recreation",
@@ -10821,7 +10954,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-09",
    "d": "Unofficial PC port of Fighting Layer (Arika, 1998). Bring your own fgtlayer.zip.",
    "g": "Fighting Layer",
@@ -13486,6 +13619,40 @@
    "pr": "LibertyRecomp",
    "pre": false,
    "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-04",
+   "d": "An unofficial Android port of the Xbox 360 version of Grand Theft Auto IV created through the process of static recompilation",
+   "g": "Grand Theft Auto IV",
+   "id": "db:vaduur/libertyrecompandroid",
+   "k": "vaduur/libertyrecompandroid",
+   "lc": "2026-10-14T07:52:08Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "LibertyRecompAndroid",
+   "pre": false,
+   "rel": "v0.5.9.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Unofficial GTA IV port for Android with customizable touch controls, controller support, and graphics settings. Requires your own Xbox 360 GTA IV USA game files and Title Update 8.",
+   "g": "Grand Theft Auto IV",
+   "id": "db:xhyn-ph/xhyn-iv-recomp",
+   "k": "xhyn-ph/xhyn-iv-recomp",
+   "lc": "2026-11-09T01:08:46Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "XHYN-IV-recomp",
+   "pre": true,
+   "rel": "0.9.24-xhyn-base-english-test2",
    "t": "Recompilation"
   },
   {
@@ -16613,6 +16780,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-04",
+   "d": "Iron man  Recompiler for  Iron man xbox 360 game  turn into Native linux/steam deck ",
+   "g": "Iron Man",
+   "id": "db:jazzneo/iron-man-recompiler",
+   "k": "jazzneo/iron-man-recompiler",
+   "lc": "2026-12-04T07:12:38Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux"
+   ],
+   "pr": "Iron-man-Recompiler",
+   "pre": false,
+   "rel": "V1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-17",
    "d": "A native Windows runtime for Iron Phoenix, the Original Xbox game.",
    "g": "Iron Phoenix",
@@ -17540,7 +17724,7 @@
    ],
    "pr": "KamenRider-Recomp-PC",
    "pre": false,
-   "rel": "v1.1test",
+   "rel": "v1.2test",
    "t": "Recompilation"
   },
   {
@@ -19803,7 +19987,7 @@
    ],
    "pr": "MacNativeGames",
    "pre": true,
-   "rel": "launcher-v1.2.0",
+   "rel": "launcher-v1.2.1",
    "t": "Recompilation"
   },
   {
@@ -19872,6 +20056,23 @@
    "pr": "Ultra-Instinct-Tears",
    "pre": false,
    "rel": "v1.1.0-1-gaaf7e7b",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-03",
+   "d": "Static recompilation of The Legend of Zelda: Tears of the Kingdom Switch 2 Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+   "g": "The Legend of Zelda: Tears of the Kingdom Switch 2 Edition",
+   "id": "db:conongnang/totk-sw2-recomp",
+   "k": "conongnang/totk-sw2-recomp",
+   "lc": "2026-12-04T09:31:18Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "totk-sw2-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -20922,6 +21123,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-11-03",
+   "d": "mad-riders-recomp",
+   "g": "Mad Riders",
+   "id": "db:gandalf4212/mad-riders-recomp",
+   "k": "gandalf4212/mad-riders-recomp",
+   "lc": "2026-11-03T02:00:26Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "mad-riders-recomp",
+   "pre": false,
+   "rel": "v0.8.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-10-20",
    "d": "Fan-made Mad Stalker: Full Metal Force PlayStation recompilation project. Requires your own legally obtained game disc. No copyrighted game disc images or assets are distributed. Work in progress.",
@@ -20991,7 +21209,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-04",
    "d": "Windows source Alpha for the Magic: The Gathering Dreamcast recompilation",
    "g": "Magic: The Gathering",
@@ -24083,7 +24301,7 @@
    ],
    "pr": "MK-3D-rollback",
    "pre": true,
-   "rel": "v2.0.5",
+   "rel": "v2.0.7",
    "t": "Recompilation"
   },
   {
@@ -25707,7 +25925,7 @@
    "ai": false,
    "at": "2026-10-29",
    "d": "NHL Hitz Pro (Xbox, 2003) for Windows PC: a static recompilation with a Direct3D 11 renderer, 4-player controller support and an installer. Bring your own disc; no game content included.",
-   "g": "NHL Hitz Pro",
+   "g": "NHL Hitz Pro for PC",
    "id": "db:dalves408/nhlhitzpro-recomp",
    "k": "dalves408/nhlhitzpro-recomp",
    "lc": "2026-10-29T17:17:29Z",
@@ -25945,6 +26163,23 @@
    "pr": "NinjaGaiden1Recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Experimental Xbox 360 static recompilation launcher and Windows build profile for Ninja Gaiden 3",
+   "g": "Ninja Gaiden 3",
+   "id": "db:huokunlongchain/ng3-recomp",
+   "k": "huokunlongchain/ng3-recomp",
+   "lc": "2026-12-04T08:01:18Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ng3-recomp",
+   "pre": true,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -26317,6 +26552,23 @@
    "pr": "TimberlineRecompiled",
    "pre": true,
    "rel": "WIP",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "PS5 static recompilation port (no game files, keys, or firmware included)",
+   "g": "Orbitals",
+   "id": "db:cloudiny/orb-ps5-recomp",
+   "k": "cloudiny/orb-ps5-recomp",
+   "lc": "2026-12-04T06:25:11Z",
+   "p": "Switch 2",
+   "po": [
+    "Linux"
+   ],
+   "pr": "orb-ps5-recomp",
+   "pre": false,
+   "rel": "v0.2.0-ps5",
    "t": "Recompilation"
   },
   {
@@ -27359,6 +27611,23 @@
    "pr": "PSIVRecomp",
    "pre": true,
    "rel": "v0.2.0-alpha",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-12",
+   "d": "Phantasy Star: Nova recompilation project",
+   "g": "Phantasy Star Nova",
+   "id": "db:vxz-dev/ps-nova-recomp",
+   "k": "vxz-dev/ps-nova-recomp",
+   "lc": "2026-11-12T08:28:19Z",
+   "p": "PS Vita",
+   "po": [
+    "Linux"
+   ],
+   "pr": "PS-Nova-Recomp",
+   "pre": false,
+   "rel": "beta",
    "t": "Recompilation"
   },
   {
@@ -30190,6 +30459,23 @@
    "t": "Decompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Fan-made native Windows port of Resident Evil: Dead Aim (PS2). Requires your own original disc image. No game data included.",
+   "g": "Resident Evil: Dead Aim",
+   "id": "db:haaisexyz/dead-aim-pc-port-public",
+   "k": "haaisexyz/dead-aim-pc-port-public",
+   "lc": "2026-12-04T08:01:04Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "dead-aim-pc-port-public",
+   "pre": true,
+   "rel": "v1.0.0-alpha",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-16",
    "d": "Static recompilation of Resident Evil: Director's Cut (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -31134,7 +31420,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-28",
    "d": "Samurai Shodown 64 (SNK, 1997, Hyper Neo Geo 64) rebuilt for Windows: a static recompilation with widescreen, enhanced 3D and online play. Bring your own ROMs.",
    "g": "Samurai Shodown 64",
@@ -32844,7 +33130,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Private source and documentation for Sin & Punishment: Star Successor static recompilation",
    "g": "Sin & Punishment: Star Successor",
@@ -33754,7 +34040,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-28",
    "d": "",
    "g": "Sonic Heroes",
@@ -35014,6 +35300,25 @@
   },
   {
    "ai": false,
+   "at": "2026-11-04",
+   "d": "",
+   "g": "Star Trek: Strategic Operations Simulator",
+   "id": "db:darkuni/star-trek-arcade-recomp",
+   "k": "darkuni/star-trek-arcade-recomp",
+   "lc": "2026-12-04T05:05:08Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "star-trek-arcade-recomp",
+   "pre": false,
+   "rel": "v1.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-23",
    "d": "ATARI Star Wars Arcade — Recomp Edition: Atari's Star Wars (1983) and The Empire Strikes Back (1985) recompiled for PC - true 16:9, vector options menu, 120 Hz+, autofire, yoke support. Bring your own MAME ROMs.",
    "g": "Star Wars",
@@ -36213,7 +36518,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-24",
    "d": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
    "g": "Super Mario Bros. Wonder",
@@ -38022,6 +38327,25 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "Unofficial native recompilation of the US Lightening Force cartridge",
+   "g": "Thunder Force IV",
+   "id": "db:etdofreshraid/thunderforceivrecomp",
+   "k": "etdofreshraid/thunderforceivrecomp",
+   "lc": "2026-12-01T19:42:19Z",
+   "p": "Mega Drive",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "pr": "ThunderForceIVRecomp",
+   "pre": false,
+   "rel": "v0.1.10",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Thunder Force V - Perfect System (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -38519,7 +38843,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows (static recompilation, Vulkan, no emulator). Bring your own game.",
    "g": "Tokyo Mirage Sessions #FE Encore",
@@ -39284,7 +39608,7 @@
    ],
    "pr": "ToyCommander--QilinRecomp",
    "pre": false,
-   "rel": "toycommander-v0.16.2",
+   "rel": "toycommander-v0.17.0",
    "t": "Recompilation"
   },
   {
@@ -42732,6 +43056,21 @@
    "pr": "Yu-Gi-Oh-ForbiddenMemories-UWP",
    "pre": false,
    "rel": "v1.0.7.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
+   "g": "Yu-Gi-Oh! Forbidden Memories",
+   "id": "db:hellsing/forbidden-memories-recompiled-switch-enhanced",
+   "k": "hellsing/forbidden-memories-recompiled-switch-enhanced",
+   "lc": "2026-12-03T14:05:44Z",
+   "p": "PS1",
+   "po": [],
+   "pr": "Forbidden-Memories-Recompiled-Switch-Enhanced",
+   "pre": true,
+   "rel": "v0.1.0-dev.3",
    "t": "Recompilation"
   },
   {
