@@ -1,7 +1,7 @@
 {
   "format": "port-watch-overrides",
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "projects": {
     "0c0de/splatterhouse-decomp": {
       "_game": "Splatterhouse (2010)",
@@ -203,7 +203,7 @@
     },
     "blsncvs/castlevania-grimoire-of-souls-recomp": {
       "_game": "Castlevania: Grimoire of Souls",
-      "cover": "https://cdn2.steamgriddb.com/thumb/105c4dffbc8f021336f80e0a67c37e08.jpg"
+      "cover": "https://cdn2.steamgriddb.com/thumb/1b6d8f0d5a6046f83e1b84278d365a6f.jpg"
     },
     "bluefirecontrol/spaghettikart-mkdd-port": {
       "_game": "Mario Kart: Double Dash",
@@ -282,7 +282,7 @@
     },
     "caiuscodes/perfect-dark-xbla-pc-recomp": {
       "_game": "Perfect Dark",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2yib.jpg"
+      "cover": "https://cdn2.steamgriddb.com/thumb/b6f79519d3b769aff4991526d838022d.jpg"
     },
     "camybiohazard/project-veronicax": {
       "_game": "Resident Evil Code: Veronica X",
@@ -469,7 +469,7 @@
     "elkev118/summitstrike-recomp": {
       "_game": "Tom Clancy's Ghost Recon 2: Summit Strike",
       "title": "Tom Clancy's Ghost Recon 2: Summit Strike",
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Tom%20Clancy%27s%20-%20Ghost%20Recon%202%20-%20Summit%20Strike%20%28USA%29.png",
+      "cover": "https://cdn2.steamgriddb.com/thumb/d1a7f4b79ca7ab93094b5420bdaf37fc.jpg",
       "note": "Standalone expansion, its own release"
     },
     "emanuelcnjunior/doom-troopers-pc-recomp": {
@@ -1158,6 +1158,10 @@
       "hide": true,
       "hideNote": "A library for embedding Mario in other games, not a port"
     },
+    "nikolaygorb/fuserecomp": {
+      "_game": "Fuse",
+      "cover": "https://cdn2.steamgriddb.com/thumb/d789cca34b9c96af9a9c7abd264b2c7b.jpg"
+    },
     "nikolaygorb/goldeneye007reloadedrecomp": {
       "_game": "GoldenEye 007 Reloaded",
       "cover": "https://cdn2.steamgriddb.com/thumb/d2a3705b4550183211b94bf86b710bb5.jpg"
@@ -1461,6 +1465,10 @@
     "razzconnect/basara4-native-pc": {
       "_game": "Sengoku Basara 4 Sumeragi",
       "cover": "https://cdn2.steamgriddb.com/thumb/4bfab835a70836f9ce3f029ffeb555f9.png"
+    },
+    "rcostanza/dead-nation-ps4-recomp": {
+      "_game": "Dead Nation",
+      "cover": "https://cdn2.steamgriddb.com/thumb/ddb2b49210243775b278bbee1c03c78f.jpg"
     },
     "rcostanza/resogun-recomp": {
       "_game": "Resogun",
@@ -4646,6 +4654,14 @@
       "pcRelease": "Never released on PC",
       "description": "Native PC port (Windows/Linux) of the US PS3 version of 3D Dot Game Heroes via static recompilation. Bring your own legally acquired disc; no game data included."
     },
+    "ivanbarbosafilho/yakuza-dead-souls-recomp": {
+      "link": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "title": "Yakuza: Dead Souls",
+      "platform": "PS3",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC",
+      "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826)."
+    },
     "ivanbarbosafilho/yakuza-kenzan-recomp": {
       "link": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "title": "Ryu ga Gotoku Kenzan",
@@ -5696,6 +5712,21 @@
       "pcRelease": "Never released on PC",
       "description": "Gravity Rush Remastered and Gravity Rush 2 on Windows: native runtime, FSR 4 / DLSS, Gravity Rush 2 up to 120 FPS. Unofficial fan project; bring your own game dump."
     },
+    "r2109732-coder/guardians": {
+      "link": "https://github.com/r2109732-coder/guardians",
+      "title": "Halo 5: Guardians",
+      "platform": "Xbox One",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC"
+    },
+    "raizhald/falloutbos-recomp-port": {
+      "link": "https://github.com/Raizhald/falloutbos-recomp-port",
+      "title": "Fallout: Brotherhood of Steel",
+      "platform": "Xbox (original)",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC",
+      "description": "Local Windows port work on Fallout: Brotherhood of Steel . No game data."
+    },
     "randomno/pinball-decomp": {
       "link": "https://github.com/Randomno/pinball-decomp",
       "title": "3D Pinball for Windows - Space Cadet",
@@ -6581,6 +6612,13 @@
       "type": "Recompilation",
       "pcRelease": "Also on PC (console version ported)",
       "description": "Unofficial native Windows x64 PC port of Spider-Man: Web of Shadows (Xbox 360) created through static recompilation. No game assets included."
+    },
+    "trailerparktycoon/legacy-unbound": {
+      "link": "https://github.com/trailerparktycoon/Legacy-Unbound",
+      "title": "Gauntlet: Dark Legacy",
+      "platform": "Xbox (original)",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC"
     },
     "trygentic/damnationx": {
       "link": "https://github.com/trygentic/damnationx",
