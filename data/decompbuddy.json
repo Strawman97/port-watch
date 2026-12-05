@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:48:05+00:00",
+ "generated": "2026-12-05T02:54:08+00:00",
  "projects": [
   {
    "ai": false,
@@ -2546,7 +2546,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-01",
    "d": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
    "g": "Beast Busters: Second Nightmare",
@@ -3249,6 +3249,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-04",
+   "d": "Windows port of Bloodborne, based on Awaken's LanternEngine, deadinside28's, Supermedo's and Mrsuss60's bbport and droogie's bbhost, with native Seamless co-op, randomizer and more tools.",
+   "g": "Bloodborne",
+   "id": "db:vladtepes22/nightwatchcoop",
+   "k": "vladtepes22/nightwatchcoop",
+   "lc": "2026-12-01T19:35:22Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "NightwatchCoop",
+   "pre": false,
+   "rel": "v0.3.4-beta.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "WIP macOS (Apple Silicon) port of the native Bloodborne PC port — Rosetta 2 + MoltenVK/Metal",
    "g": "Bloodborne",
@@ -3628,6 +3645,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "",
+   "g": "Breath of Fire IV",
+   "id": "db:aitorcachero/breath4-recomp",
+   "k": "aitorcachero/breath4-recomp",
+   "lc": "2026-12-04T15:56:55Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "breath4-recomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Breath of Fire IV (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -3862,7 +3896,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-21",
    "d": "Buriki One (SNK, 1999, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Bring your own ROMs.",
    "g": "Buriki One",
@@ -4078,7 +4112,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-18",
    "d": "PC Port of Call of Duty 2: Big Red One using static recompilation.",
    "g": "Call of Duty 2: Big Red One",
@@ -7306,6 +7340,21 @@
    "pr": "deSPIRIA-DreamRecomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-04",
+   "d": "PS Vita port of Destroy All Humans! 2 (Xbox), statically recompiled with xboxrecomp",
+   "g": "Destroy All Humans! 2",
+   "id": "db:arielxflores/destroyallhumans2-vita",
+   "k": "arielxflores/destroyallhumans2-vita",
+   "lc": "2026-12-04T15:16:11Z",
+   "p": "Xbox (original)",
+   "po": [],
+   "pr": "DestroyAllHumans2-Vita",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -10595,7 +10644,7 @@
    ],
    "pr": "Fatal-Frame-Collection-Android",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -10954,7 +11003,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-09",
    "d": "Unofficial PC port of Fighting Layer (Arika, 1998). Bring your own fgtlayer.zip.",
    "g": "Fighting Layer",
@@ -11927,7 +11976,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-04",
    "d": "Forza Motorsport 4, on your PC, with tons of added content.",
    "g": "Forza Motorsport 4",
@@ -13311,7 +13360,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-24",
    "d": "Unofficial native PC port of Gran Turismo 4, reimplemented in C. Bring your own disc.",
    "g": "Gran Turismo 4",
@@ -13396,7 +13445,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-02",
    "d": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
    "g": "Gran Turismo 4",
@@ -15489,6 +15538,23 @@
    "pr": "DivaExtendRecomp",
    "pre": false,
    "rel": "v0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Play Hatsune Miku: Project DIVA X (PS Vita) natively on Apple Silicon Macs. The game is statically recompiled to Rust; no emulator. Bring your own game.",
+   "g": "Hatsune Miku: Project DIVA X",
+   "id": "db:rexecproject/divax-native",
+   "k": "rexecproject/divax-native",
+   "lc": "2026-12-04T15:08:15Z",
+   "p": "PS Vita",
+   "po": [
+    "macOS"
+   ],
+   "pr": "divax-native",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -18911,7 +18977,7 @@
    "t": "Decompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-29",
    "d": "Experimental static recomp of Legaia 2: Duel Saga (SLUS-20414)",
    "g": "Legaia 2: Duel Saga",
@@ -24301,7 +24367,7 @@
    ],
    "pr": "MK-3D-rollback",
    "pre": true,
-   "rel": "v2.0.7",
+   "rel": "v2.0.8",
    "t": "Recompilation"
   },
   {
@@ -26925,7 +26991,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-11",
    "d": "Experimental Android port of Orta Recompiled (Panzer Dragoon Orta, Xbox PAL): the game is compiled on your device from your own disc. AI assistance yes (Claude Code by Anthropic).",
    "g": "Panzer Dragoon Orta",
@@ -31420,7 +31486,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-28",
    "d": "Samurai Shodown 64 (SNK, 1997, Hyper Neo Geo 64) rebuilt for Windows: a static recompilation with widescreen, enhanced 3D and online play. Bring your own ROMs.",
    "g": "Samurai Shodown 64",
@@ -33130,7 +33196,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-23",
    "d": "Private source and documentation for Sin & Punishment: Star Successor static recompilation",
    "g": "Sin & Punishment: Star Successor",
@@ -33424,6 +33490,29 @@
    "pr": "ImaginatorsRecomp",
    "pre": true,
    "rel": "v0.2.0-beta.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-04",
+   "d": "Skylanders: Spyro's Adventure and Giants (Wii) running natively on Windows. The game's PowerPC code is recompiled to x86-64, with graphics, sound, input and the Portal of Power rebuilt in software. Bring your own disc and keys.",
+   "g": "Skylanders: Spyro's Adventure",
+   "games": [
+    {
+     "platform": "Wii",
+     "title": "Skylanders: Giants"
+    }
+   ],
+   "id": "db:budtoker420/winlanders",
+   "k": "budtoker420/winlanders",
+   "lc": "2026-12-04T14:05:43Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "winlanders",
+   "pre": false,
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -34040,7 +34129,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-28",
    "d": "",
    "g": "Sonic Heroes",
@@ -36518,7 +36607,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-24",
    "d": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
    "g": "Super Mario Bros. Wonder",
@@ -38843,7 +38932,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-23",
    "d": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows (static recompilation, Vulkan, no emulator). Bring your own game.",
    "g": "Tokyo Mirage Sessions #FE Encore",
@@ -38983,7 +39072,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-20",
    "d": "Ghost Recon Future Soldier, statically recompiled for Apple Silicon. Native macOS launcher, ISO installation, and signed updates. Bring your own game.",
    "g": "Tom Clancy's Ghost Recon: Future Soldier",
@@ -39248,7 +39337,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-24",
    "d": "THPS 2X Recompiled for Android - the static recompilation of Tony Hawk's Pro Skater 2X (Xbox), built on your device from your own disc. AI assistance yes (Claude Code by Anthropic).",
    "g": "Tony Hawk's Pro Skater 2X",
@@ -41471,7 +41560,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-03",
    "d": "A native PC port of WCW/nWo Revenge (Nintendo 64) for Linux and Windows, built on LibUltraShip from the game's decompiled C source. Not an emulator. No game data is included: you supply your own ROM.",
    "g": "WCW/nWo Revenge",
@@ -42044,6 +42133,23 @@
    "pr": "WrathRecompiled",
    "pre": false,
    "rel": "PC",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Native Windows recompilation of WRC: Rally Evolved from your own PlayStation 2 disc.",
+   "g": "WRC: Rally Evolved",
+   "id": "db:pipeknight/wrc-rally-evolved",
+   "k": "pipeknight/wrc-rally-evolved",
+   "lc": "2026-12-04T12:54:55Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "wrc-rally-evolved",
+   "pre": true,
+   "rel": "v0.1.0-preview.1",
    "t": "Recompilation"
   },
   {
@@ -43252,7 +43358,7 @@
    "t": "Reimplementation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-23",
    "d": "Zone of the Enders Recompiled for Android - built on your device from your own disc",
    "g": "Zone of the Enders",
@@ -43269,7 +43375,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-22",
    "d": "Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
    "g": "Zone of the Enders",
