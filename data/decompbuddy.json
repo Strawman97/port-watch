@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:27:32+00:00",
+ "generated": "2026-12-06T20:28:50+00:00",
  "projects": [
   {
    "ai": false,
@@ -1684,6 +1684,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-28",
+   "d": "Unofficial PC port of the Xbox 360 version of Army of Two: The 40th Day (2010). Online co-op supported.",
+   "g": "Army of Two: The 40th Day",
+   "id": "db:openportroid/the40thdayrecomp",
+   "k": "openportroid/the40thdayrecomp",
+   "lc": "2026-11-28T17:28:30Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "The40thDayRecomp",
+   "pre": false,
+   "rel": "1.0.1-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "Another Vibecoded PC Port of Army of Two: The Devil's Cartel, with some ideas that hopefully make the game a bit better as a solo player, giving you the option to play as Bravo and Customizing your Partner. Still not perfect, but I am trying. Demo and DLC Goodies are already included on the disk, no need for DLC files.",
    "g": "Army of Two: The Devil's Cartel",
@@ -1978,23 +1995,6 @@
    "pr": "backbreaker-recomp",
    "pre": false,
    "rel": "v0.1.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-26",
-   "d": "Native Windows x64 port of Bakugan: Battle Brawlers (PS3, BLES00758) built by static PPU+SPU recompilation - no emulator. Menus, FMVs and the narrative intro work; 3D models, gameplay and SFX are next.",
-   "g": "Bakugan: Battle Brawlers",
-   "id": "db:mauryln/bakugan-battle-brawlers-ps3-recomp",
-   "k": "mauryln/bakugan-battle-brawlers-ps3-recomp",
-   "lc": "2026-11-09T23:36:56Z",
-   "p": "PS3",
-   "po": [
-    "Windows"
-   ],
-   "pr": "Bakugan-Battle-Brawlers-PS3-recomp",
-   "pre": false,
-   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -3143,24 +3143,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-11-21",
-   "d": "Native Windows & Linux port of Blitz: The League II (Xbox 360) via static recompilation with the ReXGlue SDK. No emulator, no game data included: bring your own disc dump.",
-   "g": "Blitz: The League II",
-   "id": "db:nacholuver1/blitz-theleague-ii-recomp",
-   "k": "nacholuver1/blitz-theleague-ii-recomp",
-   "lc": "2026-11-21T19:05:38Z",
-   "p": "Xbox 360",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "Blitz-TheLeague-II-Recomp",
-   "pre": false,
-   "rel": "v1.0.0",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-10-18",
    "d": "Bloodborne on Windows in one package: launcher and engine. Bring your own game dump.",
@@ -4246,6 +4228,21 @@
    "pr": "COD6-NX",
    "pre": false,
    "rel": "v325",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-21",
+   "d": "Call of Duty: Modern Warfare 2 for the Nintendo Switch, recompiled from the Xbox 360.",
+   "g": "Call of Duty: Modern Warfare 2",
+   "id": "db:kyokoxdev/mw2nx",
+   "k": "kyokoxdev/mw2nx",
+   "lc": "2026-11-21T07:19:55Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "mw2nx",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -6137,6 +6134,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-22",
+   "d": "Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
+   "g": "Crimson Skies: High Road to Revenge",
+   "id": "db:nacholuver1/crimson-skies-high-road-to-revenge-repo",
+   "k": "nacholuver1/crimson-skies-high-road-to-revenge-repo",
+   "lc": "2026-11-22T12:58:06Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Crimson-Skies-High-Road-To-Revenge-Repo",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-30",
    "d": "SkyRoad: Crimson Skies: High Road to Revenge statically recompiled for PC. No emulator; bring your own Xbox disc. Unofficial fan project.",
@@ -6494,23 +6508,6 @@
    "pr": "Bonfire",
    "pre": true,
    "rel": "v0.4.3",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-01",
-   "d": "Unhollowed: a native macOS (Apple silicon, Metal) port of Dark Souls (PS3) by static recompilation. Bring your own disc.",
-   "g": "Dark Souls",
-   "id": "db:timboat/dark-souls-ps3-recomp",
-   "k": "timboat/dark-souls-ps3-recomp",
-   "lc": "2026-12-01T18:43:11Z",
-   "p": "PS3",
-   "po": [
-    "macOS"
-   ],
-   "pr": "dark-souls-ps3-recomp",
-   "pre": false,
-   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -7533,6 +7530,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-24",
+   "d": "Native PC port of Devil's Third (Wii U) by static recompilation. Requires your own legally obtained copy of the game.",
+   "g": "Devil's Third",
+   "id": "db:sidekickspam/devils-third-recomp",
+   "k": "sidekickspam/devils-third-recomp",
+   "lc": "2026-11-24T03:47:50Z",
+   "p": "Wii U",
+   "po": [
+    "Windows"
+   ],
+   "pr": "devils-third-recomp",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
    "g": "Diablo II: Resurrected",
@@ -8157,6 +8171,24 @@
    "pr": "Dissidia012-PC",
    "pre": false,
    "rel": "v1.1.8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-03",
+   "d": "Recomp of DoDonPachi from the Arcade to C",
+   "g": "DoDonPachi",
+   "id": "db:capslock4284/dodonpachi-recomp",
+   "k": "capslock4284/dodonpachi-recomp",
+   "lc": "2026-11-28T20:42:08Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "DoDonPachi-Recomp",
+   "pre": false,
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -19932,6 +19964,24 @@
   },
   {
    "ai": false,
+   "at": "2026-10-17",
+   "d": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+   "g": "The Legend of Zelda: Phantom Hourglass",
+   "id": "db:dguillot-gh/phantom-hourglass-recomp",
+   "k": "dguillot-gh/phantom-hourglass-recomp",
+   "lc": "2026-11-25T22:00:43Z",
+   "p": "DS",
+   "po": [
+    "Android",
+    "Windows"
+   ],
+   "pr": "phantom-hourglass-recomp",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-23",
    "d": "Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build from your own ROM.",
    "g": "The Legend of Zelda: Spirit Tracks",
@@ -21780,23 +21830,6 @@
    "pr": "Blueshell",
    "pre": false,
    "rel": "v1.0.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-09",
-   "d": "Mario Kart World (Switch 2) running natively on Windows PC: a static recompilation, not an emulator. Races at 60 fps, a Switch-2-style settings menu and a one-step Setup. Built on mkw-recomp. No game files included.",
-   "g": "Mario Kart World",
-   "id": "db:sts78721/mkw-thwomp",
-   "k": "sts78721/mkw-thwomp",
-   "lc": "2026-11-15T11:54:42Z",
-   "p": "Switch 2",
-   "po": [
-    "Windows"
-   ],
-   "pr": "MKW-THWOMP",
-   "pre": false,
-   "rel": "0.2.1b",
    "t": "Recompilation"
   },
   {
@@ -30423,23 +30456,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-11-20",
-   "d": "Unofficial Android port of Resident Evil 4 Wii edition (RB4E08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu.",
-   "g": "Resident Evil 4",
-   "id": "db:potatorecomp/re4wii-android",
-   "k": "potatorecomp/re4wii-android",
-   "lc": "2026-11-20T03:01:46Z",
-   "p": "Wii",
-   "po": [
-    "Android"
-   ],
-   "pr": "RE4Wii-Android",
-   "pre": false,
-   "rel": "v1.0",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-11-20",
    "d": "Nightjar: Resident Evil 4 (GameCube) 100% native source port, byte-matching decompilation & standalone engine runtime for Android (32/64-bit), iOS (Metal), Windows, and Linux.",
@@ -36296,6 +36312,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-10-05",
+   "d": "A fork of sm64-port that focuses on QoL improvements and customizability.",
+   "g": "Super Mario 64",
+   "id": "db:morsgames/sm64plus",
+   "k": "morsgames/sm64plus",
+   "lc": "2021-11-30T12:58:55Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "sm64plus",
+   "pre": false,
+   "rel": "LauncherMirror",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-29",
    "d": "AI-written static recompilation of Super Mario 64 (N64, USA) for PC and the web. Bring your own ROM.",
@@ -36953,23 +36986,6 @@
    "pr": "arkos-sms",
    "pre": false,
    "rel": "v0.1.0-rg351p",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-12",
-   "d": "Super Mario Sunshine native port for Android (ARM64, OpenGLES 3.0) with on-screen touch controls",
-   "g": "Super Mario Sunshine",
-   "id": "db:jbcgames/sms-android",
-   "k": "jbcgames/sms-android",
-   "lc": "2026-10-07T05:34:36Z",
-   "p": "GameCube",
-   "po": [
-    "Android"
-   ],
-   "pr": "sms-android",
-   "pre": false,
-   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
