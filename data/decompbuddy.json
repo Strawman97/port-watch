@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:28:50+00:00",
+ "generated": "2026-12-07T13:19:29+00:00",
  "projects": [
   {
    "ai": false,
@@ -6134,7 +6134,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-22",
    "d": "Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
    "g": "Crimson Skies: High Road to Revenge",
@@ -8526,7 +8526,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-25",
    "d": "",
    "g": "Donkey Kong Country Returns HD",
@@ -8545,7 +8545,7 @@
    ],
    "pr": "Country-Box",
    "pre": false,
-   "rel": "v1.0.9",
+   "rel": "v1.0.10",
    "t": "Recompilation"
   },
   {
@@ -10721,7 +10721,7 @@
    ],
    "pr": "project-helix",
    "pre": false,
-   "rel": "v1.2.5",
+   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -11496,7 +11496,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-17",
    "d": "Experimental native Linux recompilation of Fire Emblem Engage 2.0.0 for Steam Deck. Requires your own game files.",
    "g": "Fire Emblem Engage",
@@ -11976,7 +11976,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-04",
    "d": "Forza Motorsport 4, on your PC, with tons of added content.",
    "g": "Forza Motorsport 4",
@@ -12886,7 +12886,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-10",
    "d": "A native Windows port of the Xbox version of Godzilla: Save the Earth (2004), made by statically recompiling the game's default.xbe into C with the xboxrecomp toolkit and running it on a Direct3D 11 renderer.",
    "g": "Godzilla: Save the Earth",
@@ -14794,7 +14794,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-19",
    "d": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
    "g": ".hack",
@@ -17415,14 +17415,14 @@
    "g": "Jetpack Joyride Deluxe",
    "id": "db:scandro1d/jetpackjoyride-pc-recomp",
    "k": "scandro1d/jetpackjoyride-pc-recomp",
-   "lc": "2026-11-23T05:10:12Z",
+   "lc": "2026-12-06T20:19:10Z",
    "p": "PS3",
    "po": [
     "Windows"
    ],
    "pr": "JetpackJoyride-PC-recomp",
    "pre": false,
-   "rel": "v0.1-test",
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -17861,7 +17861,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-24",
    "d": "Kid Icarus: Uprising for Nintendo Switch: a native self-bootstrapping AOT recompilation & Vulkan port built on Zakuro. Compiles from your own US ROM directly on the console.",
    "g": "Kid Icarus: Uprising",
@@ -18405,7 +18405,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "Experimental SNES recompilation; bring your own ROM.",
    "g": "Kirby's Dream Course",
@@ -18612,7 +18612,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-19",
    "d": "The complete Émigré Collection reborn on Windows PC: Koudelka, Shadow Hearts, Covenant & From the New World. Native PS1/PS2 static recompilation with Co-op & Mod Engine. Runs from your legally owned disc.iso backups.",
    "g": "Koudelka",
@@ -19382,7 +19382,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-09",
    "d": "The Legend of Zelda: Link's Awakening (Switch) recompiled to run natively on Android",
    "g": "The Legend of Zelda: Link's Awakening",
@@ -20070,7 +20070,7 @@
    ],
    "pr": "MacNativeGames",
    "pre": true,
-   "rel": "launcher-v1.2.1",
+   "rel": "launcher-v1.2.2",
    "t": "Recompilation"
   },
   {
@@ -21293,23 +21293,6 @@
   },
   {
    "ai": true,
-   "at": "2026-12-04",
-   "d": "Windows source Alpha for the Magic: The Gathering Dreamcast recompilation",
-   "g": "Magic: The Gathering",
-   "id": "db:matrixblad77/mtg-dreamcast-recomp-alpha",
-   "k": "matrixblad77/mtg-dreamcast-recomp-alpha",
-   "lc": "2026-12-04T00:54:32Z",
-   "p": "Dreamcast",
-   "po": [
-    "Windows"
-   ],
-   "pr": "mtg-dreamcast-recomp-alpha",
-   "pre": true,
-   "rel": "v0.1.0-alpha.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
    "at": "2026-11-09",
    "d": "Static recompilation of the SNES game Magical Pop'n into a native Windows game, built from your own ROM. Motion smoothing, native widescreen.",
    "g": "Magical Pop'n",
@@ -22303,7 +22286,7 @@
    "po": [],
    "pr": "medabots-nx",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -27715,7 +27698,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Recompiled PC port of Phantasy Star Online Episode 3 C.A.R.D. Revolution with enhanced visuals, unlocked framerate, extensive modding support, and many quality-of-life features.",
    "g": "Phantasy Star Online Episode 3 C.A.R.D. Revolution",
@@ -28719,7 +28702,7 @@
    ],
    "pr": "AlolaHawaiCpp",
    "pre": true,
-   "rel": "v0.2-alpha",
+   "rel": "v0.4.0-alpha",
    "t": "Recompilation"
   },
   {
@@ -29493,6 +29476,25 @@
   },
   {
    "ai": false,
+   "at": "2026-11-09",
+   "d": "C reconstruction of Pump it Up NX2: Next Xenesis (SDL2/OpenGL)",
+   "g": "Pump It Up NX2: Next Xenesis",
+   "id": "db:bmbelo87/decomp-it-up-nx2",
+   "k": "bmbelo87/decomp-it-up-nx2",
+   "lc": "2026-12-05T02:46:28Z",
+   "p": "Arcade",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "decomp-it-up-NX2",
+   "pre": false,
+   "rel": "v0.5.53",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "DECOMP IT UP - THE PREXURRECTION 3 The first decompile project floor. (Prex 3 Decompile)",
    "g": "Pump It Up: PREX 3",
@@ -29510,7 +29512,7 @@
    "t": "Decompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Open-source reimplementation of the Pump It Up: The 2nd Dance Floor engine. No game files included.",
    "g": "Pump It Up: The 2nd Dance Floor",
@@ -30189,7 +30191,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-26",
    "d": "RC Revenge Pro: Re-Amped, a native decompilation PC Port of the PS2 game \"RC Revenge Pro\" for the PS2 released in 2000",
    "g": "RC Revenge Pro",
@@ -31718,7 +31720,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-24",
    "d": "A static recompilation of Scooby-Doo! Mystery Mayhem for the original Xbox.",
    "g": "Scooby-Doo! Mystery Mayhem",
@@ -32269,6 +32271,23 @@
   },
   {
    "ai": false,
+   "at": "2026-10-21",
+   "d": "PC recompilation of Shadow the Hedgehog (GameCube). Game files not included.",
+   "g": "Shadow the Hedgehog",
+   "id": "db:bigsnek9/shadowrecomp",
+   "k": "bigsnek9/shadowrecomp",
+   "lc": "2026-10-21T09:52:37Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ShadowRecomp",
+   "pre": false,
+   "rel": "v1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-09",
    "d": "A static recompilation of Shadow the Hedgehog (GameCube, PAL) for PC, made with GekkoForge. Still under development.",
    "g": "Shadow the Hedgehog",
@@ -32304,7 +32323,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-27",
    "d": "A native Windows version of Shadow Tower Abyss (PS2) by static recompilation using your own disc image",
    "g": "Shadow Tower Abyss",
@@ -32650,7 +32669,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-16",
    "d": "Static recompilation for the Xbox version of Sid Meier's Pirates!",
    "g": "Sid Meier's Pirates!",
@@ -33197,7 +33216,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Private source and documentation for Sin & Punishment: Star Successor static recompilation",
    "g": "Sin & Punishment: Star Successor",
@@ -33568,7 +33587,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-26",
    "d": "Unofficial native Windows port of Skylanders: Spyro's Adventure (Xbox 360) via ReXGlue static recompilation",
    "g": "Skylanders: Spyro's Adventure",
@@ -33707,7 +33726,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-28",
    "d": "Native Windows port of Smash TV for the retail L8 ROM set",
    "g": "Smash T.V.",
@@ -33831,7 +33850,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-26",
    "d": "Native PC ports of Sneak King, Big Bumpin' and PocketBike Racer (Xbox 360) via static recompilation, in one launcher",
    "g": "Sneak King",
@@ -33855,7 +33874,7 @@
    ],
    "pr": "whopping-recompilation-collection",
    "pre": false,
-   "rel": "v1.0.8",
+   "rel": "v2.0.0",
    "t": "Recompilation"
   },
   {
@@ -34249,6 +34268,21 @@
    "pr": "sonic-the-fighters-recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "Laboratório de port do Sonic 1 de Mega Drive para navegador, com engenharia reversa e validação contra o 68000 original.",
+   "g": "Sonic the Hedgehog",
+   "id": "db:lochesystem/sonic1-web-recomp",
+   "k": "lochesystem/sonic1-web-recomp",
+   "lc": "2026-12-04T20:32:11Z",
+   "p": "Mega Drive",
+   "po": [],
+   "pr": "sonic1-web-recomp",
+   "pre": false,
+   "rel": "",
    "t": "Recompilation"
   },
   {
@@ -34998,7 +35032,7 @@
   {
    "ai": false,
    "at": "2026-11-27",
-   "d": "A non-commercial fan project dedicated to recompiling the original PAL versions of all three Spyro the Dragon games for PlayStation 1.",
+   "d": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
    "g": "Spyro the Dragon",
    "games": [
     {
@@ -35012,14 +35046,15 @@
    ],
    "id": "db:leoncon99/spyro-recomp-trilogy",
    "k": "leoncon99/spyro-recomp-trilogy",
-   "lc": "2026-11-27T18:12:17Z",
+   "lc": "2026-12-06T16:07:25Z",
    "p": "PS1",
    "po": [
+    "Linux",
     "Windows"
    ],
    "pr": "Spyro-Recomp-Trilogy",
    "pre": false,
-   "rel": "v0.9.0",
+   "rel": "v0.10.0",
    "t": "Recompilation"
   },
   {
@@ -36645,7 +36680,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-24",
    "d": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
    "g": "Super Mario Bros. Wonder",
@@ -38035,6 +38070,23 @@
   },
   {
    "ai": false,
+   "at": "2026-10-20",
+   "d": "Tekken 6 (Xbox 360) native on Windows with rollback netcode - build from your own ISO",
+   "g": "Tekken 6",
+   "id": "db:ekspym/tekken6-native-online",
+   "k": "ekspym/tekken6-native-online",
+   "lc": "2026-11-26T21:38:35Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Tekken6-native-online",
+   "pre": false,
+   "rel": "v3.3.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-17",
    "d": "Original open-source static recompilation of Tekken 6 (Xbox 360) for native execution on PC. This project provides the recompilation foundation used by downstream projects including Tekken6 Native Online.",
    "g": "Tekken 6",
@@ -38662,7 +38714,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-09",
    "d": "TimeSplitters 2 (PS2, NTSC-U) statically recompiled to a native Linux executable – HD remaster: 60 FPS, real 16:9, up to 8x resolution, split-screen co-op, verified against PCSX2",
    "g": "TimeSplitters 2",
@@ -38970,7 +39022,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows (static recompilation, Vulkan, no emulator). Bring your own game.",
    "g": "Tokyo Mirage Sessions #FE Encore",
@@ -39110,7 +39162,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-20",
    "d": "Ghost Recon Future Soldier, statically recompiled for Apple Silicon. Native macOS launcher, ISO installation, and signed updates. Bring your own game.",
    "g": "Tom Clancy's Ghost Recon: Future Soldier",
@@ -39321,6 +39373,23 @@
    "pr": "tomodachi-life-ios",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "Native Linux (x86_64) static recompilation port of Tony Hawk's American Wasteland (Xbox 360) powered by ReXGlue and a custom Vulkan renderer (4K/120+ FPS, ultrawide, post-processing & web Mod Studio). Requires a legal Xbox 360 copy — no game assets included.",
+   "g": "Tony Hawk's American Wasteland",
+   "id": "db:yishirou-01/wasteland-recomp",
+   "k": "yishirou-01/wasteland-recomp",
+   "lc": "2026-12-05T22:19:00Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux"
+   ],
+   "pr": "wasteland-recomp",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -39717,7 +39786,7 @@
    ],
    "pr": "ToyCommander--QilinRecomp",
    "pre": false,
-   "rel": "toycommander-v0.17.0",
+   "rel": "toycommander-v0.17.1",
    "t": "Recompilation"
   },
   {
@@ -40648,25 +40717,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-11-16",
-   "d": "",
-   "g": "Vagrant Story",
-   "id": "db:rakuensoftware/vagrant",
-   "k": "rakuensoftware/vagrant",
-   "lc": "2026-11-15T18:44:28Z",
-   "p": "PS1",
-   "po": [
-    "Windows",
-    "Linux",
-    "macOS"
-   ],
-   "pr": "vagrant",
-   "pre": true,
-   "rel": "v0.1.0-preview.main.44",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2026-10-26",
    "d": "PC-native port of Vagrant Story (PS1, SLUS_010.40) built on psxport — vendors the CC0 rood-reverse decomp",
@@ -40958,6 +41008,24 @@
    "pr": "Virtua-NBA---Recompilation",
    "pre": false,
    "rel": "2026.11.07",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-07",
+   "d": "Virtua Racing Linked for PS Vita. Build the Model 1 port from your own arcade dumps and race with up to eight cabinets.",
+   "g": "Virtua Racing",
+   "id": "db:caderbyshire/virtua-racing-vita",
+   "k": "caderbyshire/virtua-racing-vita",
+   "lc": "2026-12-05T16:27:24Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "virtua-racing-vita",
+   "pre": true,
+   "rel": "v00.97-rc2",
    "t": "Recompilation"
   },
   {
@@ -41580,7 +41648,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-03",
    "d": "A native PC port of WCW/nWo Revenge (Nintendo 64) for Linux and Windows, built on LibUltraShip from the game's decompiled C source. Not an emulator. No game data is included: you supply your own ROM.",
    "g": "WCW/nWo Revenge",
