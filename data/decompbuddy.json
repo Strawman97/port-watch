@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:20:32+00:00",
+ "generated": "2026-12-09T05:41:59+00:00",
  "projects": [
   {
    "ai": false,
@@ -1387,6 +1387,25 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-03",
+   "d": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
+   "g": "Animal Crossing: New Horizons",
+   "id": "db:projecthorizons/horizons",
+   "k": "projecthorizons/horizons",
+   "lc": "2026-12-08T21:15:18Z",
+   "p": "Switch",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "Horizons",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-17",
    "d": " Launcher e instalador para PC do ACNL-Recomp - recompilacão estatica de Animal Crossing: New Leaf. Sem ROM ou assets",
@@ -1418,6 +1437,23 @@
    "pr": "Wild-World-Recomped",
    "pre": false,
    "rel": "v0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "adaptation/port of https://github.com/cyxx/rawgl (Another World) for the PlayStation using PSn00bSDK",
+   "g": "Another World",
+   "id": "db:fgsfdsfgs/rawpsx",
+   "k": "fgsfdsfgs/rawpsx",
+   "lc": "2021-06-26T18:15:09Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "rawpsx",
+   "pre": false,
+   "rel": "r3",
    "t": "Recompilation"
   },
   {
@@ -2869,11 +2905,30 @@
    "lc": "2026-10-20T12:40:57Z",
    "p": "PS2",
    "po": [
-    "macOS"
+    "macOS",
+    "Windows",
+    "Linux"
    ],
    "pr": "Biohazard-Outbreak-Mac",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Port of the game \"Biolab Disaster\" to PlayStation 1",
+   "g": "Biolab Disaster PSX",
+   "id": "db:gus0650/biolabdisasterpsx",
+   "k": "gus0650/biolabdisasterpsx",
+   "lc": "2026-11-20T19:20:07Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "BiolabDisasterPSX",
+   "pre": false,
+   "rel": "v1.1",
    "t": "Recompilation"
   },
   {
@@ -4267,6 +4322,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Call of Duty 3 on PS5: Xbox 360 recompilation with an ISO launcher, up to 4K/60, mission progression and CoD3-styled achievements",
+   "g": "Call of Duty 3",
+   "id": "db:kongatime/call-of-duty-3-ps5-port",
+   "k": "kongatime/call-of-duty-3-ps5-port",
+   "lc": "2026-11-30T19:50:18Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "Call-Of-Duty-3-PS5-Port",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-02",
    "d": "Call of Duty: Black Ops (Xbox 360) statically recompiled for Android. Bring your own disc.",
    "g": "Call of Duty: Black Ops",
@@ -4882,6 +4952,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "port of Cave Story to the PlayStation, based on CSE2",
+   "g": "Cave Story",
+   "id": "db:fgsfdsfgs/doukutsupsx",
+   "k": "fgsfdsfgs/doukutsupsx",
+   "lc": "2022-10-13T20:23:57Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "doukutsupsx",
+   "pre": false,
+   "rel": "v0.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Cebola - RECOMPILED: projeto experimental de recompilação Z80 para Windows. O jogador fornece a ROM compatível.",
    "g": "Cebola",
@@ -5449,6 +5536,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Concrete Genie PS4 Recomp",
+   "g": "Concrete Genie",
+   "id": "db:mpolizel/cgps4recomp",
+   "k": "mpolizel/cgps4recomp",
+   "lc": "2026-12-08T23:30:24Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "CGPS4Recomp",
+   "pre": true,
+   "rel": "v0.0.3rc",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-17",
    "d": "Conker's Bad Fur Day (N64, 2001) on PC in stereoscopic 3D: side-by-side, top-and-bottom, cross-view, interlaced and Leia SR lenticular panels. Community build of the CBFD-Recompiled port; no game data.",
@@ -5516,6 +5620,21 @@
    "pr": "conkers-bfd-recomp",
    "pre": true,
    "rel": "v0.1.0-beta.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
+   "g": "Conker's Bad Fur Day",
+   "id": "db:devoldschool/conkers-bfd-recomp-ps",
+   "k": "devoldschool/conkers-bfd-recomp-ps",
+   "lc": "2026-11-25T10:40:10Z",
+   "p": "N64",
+   "po": [],
+   "pr": "conkers-bfd-recomp-ps",
+   "pre": true,
+   "rel": "00.001.002",
    "t": "Recompilation"
   },
   {
@@ -5741,6 +5860,23 @@
    "pr": "courier-crisis-recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Crackdown (Xbox 360) recompiled to run natively on the PS5: 60 FPS, DLC, saves and trophies. No game files included.",
+   "g": "Crackdown",
+   "id": "db:chaostheory1075/crackdown-ps5",
+   "k": "chaostheory1075/crackdown-ps5",
+   "lc": "2026-11-13T23:13:49Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "crackdown-ps5",
+   "pre": false,
+   "rel": "v2.0.0",
    "t": "Recompilation"
   },
   {
@@ -6730,6 +6866,21 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Experimental PS5 homebrew port of The Darkness Recomp",
+   "g": "The Darkness",
+   "id": "db:kongatime/the-darkness-recomp-ps5",
+   "k": "kongatime/the-darkness-recomp-ps5",
+   "lc": "2026-11-06T01:25:35Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "The-Darkness-Recomp-PS5",
+   "pre": false,
+   "rel": "V1.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Darkstalkers 3 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -7311,6 +7462,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Def Jam: Fight for NY REMASTERED for PS5, built on Vlad Yanhursky's DefJamFFNY-recomp",
+   "g": "Def Jam: Fight for NY",
+   "id": "db:elripalda/defjam-ps5",
+   "k": "elripalda/defjam-ps5",
+   "lc": "2026-10-17T23:00:09Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "defjam-ps5",
+   "pre": false,
+   "rel": "1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-29",
    "d": "Recompiled version of Def Jam from Gamecube with some new features (Like online multiplayer)",
    "g": "Def Jam: Fight for NY",
@@ -7862,6 +8030,21 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Native Diddy Kong Racing Recompiled for PS5. Dual US revisions, shared settings, optional DualSense features, 4K/HDR10/120 Hz + VRR, and signed in-game updates.",
+   "g": "Diddy Kong Racing",
+   "id": "db:drwellness666/dkr-r-ps5",
+   "k": "drwellness666/dkr-r-ps5",
+   "lc": "2026-11-13T09:40:41Z",
+   "p": "N64",
+   "po": [],
+   "pr": "DKR-R-PS5",
+   "pre": false,
+   "rel": "ps5-v1.2.10",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-10-19",
    "d": "Native Windows port of Diddy Kong Racing (N64), statically recompiled with N64Recomp and rendered with RT64. Bring your own ROM.",
@@ -8180,16 +8363,16 @@
    "g": "Digimon World 3: Definitive Edition",
    "id": "db:al4xdev/digimon-world-3-definitive-edition",
    "k": "al4xdev/digimon-world-3-definitive-edition",
-   "lc": "2026-11-30T04:14:53Z",
+   "lc": "2026-12-07T22:25:32Z",
    "p": "PS1",
    "po": [
-    "Linux",
     "Windows",
+    "Linux",
     "Android"
    ],
    "pr": "digimon-world-3-definitive-edition",
-   "pre": false,
-   "rel": "v0.9.3",
+   "pre": true,
+   "rel": "v0.9.6-rc3",
    "t": "Recompilation"
   },
   {
@@ -8909,6 +9092,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "A port of prBoom to the Nintendo GBA.",
+   "g": "Doom",
+   "id": "db:doomhack/gbadoom",
+   "k": "doomhack/gbadoom",
+   "lc": "2026-10-22T20:00:54Z",
+   "p": "GBA",
+   "po": [],
+   "pr": "GBADoom",
+   "pre": false,
+   "rel": "3.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-19",
    "d": "Doom64EX is a reverse-engineering project aimed to recreate Doom64 as close as possible with additional modding features.",
    "g": "Doom 64",
@@ -9405,6 +9603,24 @@
    "pr": "DecompDB",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Decompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "",
+   "g": "Dragon Ball Z: Budokai Tenkaichi 3",
+   "id": "db:sippin42/tenkaichi-3-tag-team-decomp",
+   "k": "sippin42/tenkaichi-3-tag-team-decomp",
+   "lc": "2026-12-08T20:55:49Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "tenkaichi-3-tag-team-decomp",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Decompilation"
   },
   {
@@ -10295,6 +10511,21 @@
   },
   {
    "ai": true,
+   "at": "2026-12-08",
+   "d": "Ecco the Dolphin: Defender of the Future, natively on PS5: a static recompilation (dreamcomp) of the Dreamcast game. Bring your own disc.",
+   "g": "Ecco the Dolphin: Defender of the Future",
+   "id": "db:cherryduck/ps5_eccodefender",
+   "k": "cherryduck/ps5_eccodefender",
+   "lc": "2026-10-16T14:12:46Z",
+   "p": "Dreamcast",
+   "po": [],
+   "pr": "PS5_EccoDefender",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Echo Night (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
    "g": "Echo Night",
@@ -10469,6 +10700,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Enter the Matrix (Xbox) static recompilation port for Windows, built on xboxrecomp. No game content included.",
+   "g": "Enter the Matrix",
+   "id": "db:jeremybris/enter-the-matrix-recomp",
+   "k": "jeremybris/enter-the-matrix-recomp",
+   "lc": "2026-12-08T22:34:55Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "enter-the-matrix-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-24",
    "d": "",
    "g": "Eragon",
@@ -10580,6 +10828,21 @@
    "pr": "2K5Remade",
    "pre": true,
    "rel": "v0.1.0-preview",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Eternal Darkness: Sanity's Requiem on the PS5 (homebrew), built from Eternal Darkness Recomp and your own disc",
+   "g": "Eternal Darkness: Sanity's Requiem",
+   "id": "db:griches/ps5_eternaldarkness",
+   "k": "griches/ps5_eternaldarkness",
+   "lc": "2026-10-19T23:29:25Z",
+   "p": "GameCube",
+   "po": [],
+   "pr": "PS5_EternalDarkness",
+   "pre": false,
+   "rel": "v0.9.5",
    "t": "Recompilation"
   },
   {
@@ -10847,7 +11110,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-07",
    "d": "F-Zero GX built from its decompilation as a native PC program, with Piconet's online races.",
    "g": "F-Zero GX",
@@ -11038,7 +11301,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-07",
    "d": "FAST RMX (Nintendo Switch) as a native Windows program: a static recompilation built on LAS Recomp. Bring your own copy.",
    "g": "FAST RMX",
@@ -11255,6 +11518,23 @@
    "pr": "FIFA-08-X360-PC-PORT",
    "pre": false,
    "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "FIFA Street (2012, Xbox 360), recompiled to run natively on jailbroken PS5. A PS5 port of SamuelitoDaVila's ReStreet. Bring your own game.",
+   "g": "FIFA Street",
+   "id": "db:elripalda/fifastreet-ps5",
+   "k": "elripalda/fifastreet-ps5",
+   "lc": "2026-10-16T14:51:35Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "fifastreet-ps5",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -12168,6 +12448,23 @@
    "pr": "port-ga-gotoku",
    "pre": false,
    "rel": "v0.1.4-alpha",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "A Tobikomi Arcade PCB Core for Mister",
+   "g": "Fix-It Felix Jr.",
+   "id": "db:niknakniknak/fixitfelixarcadeformister",
+   "k": "niknakniknak/fixitfelixarcadeformister",
+   "lc": "2026-12-04T23:57:35Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "FixItFelixArcadeForMister",
+   "pre": false,
+   "rel": "v1.3.1",
    "t": "Recompilation"
   },
   {
@@ -13178,6 +13475,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy.",
+   "g": "God of War Collection",
+   "id": "db:supermedo/gowc-pc",
+   "k": "supermedo/gowc-pc",
+   "lc": "2026-12-08T18:59:25Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "gowc-pc",
+   "pre": false,
+   "rel": "v0.1",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "Static recompilation of God of War II (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
    "g": "God of War II",
@@ -13288,7 +13602,7 @@
    "id": "db:overkilllabs3/sos-ps5",
    "k": "overkilllabs3/sos-ps5",
    "lc": "2026-10-05T22:44:15Z",
-   "p": "PS4",
+   "p": "PS5",
    "po": [
     "Windows"
    ],
@@ -14393,6 +14707,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "The PS2 game, recompiled to run natively on a jailbroken PS5: in 4K, at 60 fps, with GTA V's controls.  4K at your TV's resolution  ·  60 fps  ·  16:9 widescreen  ·  DualSense with GTA V's layout  ·  weapon wheel  ·  autosave  ·  its own PS5 home screen",
+   "g": "Grand Theft Auto: Vice City Stories Reloaded",
+   "id": "db:moddedlonewolf/gta-vice-city-stories-reloaded-ps5",
+   "k": "moddedlonewolf/gta-vice-city-stories-reloaded-ps5",
+   "lc": "2026-11-16T02:39:18Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "GTA-Vice-City-Stories-Reloaded-PS5",
+   "pre": false,
+   "rel": "Beta1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Grandia (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -15485,6 +15816,24 @@
   {
    "ai": false,
    "at": "2026-12-08",
+   "d": "Halo 3: ODST PC Port",
+   "g": "Halo 3: ODST",
+   "id": "db:summers-aaron/halo-3-odst",
+   "k": "summers-aaron/halo-3-odst",
+   "lc": "2026-12-08T18:25:28Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "halo-3-odst",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
    "d": "Port no oficial de Halo 4 (Xbox 360) a Android por recompilación estática",
    "g": "Halo 4",
    "id": "db:jauidev/halo4recomp",
@@ -15515,6 +15864,23 @@
    "pre": true,
    "rel": "v0.1.0-preview",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Halo: Combat Evolved multiplayer on the Nintendo 64: 4-player split screen, bots and Firefight. Built from the halo-ce-universal decompilation; needs your own copy of the Xbox game.",
+   "g": "Halo 64",
+   "id": "db:jacktulli/halo-64",
+   "k": "jacktulli/halo-64",
+   "lc": "2026-12-07T18:33:02Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "halo-64",
+   "pre": false,
+   "rel": "v0.8.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -15552,7 +15918,7 @@
    "t": "Decompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-13",
    "d": "Halo: Combat Evolved on Windows, Mac, Linux and Android: a community build of OpenCE with its own releases, dedicated servers and the Delta network family.",
    "g": "Halo: Combat Evolved",
@@ -15739,6 +16105,21 @@
    "pr": "hamtaro-native",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Native port of Hamtaro: Ham-Ham Heartbreak for the N-Gage. Requires a player-supplied European ROM.",
+   "g": "Hamtaro: Ham-Ham Heartbreak",
+   "id": "db:onionmastori2/hamtaro-ngage",
+   "k": "onionmastori2/hamtaro-ngage",
+   "lc": "2026-11-17T16:01:34Z",
+   "p": "GBA",
+   "po": [],
+   "pr": "hamtaro-ngage",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -16109,6 +16490,23 @@
    "pr": "heart-of-darkness-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Heartlight PC port to Sega Megadrive/Genesis",
+   "g": "heartlight-md",
+   "id": "db:waterbury/heartlight-md",
+   "k": "waterbury/heartlight-md",
+   "lc": "2026-12-01T08:10:10Z",
+   "p": "Mega Drive",
+   "po": [
+    "Windows"
+   ],
+   "pr": "heartlight-md",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -16874,6 +17272,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "In The Hunt (Irem M92) static recompilation and native PS Vita port. No ROM data included.",
+   "g": "In The Hunt",
+   "id": "db:tobic-99/inthunt-vita",
+   "k": "tobic-99/inthunt-vita",
+   "lc": "2026-12-08T19:26:33Z",
+   "p": "Arcade",
+   "po": [],
+   "pr": "inthunt-vita",
+   "pre": false,
+   "rel": "1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-09",
    "d": "",
    "g": "Inazuma Eleven",
@@ -16956,6 +17369,23 @@
    "pr": "Hulk2008-Recompiler",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "inFAMOUS: ReCharged - inFAMOUS, inFAMOUS 2 and Festival of Blood recompiled to run natively on the PS5. Unofficial fan project, no game files included.",
+   "g": "inFAMOUS",
+   "id": "db:chaostheory1075/infamous-ps5",
+   "k": "chaostheory1075/infamous-ps5",
+   "lc": "2026-12-04T02:06:18Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "infamous-ps5",
+   "pre": false,
+   "rel": "v1.1.1",
    "t": "Recompilation"
   },
   {
@@ -17687,7 +18117,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-03",
    "d": "Jet Grind Radio for the PSP, native port with no original game assets included",
    "g": "Jet Grind Radio",
@@ -19383,7 +19813,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-26",
    "d": "",
    "g": "Landstalker: The Treasures of King Nole",
@@ -19642,6 +20072,21 @@
    "pr": "LegendOfDragoon-Recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "This is The Legend of Dragoon PS5 Recomp running as a native PS5 application. It sits on the home screen with its own icon and backdrop and launches like any other game. No emulator app.",
+   "g": "The Legend of Dragoon",
+   "id": "db:codemasterv/the_legend_of_dragoon_ps5_recomp",
+   "k": "codemasterv/the_legend_of_dragoon_ps5_recomp",
+   "lc": "2026-10-29T00:21:13Z",
+   "p": "PS1",
+   "po": [],
+   "pr": "The_Legend_of_Dragoon_PS5_Recomp",
+   "pre": false,
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -20445,6 +20890,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Native PS5 port of Ship of Harkinian (Ocarina of Time): 4K, ~60 FPS, HD textures. Bring your own ROM.",
+   "g": "The Legend of Zelda: Ocarina of Time",
+   "id": "db:mshivam019/oot64-ps5",
+   "k": "mshivam019/oot64-ps5",
+   "lc": "2026-10-05T15:56:21Z",
+   "p": "N64",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "oot64-ps5",
+   "pre": false,
+   "rel": "v1.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "WORK IN PROGRESS: OOT-PC, a native PC port of Zelda: Ocarina of Time (Switch 2 recomp, Vulkan) with a live debug menu: child/adult warps, save states, teleport, fly/hover/infinite Hover Boots, no void-out, items, magic, speedrun timer, clips with a second camera, and views of collision, invisible walls, load zones, triggers and death barriers.",
    "g": "The Legend of Zelda: Ocarina of Time",
@@ -20561,6 +21024,23 @@
    "pr": "Shipwright-Android",
    "pre": false,
    "rel": "v9.0.2P2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-16",
+   "d": "Experimental port of Longshot (Ocarina of Time, Switch 2 recompilation) to Xbox Series X|S Developer Mode as a UWP app. No game files: players build the game module on their own PC.",
+   "g": "The Legend of Zelda: Ocarina of Time",
+   "id": "db:yeetbot159/longshot-xbox",
+   "k": "yeetbot159/longshot-xbox",
+   "lc": "2026-12-08T17:19:45Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Longshot-Xbox",
+   "pre": false,
+   "rel": "pc-v4.0.0-28",
    "t": "Recompilation"
   },
   {
@@ -21412,6 +21892,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-02",
+   "d": "A PSP static recompilation project for LocoRoco",
+   "g": "LocoRoco",
+   "id": "db:doublearepos/pettonrecomp",
+   "k": "doublearepos/pettonrecomp",
+   "lc": "2026-12-08T09:30:08Z",
+   "p": "PSP",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PettonRecomp",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-02",
    "d": "A recompilation of an Xbox 360 XBLA game.",
    "g": "Lode Runner",
@@ -21724,6 +22221,24 @@
    "pr": "luigis-mansion-recompiled-Blind-Accessibility",
    "pre": false,
    "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Luigi's Mansion (GameCube) as native PS5 homebrew, at 4K/60: Luigi's Mansion Recompiled built for the console, with Windows and Linux builder apps that make the title from your own disc.",
+   "g": "Luigi's Mansion",
+   "id": "db:leafyjerk/ps5_luigismansion",
+   "k": "leafyjerk/ps5_luigismansion",
+   "lc": "2026-10-24T04:51:04Z",
+   "p": "GameCube",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "PS5_LuigisMansion",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -22967,6 +23482,23 @@
    "pr": "master-of-darkness-recomp",
    "pre": false,
    "rel": "build-8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "PC port of The Matrix: Path of Neo (Xbox) by static recompilation. Bring your own copy of the game.",
+   "g": "The Matrix: Path of Neo",
+   "id": "db:jeremybris/pathofneo-recomp",
+   "k": "jeremybris/pathofneo-recomp",
+   "lc": "2026-12-09T00:01:33Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PathOfNeo-Recomp",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -26193,7 +26725,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-20",
    "d": "Unofficial native PC port of NBA Hangtime (N64) by static recompilation. Bring your own ROM; no game data included.",
    "g": "NBA Hangtime",
@@ -26225,6 +26757,23 @@
    "pr": "nbajam-ofe-plus",
    "pre": false,
    "rel": "v0.9.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "NBA Jam: On Fire Edition (Xbox 360), recompiled to run natively on jailbroken PS5. Bring your own game.",
+   "g": "NBA Jam: On Fire Edition",
+   "id": "db:elripalda/nbajam-ps5",
+   "k": "elripalda/nbajam-ps5",
+   "lc": "2026-10-14T07:14:46Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "nbajam-ps5",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -26261,6 +26810,23 @@
    "pr": "NBAShowtime-Recomp",
    "pre": false,
    "rel": "v0.2.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "NBA Street Homecourt (Xbox 360) running natively on a jailbroken PS5 at 1440p60, with PlayStation buttons and a Modern control scheme",
+   "g": "NBA Street Homecourt",
+   "id": "db:elripalda/nbastreet-ps5",
+   "k": "elripalda/nbastreet-ps5",
+   "lc": "2026-10-17T04:30:17Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "nbastreet-ps5",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -26624,6 +27190,23 @@
    "pr": "nfs-undercover-ps2-to-pc",
    "pre": true,
    "rel": "v0.1.0-prealpha.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Need for Speed: Underground (Xbox), statically recompiled for PS5. Bring your own game.",
+   "g": "Need for Speed: Underground",
+   "id": "db:bystritskiy/reundr-ps5",
+   "k": "bystritskiy/reundr-ps5",
+   "lc": "2026-11-26T16:14:29Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "reUndr-ps5",
+   "pre": false,
+   "rel": "01.003.000",
    "t": "Recompilation"
   },
   {
@@ -27098,6 +27681,23 @@
    "pr": "nhlhitzpro-recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Experimental NHL Open Ice revision 1.21 openFPGA port for Analogue Pocket. ROMs not included.",
+   "g": "NHL Open Ice",
+   "id": "db:auricom79/openfpga-openice",
+   "k": "auricom79/openfpga-openice",
+   "lc": "2026-10-25T09:10:13Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "openfpga-openice",
+   "pre": true,
+   "rel": "v0.1.0-test.5",
    "t": "Recompilation"
   },
   {
@@ -27872,6 +28472,21 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Native PlayStation 5 homebrew port of the OutRunners arcade game.",
+   "g": "OutRunners",
+   "id": "db:jjburtenshaw/outrunners-ps5",
+   "k": "jjburtenshaw/outrunners-ps5",
+   "lc": "2026-11-25T11:45:32Z",
+   "p": "Arcade",
+   "po": [],
+   "pr": "OutRunners-PS5",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of OverBlood (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -28363,6 +28978,83 @@
    "pre": false,
    "rel": "v0.1.102",
    "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "N64 games for the Miyoo Mini, built from the decomp projects. Bring your own ROM.",
+   "g": "Perfect Dark",
+   "games": [
+    {
+     "platform": "N64",
+     "title": "Mario Kart 64"
+    },
+    {
+     "platform": "N64",
+     "title": "Diddy Kong Racing"
+    },
+    {
+     "platform": "N64",
+     "title": "The Legend of Zelda: Ocarina of Time"
+    },
+    {
+     "platform": "N64",
+     "title": "GoldenEye 007"
+    },
+    {
+     "platform": "N64",
+     "title": "F-Zero X"
+    },
+    {
+     "platform": "N64",
+     "title": "Star Fox 64"
+    },
+    {
+     "platform": "N64",
+     "title": "Paper Mario"
+    },
+    {
+     "platform": "N64",
+     "title": "Super Smash Bros."
+    },
+    {
+     "platform": "N64",
+     "title": "Super Mario 64"
+    },
+    {
+     "platform": "N64",
+     "title": "The Legend of Zelda: Majora's Mask"
+    },
+    {
+     "platform": "N64",
+     "title": "Harvest Moon 64"
+    },
+    {
+     "platform": "N64",
+     "title": "Banjo-Kazooie"
+    },
+    {
+     "platform": "N64",
+     "title": "Pilotwings 64"
+    },
+    {
+     "platform": "N64",
+     "title": "The New Tetris"
+    },
+    {
+     "platform": "N64",
+     "title": "Dr. Mario 64"
+    }
+   ],
+   "id": "db:mr-finster/miyoo64",
+   "k": "mr-finster/miyoo64",
+   "lc": "2026-12-06T04:04:23Z",
+   "p": "N64",
+   "po": [],
+   "pr": "miyoo64",
+   "pre": false,
+   "rel": "1.6.1",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -29077,6 +29769,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+   "g": "Pocket Native",
+   "id": "db:whovian64/pocket-native",
+   "k": "whovian64/pocket-native",
+   "lc": "2026-12-03T22:53:28Z",
+   "p": "3DS",
+   "po": [
+    "Windows",
+    "Linux",
+    "Android"
+   ],
+   "pr": "pocket-native",
+   "pre": false,
+   "rel": "v0.6.6",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-24",
    "d": "A static recompilation of Pokémon Alpha Sapphire (3DS) for native PC execution.",
    "g": "Pokémon Alpha Sapphire",
@@ -29108,6 +29819,37 @@
    "pr": "pbr-pc-port",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows) de Pokémon Noire 2, par recompilation statique du désassemblage nds197/pokeblack2, sans émulateur - avec votre propre ROM",
+   "g": "Pokémon Black Version 2",
+   "games": [
+    {
+     "platform": "DS",
+     "title": "Pokémon White Version 2"
+    },
+    {
+     "platform": "DS",
+     "title": "Pokémon Noire 2"
+    },
+    {
+     "platform": "DS",
+     "title": "Pokémon Blanche 2"
+    }
+   ],
+   "id": "db:pokemon-pc/pokeblack2-pc",
+   "k": "pokemon-pc/pokeblack2-pc",
+   "lc": "2026-12-08T13:22:58Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokeblack2-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -29244,6 +29986,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows/Linux) de PokÃ©mon Cristal (anglais et franÃ§ais), par recompilation statique du dÃ©sassemblage pret/pokecrystal, sans Ã©mulateur",
+   "g": "Pokemon Crystal",
+   "id": "db:pokemon-pc/pokecrystal-pc",
+   "k": "pokemon-pc/pokecrystal-pc",
+   "lc": "2026-12-08T13:22:01Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokecrystal-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-16",
    "d": "Pokémon Emerald, reimagined as a Square Enix HD-2D game",
@@ -29276,6 +30035,23 @@
    "pr": "pokeemerald-sdl2pc",
    "pre": false,
    "rel": "",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-07",
+   "d": "Port PC natif (Windows/Linux) de la décompilation pret/pokeemerald, sans émulateur",
+   "g": "Pokemon Emerald",
+   "id": "db:pokemon-pc/pokeemerald-pc",
+   "k": "pokemon-pc/pokeemerald-pc",
+   "lc": "2026-12-08T13:22:19Z",
+   "p": "GBA",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokeemerald-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -29320,6 +30096,23 @@
    "pr": "pokefirered-dualscreen",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows/Linux) de PokÃ©mon Or (anglais et franÃ§ais), par recompilation statique du dÃ©sassemblage pret/pokegold, sans Ã©mulateur",
+   "g": "Pokemon Gold",
+   "id": "db:pokemon-pc/pokegold-pc",
+   "k": "pokemon-pc/pokegold-pc",
+   "lc": "2026-12-08T13:21:46Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokegold-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -29614,6 +30407,23 @@
    "t": "Decompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Native PC port (Windows/Linux) of the pret/pokeplatinum decompilation - bring your own ROM",
+   "g": "Pokemon Platinum",
+   "id": "db:pokemon-pc/pokeplatinum-pc",
+   "k": "pokemon-pc/pokeplatinum-pc",
+   "lc": "2026-12-08T13:22:28Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokeplatinum-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
+   "t": "Decompilation"
+  },
+  {
    "ai": true,
    "at": "2026-12-01",
    "d": "Platinum Decompiled for Linux & Windows. One Screen S, Controller-Friendly Dashboard, and Mouse Input fixes in SteamOS. Fork of xgcModding's 'platinum'.",
@@ -29668,6 +30478,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "",
+   "g": "Pokemon Pokopia",
+   "id": "db:callmebrado/pokopia-ps5-recomp",
+   "k": "callmebrado/pokopia-ps5-recomp",
+   "lc": "2026-12-08T16:41:58Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Pokopia-PS5-Recomp",
+   "pre": false,
+   "rel": "v1.3.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-20",
    "d": "Pokopia PS5 Port: Pokémon Pokopia recompiled to run natively on the PS5 (homebrew) and on Windows. No game files included.",
    "g": "Pokemon Pokopia",
@@ -29699,6 +30526,23 @@
    "pr": "puzzle-league-recomp",
    "pre": true,
    "rel": "v0.1.1-preview.20261124",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows/Linux) de PokÃ©mon Rouge (anglais et franÃ§ais), par recompilation statique du dÃ©sassemblage pret/pokered, sans Ã©mulateur",
+   "g": "Pokemon Red",
+   "id": "db:pokemon-pc/pokered-pc",
+   "k": "pokemon-pc/pokered-pc",
+   "lc": "2026-12-08T13:21:38Z",
+   "p": "Game Boy",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokered-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -29758,7 +30602,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-07",
    "d": "A fork of KarPur by Grunttanamo, A Native Windows port of Pokémon Scarlet/Violet (Switch) Aiming to fix AMD and Intel gpus, static recompilation, built on LAS Recomp and TotK Recomp. No game files included.",
    "g": "Pokemon Scarlet/Violet",
@@ -29790,6 +30634,23 @@
    "pr": "Galar-Native-Android",
    "pre": false,
    "rel": "v0.94",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows/Linux) de PokÃ©mon Argent (anglais et franÃ§ais), par recompilation statique du dÃ©sassemblage pret/pokegold, sans Ã©mulateur",
+   "g": "Pokemon Silver",
+   "id": "db:pokemon-pc/pokesilver-pc",
+   "k": "pokemon-pc/pokesilver-pc",
+   "lc": "2026-12-08T13:21:54Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokesilver-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -29893,7 +30754,7 @@
    ],
    "pr": "AlolaHawaiCpp",
    "pre": true,
-   "rel": "v0.4.0-alpha",
+   "rel": "v0.4.1-alpha",
    "t": "Recompilation"
   },
   {
@@ -29976,6 +30837,23 @@
    "pr": "RE-DEX",
    "pre": true,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-25",
+   "d": "Port PC natif (Windows/Linux) de PokÃ©mon Jaune (anglais et franÃ§ais), par recompilation statique du dÃ©sassemblage pret/pokeyellow, sans Ã©mulateur",
+   "g": "Pokemon Yellow",
+   "id": "db:pokemon-pc/pokeyellow-pc",
+   "k": "pokemon-pc/pokeyellow-pc",
+   "lc": "2026-12-08T13:21:42Z",
+   "p": "Game Boy Color",
+   "po": [
+    "Windows"
+   ],
+   "pr": "pokeyellow-pc",
+   "pre": false,
+   "rel": "v2026.12.08",
    "t": "Recompilation"
   },
   {
@@ -30063,6 +30941,21 @@
    "pr": "policenauts-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Policenauts PS5 port",
+   "g": "Policenauts",
+   "id": "db:codemasterv/policenauts-ps5-ppsa77066",
+   "k": "codemasterv/policenauts-ps5-ppsa77066",
+   "lc": "2026-10-25T20:53:23Z",
+   "p": "PS1",
+   "po": [],
+   "pr": "Policenauts-PS5-PPSA77066",
+   "pre": false,
+   "rel": "v0.15b",
    "t": "Recompilation"
   },
   {
@@ -30577,6 +31470,29 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "PROTOTYPE: ReEvolution: Prototype 1 and 2 (Xbox 360) recompiled to run natively on the PS5 in one app, with FSR, DLC, saves and trophies. No game files included.",
+   "g": "Prototype",
+   "games": [
+    {
+     "platform": "Xbox 360",
+     "title": "Prototype 2"
+    }
+   ],
+   "id": "db:chaostheory1075/proto-ps5",
+   "k": "chaostheory1075/proto-ps5",
+   "lc": "2026-11-07T05:41:24Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "proto-ps5",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-19",
    "d": "Native PC port of PROTOTYPE (PS4 PROTOTYPE BIOHAZARD BUNDLE): FSR 3.1/4, 60 FPS, higher resolutions, in-game menu. No game files included.",
    "g": "PROTOTYPE",
@@ -30611,6 +31527,21 @@
    "pr": "prototype2-nx",
    "pre": false,
    "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Native Nintendo Switch port of Psi-Ops: The Mindgate Conspiracy",
+   "g": "Psi-Ops: The Mindgate Conspiracy",
+   "id": "db:modses/psi-ops-switch",
+   "k": "modses/psi-ops-switch",
+   "lc": "2026-12-08T16:06:02Z",
+   "p": "Xbox (original)",
+   "po": [],
+   "pr": "Psi-Ops-Switch",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -32264,6 +33195,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Rez Recompiled Recomp Module for Deadcast",
+   "g": "Rez",
+   "id": "db:tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled",
+   "k": "tyrannotorus/emulator-dreamcast-deadcast-recomp-rez-recompiled",
+   "lc": "2026-11-24T16:32:47Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "emulator-dreamcast-deadcast-recomp-rez-recompiled",
+   "pre": false,
+   "rel": "1.3.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Rhapsody - A Musical Adventure (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -32906,6 +33854,46 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Port nativo para PC de Saint Seiya: The Sanctuary (PS2, SLES-53201) por recompilacion estatica. v0.6 preliminar, Windows x64. Necesita tu propia ISO.",
+   "g": "Saint Seiya: The Sanctuary",
+   "id": "db:nicolasalucin/saint-seiya-sanctuary-recomp",
+   "k": "nicolasalucin/saint-seiya-sanctuary-recomp",
+   "lc": "2026-12-08T21:11:27Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "saint-seiya-sanctuary-recomp",
+   "pre": true,
+   "rel": "v0.6.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "SAINTS ROW: ReInstated: Saints Row 1 and 2 (Xbox 360) recompiled to run natively on the PS5 in one app, with FSR, SMAA, DLC, saves and trophies. No game files included.",
+   "g": "Saints Row",
+   "games": [
+    {
+     "platform": "Xbox 360",
+     "title": "Saints Row 2"
+    }
+   ],
+   "id": "db:chaostheory1075/sr-ps5",
+   "k": "chaostheory1075/sr-ps5",
+   "lc": "2026-11-15T04:55:18Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "sr-ps5",
+   "pre": false,
+   "rel": "v1.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-21",
    "d": "Saints Reborn (Saints Row, Xbox 360 recompiled with ReXGlue) running natively on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS: patches, launcher and Steam integration",
    "g": "Saints Row",
@@ -33182,6 +34170,23 @@
    "pr": "rush-2049-recomp",
    "pre": false,
    "rel": "v0.1.20",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-03",
+   "d": "Saros running on Windows with AnyPS5. Prologue gameplay and native 1440p movement benchmarks.",
+   "g": "Saros",
+   "id": "db:portingpete/saros-recomp",
+   "k": "portingpete/saros-recomp",
+   "lc": "2026-11-30T22:19:49Z",
+   "p": "PS5",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Saros-Recomp",
+   "pre": true,
+   "rel": "v0.4.0-rc2",
    "t": "Recompilation"
   },
   {
@@ -34155,6 +35160,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "PS5 port packaging, Vulkan backend, on-console patcher, menu and dev tools for sfiii-native (Shining Force III recompilation). No game data.",
+   "g": "Shining Force III",
+   "id": "db:damiantw/sfiii-ps5",
+   "k": "damiantw/sfiii-ps5",
+   "lc": "2026-11-01T03:14:53Z",
+   "p": "Saturn",
+   "po": [
+    "Windows"
+   ],
+   "pr": "sfiii-ps5",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-13",
    "d": "Shining Soul II (GBA) as a native program, built from its matching decompilation: widescreen, online for 2-4 players, achievements. Windows, Linux, Android. Bring your own ROM.",
    "g": "Shining Soul II",
@@ -34293,7 +35315,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-07",
    "d": "Unofficial PC port of Shrek Smash n' Crash Racing (GameCube, PAL)",
    "g": "Shrek Smash n' Crash Racing",
@@ -34325,6 +35347,23 @@
    "pr": "SBX-PC",
    "pre": false,
    "rel": "v0.6.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Civilization Revolution: ReNaissance - Sid Meier's Civilization Revolution (Xbox 360) recompiled to run natively on the PS5, with all DLC, PlayStation buttons, game options, DualSense and trophies. No game files included.",
+   "g": "Sid Meier's Civilization Revolution",
+   "id": "db:chaostheory1075/civrev-ps5",
+   "k": "chaostheory1075/civrev-ps5",
+   "lc": "2026-11-15T04:46:02Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "civrev-ps5",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -34790,6 +35829,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "A recompilation project of The Sims 2 (Xbox) for the PS5",
+   "g": "The Sims 2",
+   "id": "db:heni0xyz/sims-2-ps5",
+   "k": "heni0xyz/sims-2-ps5",
+   "lc": "2026-11-13T23:28:52Z",
+   "p": "Xbox (original)",
+   "po": [],
+   "pr": "Sims-2-PS5",
+   "pre": false,
+   "rel": "v1.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-29",
    "d": "",
    "g": "The Sims 2",
@@ -35086,6 +36140,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Skate 3 (Xbox 360) running natively on a jailbroken PS5. Built on mchughalex's Skate 3 Recomp. Get it on Recomp Store.",
+   "g": "Skate 3",
+   "id": "db:elripalda/skate3-ps5",
+   "k": "elripalda/skate3-ps5",
+   "lc": "2026-10-14T22:30:43Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "skate3-ps5",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "HOPE — Hills, Ollies, Pavement, Expression. PC-focused Skate3Recomp update and Windows launcher, based on mchughalex/skate3recomp.",
    "g": "Skate 3",
@@ -35154,6 +36225,23 @@
    "pr": "skullmonkeys-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Android port of tsapZ's GiantsRecomp (Skylanders: Giants, ReXGlue) - work in progress",
+   "g": "Skylanders: Giants",
+   "id": "db:pixdel/giantsrecomp-android",
+   "k": "pixdel/giantsrecomp-android",
+   "lc": "2026-12-08T22:43:31Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "GiantsRecomp-Android",
+   "pre": true,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -35249,7 +36337,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-09",
    "d": "Android port of SSARecomp",
    "g": "Skylanders: Spyro's Adventure",
@@ -35301,6 +36389,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Skylanders: Swap Force on Android (private, experimental): tsapZ's SwapForceRecomp built for Android",
+   "g": "Skylanders: Swap Force",
+   "id": "db:pixdel/swapforcerecomp-android",
+   "k": "pixdel/swapforcerecomp-android",
+   "lc": "2026-12-08T22:44:07Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "SwapForceRecomp-Android",
+   "pre": true,
+   "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360) via ReXGlue static recompilation",
    "g": "Skylanders: Swap Force",
@@ -35314,6 +36419,23 @@
    "pr": "SwapForceRecomp",
    "pre": true,
    "rel": "v0.2.0-beta.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Skylanders: Trap Team on Android (private, experimental): tsapZ's TrapTeamRecomp built for Android",
+   "g": "Skylanders: Trap Team",
+   "id": "db:pixdel/trapteamrecomp-android",
+   "k": "pixdel/trapteamrecomp-android",
+   "lc": "2026-12-08T22:44:39Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "TrapTeamRecomp-Android",
+   "pre": true,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -35648,21 +36770,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-01",
-   "d": "A from-scratch front-end port of Sonic Advance (GBA). Runs in the browser with no emulation, using assets extracted from your own ROM. Fan project, not affiliated with SEGA.",
-   "g": "Sonic Advance",
-   "id": "db:nahuelgenchi/sonic-advance-dreamport",
-   "k": "nahuelgenchi/sonic-advance-dreamport",
-   "lc": "2026-10-28T05:11:02Z",
-   "p": "GBA",
-   "po": [],
-   "pr": "sonic-advance-dreamport",
-   "pre": false,
-   "rel": "",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-19",
    "d": "Native static recompilation port of Sonic Advance for Nintendo Switch",
    "g": "Sonic Advance",
@@ -35831,7 +36938,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-28",
    "d": "",
    "g": "Sonic Heroes",
@@ -36193,6 +37300,40 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Deadstation Portable - Soul Calibur Recomp",
+   "g": "Soulcalibur: Broken Destiny",
+   "id": "db:tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny",
+   "k": "tyrannotorus/emulator-deadstation-portable-recomp-soulcalibur-broken-destiny",
+   "lc": "2026-11-11T21:39:36Z",
+   "p": "PSP",
+   "po": [
+    "Windows"
+   ],
+   "pr": "emulator-deadstation-portable-recomp-soulcalibur-broken-destiny",
+   "pre": false,
+   "rel": "1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "This is a native PS5 build of the PS3 game Soulcalibur II HD Online, made with static recompilation. It runs as an ordinary PS5 homebrew app on a jailbroken console, at 60 fps with full audio. It’s based on the PC recompilation by n0madic and the ps3recomp toolchain, carried over to the PS5’s FreeBSD-based system and Vulkan graphics.",
+   "g": "Soulcalibur II HD Online",
+   "id": "db:codemasterv/soulcalibur-ii-hd-ps5",
+   "k": "codemasterv/soulcalibur-ii-hd-ps5",
+   "lc": "2026-11-13T03:11:26Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Soulcalibur-II-HD-PS5",
+   "pre": false,
+   "rel": "v1.55",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "",
    "g": "Soulcalibur V",
@@ -36468,7 +37609,7 @@
    "po": [
     "Windows"
    ],
-   "pr": "SM2-Recomp",
+   "pr": "EnterElectro-Recomp",
    "pre": false,
    "rel": "v0.11",
    "t": "Recompilation"
@@ -36506,6 +37647,23 @@
    "pr": "wos-native",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "Native PS5 build of WoS (Xbox 360). Game code is statically recompiled for the PS5 and drawn by EoT renderer instead of GPU emulation: 60 fps target, up to 4K. Bring your own iso disc image, no copyrighted files supplied.",
+   "g": "Spider-Man: Web of Shadows",
+   "id": "db:rimidalv333/oberon-webofshadows-native",
+   "k": "rimidalv333/oberon-webofshadows-native",
+   "lc": "2026-11-13T14:53:33Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "oberon-webofshadows-native",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -37411,6 +38569,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Stranglehold: ReLoaded - Stranglehold (Xbox 360) recompiled to run natively on the PS5",
+   "g": "Stranglehold",
+   "id": "db:chaostheory1075/sh-ps5",
+   "k": "chaostheory1075/sh-ps5",
+   "lc": "2026-11-07T05:08:39Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "sh-ps5",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Street Fighter Alpha 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -38057,6 +39232,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Super Mario 64 for PlayStation 5 homebrew: Ghostship (libultraship) on the PS5 Vulkan stack. No game data included.",
+   "g": "Super Mario 64",
+   "id": "db:griches/ps5_ghostship",
+   "k": "griches/ps5_ghostship",
+   "lc": "2026-10-15T05:16:55Z",
+   "p": "N64",
+   "po": [],
+   "pr": "PS5_Ghostship",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "Based on https://github.com/NotAn127/SM64-PC-Port-WebGL/ but changed to enable offline gameplay. The only requirement is a web browser.",
    "g": "Super Mario 64",
@@ -38088,6 +39278,21 @@
    "pre": false,
    "rel": "v1.1",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Super Mario 64 on the NumWorks calculator (N0110, N0115, N0120): the game's own code from the n64decomp decompilation, in 3D. By the maker of NumPlay.",
+   "g": "Super Mario 64",
+   "id": "db:mason363/numworks-super-mario-64",
+   "k": "mason363/numworks-super-mario-64",
+   "lc": "2026-10-20T18:27:05Z",
+   "p": "N64",
+   "po": [],
+   "pr": "NumWorks-Super-Mario-64",
+   "pre": false,
+   "rel": "v1.1.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -39436,7 +40641,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-01",
    "d": "Static recompilation of Syphon Filter 3 for Windows",
    "g": "Syphon Filter 3",
@@ -39838,6 +41043,23 @@
    "pr": "psx-tekken-3",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Native static recompilation of Tekken 4 PAL (SCES-50878), powered by IronGS and Vulkan.",
+   "g": "Tekken 4",
+   "id": "db:isaaki87/tekken4nativerecomp",
+   "k": "isaaki87/tekken4nativerecomp",
+   "lc": "2026-12-08T21:22:36Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Tekken4NativeRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -40297,6 +41519,23 @@
   {
    "ai": false,
    "at": "2026-12-01",
+   "d": "PS1 Thrasher Skate and Destroy recomp using psxrecomp",
+   "g": "Thrasher: Skate and Destroy",
+   "id": "db:piggl3s/thrasher-recomp",
+   "k": "piggl3s/thrasher-recomp",
+   "lc": "2026-12-08T22:53:03Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Thrasher-Recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
    "d": "Unofficial native recompilation of the US Lightening Force cartridge",
    "g": "Thunder Force IV",
    "id": "db:etdofreshraid/thunderforceivrecomp",
@@ -40720,6 +41959,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "TNA iMPACT! (Xbox 360, 2008) statically recompiled to run natively on jailbroken PS5: 60 fps, up to 1440p, DualSense. Bring your own disc image.",
+   "g": "TNA iMPACT!",
+   "id": "db:kamb205/tna-impact-reloaded-ps5",
+   "k": "kamb205/tna-impact-reloaded-ps5",
+   "lc": "2026-11-07T13:30:42Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "TNA-iMPACT-Reloaded-PS5",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Tobal 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -40848,7 +42104,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-23",
    "d": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows (static recompilation, Vulkan, no emulator). Bring your own game.",
    "g": "Tokyo Mirage Sessions #FE Encore",
@@ -41019,6 +42275,21 @@
    "pr": "GRFS-Recomp",
    "pre": false,
    "rel": "v0.10.0.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Splinter Cell: Blacklist (Xbox 360) for PS5: a static recompilation port. No game files included; bring your own discs.",
+   "g": "Tom Clancy's Splinter Cell: Blacklist",
+   "id": "db:hexreaper711/splinter-cell-blacklist-ps5",
+   "k": "hexreaper711/splinter-cell-blacklist-ps5",
+   "lc": "2026-11-01T15:49:48Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "splinter-cell-blacklist-ps5",
+   "pre": false,
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -41825,6 +43096,21 @@
    "pr": "trio",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Tron: Evolution on PS5: Xbox 360 recompilation with a native renderer, ISO launcher, PlayStation prompts and achievements",
+   "g": "Tron: Evolution",
+   "id": "db:kongatime/tron-evolution-ps5-port",
+   "k": "kongatime/tron-evolution-ps5-port",
+   "lc": "2026-11-24T16:14:44Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "Tron-Evolution-PS5-Port",
+   "pre": false,
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -43563,6 +44849,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "Wave Race 64: Recompiled as a native PS5 title (RT64 on Vulkan via RADV)",
+   "g": "Wave Race 64",
+   "id": "db:marice/wave-race-64-ps5",
+   "k": "marice/wave-race-64-ps5",
+   "lc": "2026-10-15T17:43:01Z",
+   "p": "N64",
+   "po": [],
+   "pr": "wave-race-64-ps5",
+   "pre": true,
+   "rel": "v00.001.000",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-10",
    "d": "Unofficial Windows PC port of Wayne's World (SNES). You supply your own ROM.",
    "g": "Wayne's World",
@@ -43613,7 +44914,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-03",
    "d": "A native PC port of WCW/nWo Revenge (Nintendo 64) for Linux and Windows, built on LibUltraShip from the game's decompiled C source. Not an emulator. No game data is included: you supply your own ROM.",
    "g": "WCW/nWo Revenge",
@@ -44288,6 +45589,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-08",
+   "d": "WWE '13 (Xbox 360), recompiled to run natively on jalbroken PS5. A PS5 port of PromethenDev's WWE '13 Reomp. Bring your own game.",
+   "g": "WWE '13 for PS5",
+   "id": "db:elripalda/wwe13-ps5",
+   "k": "elripalda/wwe13-ps5",
+   "lc": "2026-10-16T03:23:15Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "wwe13-ps5",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-12",
    "d": "Native Windows x64 recompilation of WWE 2K17 (Xbox 360) with ReXGlue. Bring your own game.",
    "g": "WWE 2K17",
@@ -44370,6 +45688,23 @@
    "pr": "WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE-",
    "pre": true,
    "rel": "superunfinishedprerelease",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-08",
+   "d": "WWE SmackDown vs. Raw 2008 on PS5: a port of nefariousjosiah's WWE-SVR2008-RECOMP, with a DualSense hub and PlayStation buttons.",
+   "g": "WWE SmackDown vs. Raw 2008",
+   "id": "db:elripalda/svr2008-recomp-ps5",
+   "k": "elripalda/svr2008-recomp-ps5",
+   "lc": "2026-10-18T18:41:00Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SvR2008-Recomp-PS5",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -44920,6 +46255,23 @@
    "pr": "Monado-II",
    "pre": false,
    "rel": "v0.1.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "",
+   "g": "Xenoblade Chronicles: Definitive Edition",
+   "id": "db:kongatime/xbc-recomp-ps5-port",
+   "k": "kongatime/xbc-recomp-ps5-port",
+   "lc": "2026-12-02T18:10:54Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "XBC-Recomp-PS5-Port",
+   "pre": false,
+   "rel": "V1.1",
    "t": "Recompilation"
   },
   {
@@ -45529,7 +46881,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-22",
    "d": "Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
    "g": "Zone of the Enders",
