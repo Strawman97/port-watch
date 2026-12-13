@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:43:39+00:00",
+ "generated": "2026-12-13T05:57:04+00:00",
  "projects": [
   {
    "ai": false,
@@ -1771,24 +1771,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-04",
-   "d": "Static recompilation of Armored Core V (PS3 BLUS30516 v01.03) to native Linux & Windows",
-   "g": "Armored Core V",
-   "id": "db:shameless-vibecoder/overedv",
-   "k": "shameless-vibecoder/overedv",
-   "lc": "2026-12-04T11:52:52Z",
-   "p": "PS3",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "OveredV",
-   "pre": true,
-   "rel": "v0.3.0-beta",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-18",
    "d": "Native PC port of Armored Warriors (Capcom, 1994, CPS-2 arcade beat 'em up), made by static recompilation with cps2recomp. Bring your own ROM set; not affiliated with Capcom.",
    "g": "Armored Warriors",
@@ -2517,24 +2499,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-11-21",
-   "d": "Static recompilation of Barbie Horse Adventures: Wild Horse Rescue (original Xbox, 2003) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
-   "g": "Barbie Horse Adventures: Wild Horse Rescue",
-   "id": "db:qilin1066/barbiewildhorserescue--qilinrecomp",
-   "k": "qilin1066/barbiewildhorserescue--qilinrecomp",
-   "lc": "2026-11-28T15:05:57Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "BarbieWildHorseRescue--QilinRecomp",
-   "pre": false,
-   "rel": "v0.19.0",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2026-11-02",
    "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
@@ -2888,23 +2852,6 @@
    "pr": "beach-spikers-pc",
    "pre": false,
    "rel": "v1.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-01",
-   "d": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
-   "g": "Beast Busters: Second Nightmare",
-   "id": "db:quietclubgames/rebusters2nd",
-   "k": "quietclubgames/rebusters2nd",
-   "lc": "2026-12-01T14:32:00Z",
-   "p": "Arcade",
-   "po": [
-    "Windows"
-   ],
-   "pr": "ReBusters2nd",
-   "pre": false,
-   "rel": "v0.1.11",
    "t": "Recompilation"
   },
   {
@@ -3983,6 +3930,23 @@
    "pr": "BoomBoomRocketRevolution",
    "pre": false,
    "rel": "v1.0.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-04",
+   "d": "An Android arm64 static recompilation of the Xbox 360 Borderlands 2",
+   "g": "Borderlands 2",
+   "id": "db:james2doyle/borderlands-2-android-recomp",
+   "k": "james2doyle/borderlands-2-android-recomp",
+   "lc": "2026-12-04T19:17:45Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "borderlands-2-android-recomp",
+   "pre": false,
+   "rel": "v1.6.0",
    "t": "Recompilation"
   },
   {
@@ -7438,6 +7402,29 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-14",
+   "d": "Static recompilation of Dave Mirra Freestyle BMX (PS1) for Windows. Bring your own disc image.",
+   "g": "Dave Mirra Freestyle BMX",
+   "games": [
+    {
+     "platform": "PS1",
+     "title": "Dave Mirra Freestyle BMX: Maximum Remix"
+    }
+   ],
+   "id": "db:adhd-tism/dave-mirra-recomp",
+   "k": "adhd-tism/dave-mirra-recomp",
+   "lc": "2026-11-15T08:11:26Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Dave-Mirra-Recomp",
+   "pre": false,
+   "rel": "v1.2.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Dave Mirra Freestyle BMX (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -7454,6 +7441,23 @@
    "pr": "dave-mirra-freestyle-bmx-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-21",
+   "d": "Early work in progress: PC static recompilation of Dave Mirra Freestyle BMX 2 (PS2). No game data included; bring your own disc.",
+   "g": "Dave Mirra Freestyle BMX 2",
+   "id": "db:adhd-tism/dave-mirra-2-recomp",
+   "k": "adhd-tism/dave-mirra-2-recomp",
+   "lc": "2026-11-21T07:53:48Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Dave-Mirra-2-Recomp",
+   "pre": true,
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -9662,29 +9666,6 @@
    "pr": "DKCR-Recomp",
    "pre": false,
    "rel": "v0.2.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-25",
-   "d": "",
-   "g": "Donkey Kong Country Returns HD",
-   "games": [
-    {
-     "platform": "Switch",
-     "title": "Donkey Kong Country: Tropical Freeze"
-    }
-   ],
-   "id": "db:zwalt01/country-box",
-   "k": "zwalt01/country-box",
-   "lc": "2026-11-22T19:00:41Z",
-   "p": "Switch",
-   "po": [
-    "Linux"
-   ],
-   "pr": "Country-Box",
-   "pre": false,
-   "rel": "v1.0.11",
    "t": "Recompilation"
   },
   {
@@ -15562,26 +15543,6 @@
     "macOS"
    ],
    "pr": "grand-theft-auto-mission-pack-1-london-1969-recomp",
-   "pre": false,
-   "rel": "v0.1.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-11",
-   "d": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
-   "g": "Grand Theft Auto: San Andreas",
-   "id": "db:batinium/gta-sa-ps2-recompiled",
-   "k": "batinium/gta-sa-ps2-recompiled",
-   "lc": "2026-12-11T11:10:09Z",
-   "p": "PS2",
-   "po": [
-    "Android",
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "gta-sa-ps2-recompiled",
    "pre": false,
    "rel": "v0.1.1",
    "t": "Recompilation"
@@ -34402,21 +34363,6 @@
   },
   {
    "ai": false,
-   "at": "2026-11-02",
-   "d": "Unofficial Quest port of npiriou's Rerac-vr: Ratchet & Clank (PS2) in standalone Meta Quest VR, on OpenRAC's native port. Bring your own disc.",
-   "g": "Ratchet & Clank",
-   "id": "db:moistman42069/ratchetandclank-quest-vr",
-   "k": "moistman42069/ratchetandclank-quest-vr",
-   "lc": "2026-11-02T01:25:07Z",
-   "p": "PS2",
-   "po": [],
-   "pr": "RatchetAndClank-Quest-VR",
-   "pre": false,
-   "rel": "v0.1.26",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-12-01",
    "d": "ReRAC: The Ratchet & Clank Rewrite",
    "g": "Ratchet & Clank",
@@ -34502,24 +34448,6 @@
    "pr": "qwarks-awakening",
    "pre": true,
    "rel": "v0.2.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-14",
-   "d": "RAC-RS 2: unofficial PC port of Ratchet & Clank 2 (Going Commando), built from your own disc",
-   "g": "Ratchet & Clank: Going Commando",
-   "id": "db:asobicodes/rac-rs2",
-   "k": "asobicodes/rac-rs2",
-   "lc": "2026-11-13T23:31:15Z",
-   "p": "PS2",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "rac-rs2",
-   "pre": false,
-   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -34661,25 +34589,6 @@
    "pr": "rayman-2-the-great-escape-recomp",
    "pre": false,
    "rel": "v0.1.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-27",
-   "d": "Rayman Re-Revolution: a native PC port of Rayman 2 Revolution (PS2)",
-   "g": "Rayman 2: The Great Escape",
-   "id": "db:got4n/rayman2-revolution-pc",
-   "k": "got4n/rayman2-revolution-pc",
-   "lc": "2026-11-26T20:44:35Z",
-   "p": "PS2",
-   "po": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "rayman2-revolution-pc",
-   "pre": false,
-   "rel": "0.9.0",
    "t": "Recompilation"
   },
   {
@@ -35054,6 +34963,23 @@
   {
    "ai": false,
    "at": "2026-11-20",
+   "d": "Unofficial Android port of Resident Evil 4 Wii edition (RB4E08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu.",
+   "g": "Resident Evil 4",
+   "id": "db:potatorecomp/re4wii-android",
+   "k": "potatorecomp/re4wii-android",
+   "lc": "2026-11-20T03:01:46Z",
+   "p": "Wii",
+   "po": [
+    "Android"
+   ],
+   "pr": "RE4Wii-Android",
+   "pre": false,
+   "rel": "v2.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-20",
    "d": "Nightjar: Resident Evil 4 (GameCube) 100% native source port, byte-matching decompilation & standalone engine runtime for Android (32/64-bit), iOS (Metal), Windows, and Linux.",
    "g": "Resident Evil 4",
    "id": "db:st4rwhx/resident-evil-4-native-port",
@@ -35138,6 +35064,29 @@
    "pr": "resident-evil-directors-cut-recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "Resident Evil Outbreak native PC port: static recompilation of the PS2 game with online co-op (openSNAP), randomizer, cheats, controller support and 4K video settings.",
+   "g": "Resident Evil Outbreak",
+   "games": [
+    {
+     "platform": "PS2",
+     "title": "Resident Evil Outbreak File #2"
+    }
+   ],
+   "id": "db:ninjacornix/reo",
+   "k": "ninjacornix/reo",
+   "lc": "2026-11-18T17:39:19Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "reo",
+   "pre": true,
+   "rel": "v1.0.21-rc1",
    "t": "Recompilation"
   },
   {
