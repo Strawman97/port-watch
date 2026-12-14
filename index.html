@@ -1044,7 +1044,9 @@ function viewRaw(p){
   const lastCommit=newest(p.lc,aw&&aw.lc,m.repo&&m.repo.pushed);
   const updated=newest(lastCommit,rel&&rel.date);
   const stars=(m.repo&&m.repo.stars)!=null?m.repo.stars:(aw&&aw.stars!=null?aw.stars:(p.stars||0));
-  const gone=m.notFound||(aw&&!aw.linkOk);
+  // a repo that's gone but still has a working mirror (GitLab, SourceForge, Codeberg) stays on the main page
+  const mirrors=[...new Set([...(p.mirrors||[]),...(Array.isArray(so.mirrors)?so.mirrors:[])].filter(u=>/^https?:\/\//.test(u)))];
+  const lost=!!(m.notFound||(aw&&!aw.linkOk)),gone=lost&&!mirrors.length,mirrorOnly=lost&&!!mirrors.length;
   let ps=ov.ps||so.pcRelease||p.ps||"Not checked",psSrc="";
   if(ps==="Not checked"){const a=autoPs(platform,igdbGame(p,null));if(a){ps=a;psSrc="IGDB";}}
   let play="unknown";
@@ -1057,7 +1059,7 @@ function viewRaw(p){
   // "separate": a different game that shares its title with one on another platform (the Game Boy Battle Arena Toshinden,
   // the NES Tetris), so it isn't grouped with it
   const separate=!!(ov.separate||so.separate);
-  return {p,m,aw,ps,psSrc,play,so,risk,hack,separate,game:ov.game||so.title||displayTitle(p,mf),platform,type,feats,os,rel,lastCommit,updated,stars,gone,archived:(m.repo&&m.repo.archived)||(aw&&aw.archived)};
+  return {p,m,aw,ps,psSrc,play,so,risk,hack,separate,mirrors,mirrorOnly,game:ov.game||so.title||displayTitle(p,mf),platform,type,feats,os,rel,lastCommit,updated,stars,gone,archived:(m.repo&&m.repo.archived)||(aw&&aw.archived)};
 }
 
 /* ---------------- GitHub / GitLab ---------------- */
@@ -1776,7 +1778,7 @@ function detailHTML(v,head){
   const p=v.p,m=v.m;
   const warn=[];
   if(v.risk)warn.push(v.risk.level==="high"?"This looks like malware disguised as a game port: "+v.risk.reasons.join(", ")+". Don't download or run anything from it.":"Be careful with this repository. Warning signs: "+v.risk.reasons.join(", ")+".");
-  if(v.m&&v.m.netErr)warn.push("Port Watch couldn't reach "+v.m.netErr.host+" for this project on the last check, so its details may be out of date.");if(v.gone)warn.push("The repository couldn't be reached on the last check. It may have been deleted, renamed or taken down.");if(v.archived)warn.push("The repository is archived (read-only).");
+  if(v.m&&v.m.netErr)warn.push("Port Watch couldn't reach "+v.m.netErr.host+" for this project on the last check, so its details may be out of date.");if(v.mirrorOnly)warn.push("The main repository can't be reached any more; the project is still available from its mirrors below.");if(v.gone)warn.push("The repository couldn't be reached on the last check. It may have been deleted, renamed or taken down.");if(v.archived)warn.push("The repository is archived (read-only).");
   const rehost=(v.gone||v.archived)?(()=>{const name=(v.p.k||"").split("/").pop()||v.game,q=encodeURIComponent(name),g=encodeURIComponent(v.game);
     return `<div class="warnbox">Look for a rehosted copy: <a href="https://github.com/search?type=repositories&q=${q}" target="_blank" rel="noopener">GitHub</a> ·
       <a href="https://gitlab.com/search?search=${q}&scope=projects" target="_blank" rel="noopener">GitLab</a> ·
@@ -1810,7 +1812,7 @@ function detailHTML(v,head){
       ${(()=>{const ri=recentInfo(v);const seen=REPO.history&&REPO.history.seen?REPO.history.seen[v.p.k||v.p.id]:"";
         return (seen&&seen!=="before"?`<dt>Added to Port Watch</dt><dd>${esc(fmtDate(seen))} (${esc(ago(seen))})</dd>`:"")+
                (!isNaN(ri.firstT)?`<dt>First release</dt><dd>${esc(fmtDate(new Date(ri.firstT).toISOString()))}${ri.nowPlayable?' <span class="pill rc-play">Now playable</span>':""}</dd>`:"");})()}
-      ${(p.mirrors||[]).length?`<dt>Mirrors</dt><dd>${p.mirrors.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`).join("<br>")}</dd>`:""}
+      ${(v.mirrors||[]).length?`<dt>Mirrors</dt><dd>${v.mirrors.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`).join("<br>")}</dd>`:""}
       <dt>Latest release</dt><dd>${v.rel&&v.rel.tag?(v.rel.url?`<a href="${esc(v.rel.url)}" target="_blank" rel="noopener">${esc(v.rel.tag)}</a>`:esc(v.rel.tag))+(v.rel.date?" · "+esc(fmtDate(v.rel.date)):""):"None found"}</dd>
       <dt>Last commit</dt><dd>${v.lastCommit?esc(fmtDate(v.lastCommit)):"Unknown"}</dd>
       <dt>Repo</dt><dd>${p.l?`<a href="${esc(p.l)}" target="_blank" rel="noopener">${esc(p.l.replace(/^https?:\/\//,""))}</a>`:"None"}</dd>
