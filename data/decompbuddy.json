@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:59:42+00:00",
+ "generated": "2026-12-14T21:29:57+00:00",
  "projects": [
   {
    "ai": false,
@@ -181,24 +181,6 @@
    "pr": "project-eleven-recomp",
    "pre": false,
    "rel": "windows-rex-v0.10",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-09",
-   "d": "",
-   "g": "18 Wheeler: American Pro Trucker",
-   "id": "db:qilin1066/18wheeler--qilinrecomp",
-   "k": "qilin1066/18wheeler--qilinrecomp",
-   "lc": "2026-12-10T14:15:39Z",
-   "p": "Arcade",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "18Wheeler--QilinRecomp",
-   "pre": false,
-   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -507,6 +489,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Recompilation of Ace Combat 3 for Windows PC (supports US and JP versions) ",
+   "g": "Ace Combat 3: Electrosphere",
+   "id": "db:therealitybin/acecombat3",
+   "k": "therealitybin/acecombat3",
+   "lc": "2026-12-13T17:46:29Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "AceCombat3",
+   "pre": true,
+   "rel": "v0.9.1-beta1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-12",
    "d": "Ingenieria inversa de Ace Combat 3: Electrosphere (PS1). Solo codigo y documentacion propios.",
    "g": "Ace Combat 3: Electrosphere",
@@ -732,7 +731,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-27",
    "d": "The Adventures of Batman and Robin (Genesis) as a native PC game, from a full decompilation: widescreen, high frame rate, no sprite flicker. Bring your own ROM.",
    "g": "The Adventures of Batman and Robin",
@@ -801,6 +800,23 @@
    "pr": "aoe2-dc-recomp",
    "pre": true,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-28",
+   "d": "Aggressive Inline Xbox Recomp Project",
+   "g": "Aggressive Inline",
+   "id": "db:asukaneo/aggro-royale",
+   "k": "asukaneo/aggro-royale",
+   "lc": "2026-10-27T17:27:55Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "aggro-royale",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -908,25 +924,6 @@
    "pr": "AkujiTheHeartlessRecomp",
    "pre": false,
    "rel": "v0.1.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-12-07",
-   "d": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
-   "g": "Alex Kidd in Miracle World",
-   "id": "db:mr-finster/akmw40",
-   "k": "mr-finster/akmw40",
-   "lc": "2026-12-07T07:06:18Z",
-   "p": "Master System",
-   "po": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "akmw40",
-   "pre": false,
-   "rel": "v1.1.1",
    "t": "Recompilation"
   },
   {
@@ -1436,26 +1433,6 @@
   },
   {
    "ai": true,
-   "at": "2026-12-01",
-   "d": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy of the game.",
-   "g": "Animal Crossing: New Horizons",
-   "id": "db:nycolazs/projectdodo",
-   "k": "nycolazs/projectdodo",
-   "lc": "2026-11-30T23:46:23Z",
-   "p": "Switch",
-   "po": [
-    "Windows",
-    "macOS",
-    "Android",
-    "Linux"
-   ],
-   "pr": "ProjectDodo",
-   "pre": false,
-   "rel": "v0.12.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
    "at": "2026-12-03",
    "d": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
    "g": "Animal Crossing: New Horizons",
@@ -1470,7 +1447,7 @@
    ],
    "pr": "Horizons",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -1732,7 +1709,7 @@
    ],
    "pr": "NineBreaker-PC",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.5.1",
    "t": "Recompilation"
   },
   {
@@ -1767,7 +1744,7 @@
    ],
    "pr": "OveredV",
    "pre": true,
-   "rel": "v0.3.0-beta",
+   "rel": "v0.3.6-beta",
    "t": "Recompilation"
   },
   {
@@ -1821,7 +1798,7 @@
    ],
    "pr": "armymen3ddecomp",
    "pre": true,
-   "rel": "v0.1.2-alpha",
+   "rel": "v0.1.6-alpha",
    "t": "Decompilation"
   },
   {
@@ -1839,6 +1816,23 @@
    "pr": "Army-Men-Sarges-Heroes-64-Recompiled",
    "pre": true,
    "rel": "v0.1.0-alpha.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-28",
+   "d": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon.",
+   "g": "Army Men: Sarge's Heroes",
+   "id": "db:theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+   "k": "theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+   "lc": "2026-10-27T15:59:24Z",
+   "p": "Dreamcast",
+   "po": [
+    "Linux"
+   ],
+   "pr": "army-men-sarges-heroes-recomp",
+   "pre": false,
+   "rel": "v0.1.7",
    "t": "Recompilation"
   },
   {
@@ -2208,6 +2202,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial PC port of the Xbox 360 version of Backbreaker: Vengeance",
+   "g": "Backbreaker: Vengeance",
+   "id": "db:lionnnn1/backbreakerrecomp",
+   "k": "lionnnn1/backbreakerrecomp",
+   "lc": "2026-12-13T21:26:12Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "BackbreakerRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-18",
    "d": "Research and development of native PC ports of Bakugan Battle Brawlers (2009) using static recompilation.",
@@ -2480,24 +2492,6 @@
    "pr": "Banjo-Tooie-XBLA-Recomp",
    "pre": false,
    "rel": "launcher-v1.0.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-21",
-   "d": "Static recompilation of Barbie Horse Adventures: Wild Horse Rescue (original Xbox, 2003) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
-   "g": "Barbie Horse Adventures: Wild Horse Rescue",
-   "id": "db:qilin1066/barbiewildhorserescue--qilinrecomp",
-   "k": "qilin1066/barbiewildhorserescue--qilinrecomp",
-   "lc": "2026-11-28T15:05:57Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "BarbieWildHorseRescue--QilinRecomp",
-   "pre": false,
-   "rel": "v0.19.1",
    "t": "Recompilation"
   },
   {
@@ -2992,6 +2986,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Native PC port of Ben 10: Alien Force - Vilgax Attacks (PSP) with D3D11, 60 FPS, ultrawide & mods.",
+   "g": "Ben 10: Alien Force - Vilgax Attacks",
+   "id": "db:semiror78/ben10-afva-port",
+   "k": "semiror78/ben10-afva-port",
+   "lc": "2026-12-12T21:43:38Z",
+   "p": "PSP",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Ben10-AFVA-port",
+   "pre": false,
+   "rel": "v1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-11",
    "d": "Ben 10: Protector of Earth (PS2) - Port nativo y entorno moderno para PC con graficos 4K UHD, 60 FPS, 16:9 panoramico y launcher estilo Terranigma/Snatcher Recomp",
    "g": "Ben 10: Protector of Earth",
@@ -3060,6 +3071,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-11",
+   "d": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
+   "g": "Big Ol' Bass 2",
+   "id": "db:fazrigading/bigolbass2-recomp",
+   "k": "fazrigading/bigolbass2-recomp",
+   "lc": "2026-12-11T17:05:47Z",
+   "p": "PS1",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "bigolbass2-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-29",
    "d": "",
    "g": "Billy Hatcher and the Giant Egg",
@@ -3074,7 +3103,7 @@
    ],
    "pr": "BillyHatcher--QilinRecomp",
    "pre": false,
-   "rel": "v0.4.0",
+   "rel": "v0.4.1",
    "t": "Recompilation"
   },
   {
@@ -3592,6 +3621,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-14",
+   "d": "Bloodborne (v1.09) on Windows & Linux with a decompiled C++20 graphics engine & direct Vulkan 1.3 renderer (built on bbport): native GLSL shaders, ~3–5 GB VRAM, draw batching/culling, in-game PC menus, DLSS 4.5 / FSR 4. Bring your own dump.",
+   "g": "Bloodborne",
+   "id": "db:lapothecary/bloodborne-pc-vulkan",
+   "k": "lapothecary/bloodborne-pc-vulkan",
+   "lc": "2026-11-13T11:20:44Z",
+   "p": "PS4",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "bloodborne-pc-vulkan",
+   "pre": false,
+   "rel": "v1.2.9",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-04",
    "d": "Windows port of Bloodborne, based on Awaken's LanternEngine, deadinside28's, Supermedo's and Mrsuss60's bbport and droogie's bbhost, with native Seamless co-op, randomizer and more tools.",
    "g": "Bloodborne",
@@ -3754,7 +3801,7 @@
    ],
    "pr": "bmx-after-dark",
    "pre": true,
-   "rel": "v0.9.0-beta",
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -4001,7 +4048,7 @@
    ],
    "pr": "Breakdown-Xbox-PC-Recomp",
    "pre": false,
-   "rel": "v0.8.1",
+   "rel": "v0.8.2",
    "t": "Recompilation"
   },
   {
@@ -4036,7 +4083,7 @@
    ],
    "pr": "Breath_Of_Fire_Dragon_Quarter_Recomp",
    "pre": false,
-   "rel": "v0.2.7",
+   "rel": "v0.2.8",
    "t": "Recompilation"
   },
   {
@@ -4214,7 +4261,7 @@
    ],
    "pr": "Hellmouth",
    "pre": false,
-   "rel": "v0.5.1",
+   "rel": "v0.5.2",
    "t": "Recompilation"
   },
   {
@@ -4414,6 +4461,23 @@
    "pr": "burnout3-native",
    "pre": false,
    "rel": "v1.5.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native Windows port of Burnout CRASH! (Xbox 360 XBLA) by static recompilation. Bring your own game files.",
+   "g": "Burnout CRASH!",
+   "id": "db:jadekitten/burnout-crash-recomp",
+   "k": "jadekitten/burnout-crash-recomp",
+   "lc": "2026-12-13T19:02:55Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "burnout-crash-recomp",
+   "pre": true,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -4647,6 +4711,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Call of Duty: Black Ops II natively on Android (ARM64), statically recompiled from your own Xbox 360 discs. No game files included.",
+   "g": "Call of Duty: Black Ops II",
+   "id": "db:yassinsolim/bo2-recomp",
+   "k": "yassinsolim/bo2-recomp",
+   "lc": "2026-12-11T18:33:00Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "bo2-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "MW2 (2009) Xbox 360 recompiled natively for PC (Windows/Linux) + Android (ARM64), with working local/LAN multiplayer and PC-Android crossplay over system-link. Bring your own v1.0.557 disc — no game files included.",
    "g": "Call of Duty: Modern Warfare 2",
@@ -4726,7 +4807,7 @@
    ],
    "pr": "cvs2-decomp",
    "pre": false,
-   "rel": "v0.1",
+   "rel": "v0.1.1",
    "t": "Decompilation"
   },
   {
@@ -4743,8 +4824,25 @@
    ],
    "pr": "captam_remix",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.3.0",
    "t": "Decompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-11",
+   "d": "An unofficial Captain Toad: Treasure Tracker native recompilation for Linux and Windows.",
+   "g": "Captain Toad: Treasure Tracker",
+   "id": "db:citrineechoes/captainrecomp",
+   "k": "citrineechoes/captainrecomp",
+   "lc": "2026-12-12T02:59:36Z",
+   "p": "Wii U",
+   "po": [
+    "Linux"
+   ],
+   "pr": "CaptainRecomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
   },
   {
    "ai": false,
@@ -4761,7 +4859,7 @@
    ],
    "pr": "SuperTreasure",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -4796,7 +4894,7 @@
    ],
    "pr": "Carnage-Heart-EXA-Decomp",
    "pre": true,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Decompilation"
   },
   {
@@ -5100,7 +5198,7 @@
    ],
    "pr": "Harmony-of-Despair-Resurrected",
    "pre": false,
-   "rel": "v0.52.0",
+   "rel": "v0.53.1",
    "t": "Recompilation"
   },
   {
@@ -5294,7 +5392,7 @@
    ],
    "pr": "spelunkomp",
    "pre": false,
-   "rel": "v0.10.4-beta.1",
+   "rel": "v0.11.0-beta.1",
    "t": "Recompilation"
   },
   {
@@ -5453,7 +5551,7 @@
    ],
    "pr": "Riddick-Recompiled",
    "pre": false,
-   "rel": "v1.2.0",
+   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -6225,6 +6323,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "AI assisted PC recompilation of Counter Strike Neo",
+   "g": "Counter-Strike Neo",
+   "id": "db:therealitybin/csneo2-recomp",
+   "k": "therealitybin/csneo2-recomp",
+   "lc": "2026-12-13T17:55:11Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "csneo2-recomp",
+   "pre": true,
+   "rel": "beta5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-09",
    "d": "Courier Crisis (PlayStation, 1997) recompiled for Windows: widescreen, 60 FPS, increased resolution and gamepad support",
    "g": "Courier Crisis",
@@ -6308,6 +6423,21 @@
    "pr": "crackdown-recomp",
    "pre": false,
    "rel": "v1.3.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native New Nintendo 3DS static recompilation of Crash Bandicoot (USA, SCUS-94900) built on PSX2CTR with 60fps 2D interpolation, 800px 2D, and stereo 3D.",
+   "g": "Crash Bandicoot",
+   "id": "db:cheeserlpc/crash-psx2ctr-n3ds",
+   "k": "cheeserlpc/crash-psx2ctr-n3ds",
+   "lc": "2026-12-14T02:34:50Z",
+   "p": "PS1",
+   "po": [],
+   "pr": "Crash-PSX2CTR-N3DS",
+   "pre": false,
+   "rel": "v0.1.0-beta",
    "t": "Recompilation"
   },
   {
@@ -6851,7 +6981,7 @@
    ],
    "pr": "Crimson-Skies-High-Road-To-Revenge-Repo",
    "pre": false,
-   "rel": "v1.18.1",
+   "rel": "v1.21.0",
    "t": "Recompilation"
   },
   {
@@ -6910,10 +7040,20 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-03",
    "d": "MidV Recomp: Midway V-Unit arcade racers (Cruis'n USA, Cruis'n World, Off Road Challenge) recompiled from the ROMs for Windows",
    "g": "Cruis'n USA",
+   "games": [
+    {
+     "platform": "Arcade",
+     "title": "Cruis'n World"
+    },
+    {
+     "platform": "Arcade",
+     "title": "Off Road Challenge"
+    }
+   ],
    "id": "db:endprodukt/midv-recomp",
    "k": "endprodukt/midv-recomp",
    "lc": "2026-10-02T19:27:48Z",
@@ -6923,7 +7063,7 @@
    ],
    "pr": "midv-recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -7176,6 +7316,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Native iOS port of Hell's Gate Recomp (Dante's Inferno) for iPhone and iPad, powered by ARM64 static recompilation and MoltenVK. XBOX 360",
+   "g": "Dante's Inferno",
+   "id": "db:portlibrary/hells-gate-ios",
+   "k": "portlibrary/hells-gate-ios",
+   "lc": "2026-12-13T17:27:48Z",
+   "p": "Xbox 360",
+   "po": [
+    "iOS"
+   ],
+   "pr": "hells-gate-ios",
+   "pre": false,
+   "rel": "Hell'sGateiOSR10",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "Darius Gaiden (Taito F3) recomp — Windows/Linux/macOS x86_64+arm64, PortMaster GLES & Vulkan",
    "g": "Darius Gaiden",
@@ -7277,6 +7434,23 @@
    "pr": "dark-souls-remastered-android-port",
    "pre": false,
    "rel": "v0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Dark Souls: Remastered",
+   "id": "db:drboombae-byte/volvision-dsr-switch-recomp",
+   "k": "drboombae-byte/volvision-dsr-switch-recomp",
+   "lc": "2026-12-12T20:19:21Z",
+   "p": "Switch",
+   "po": [
+    "Android"
+   ],
+   "pr": "Volvision-DSR-Switch-Recomp",
+   "pre": false,
+   "rel": "latest",
    "t": "Recompilation"
   },
   {
@@ -7493,7 +7667,7 @@
    ],
    "pr": "famous-biker-2",
    "pre": true,
-   "rel": "v0.9.0-beta",
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -7511,7 +7685,7 @@
    ],
    "pr": "Dave-Mirra-Maximum-Remix-Recomp",
    "pre": false,
-   "rel": "v1.2.11",
+   "rel": "v1.2.13",
    "t": "Recompilation"
   },
   {
@@ -8928,6 +9102,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Native Linux & Windows port of Digimon World Data Squad (PS2, NTSC-U) by static recompilation. Widescreen, up to 4K, launcher with updates. Bring your own disc: no game files included.",
+   "g": "Digimon World Data Squad",
+   "id": "db:lorransouzaaguiar/digimon-world-data-squad-recomp",
+   "k": "lorransouzaaguiar/digimon-world-data-squad-recomp",
+   "lc": "2026-12-12T16:55:05Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Digimon-World-Data-Squad-Recomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "",
    "g": "Digimon World Re:Digitize",
@@ -8992,7 +9184,7 @@
    ],
    "pr": "doc-recomp",
    "pre": true,
-   "rel": "v0.1.2",
+   "rel": "v0.1.3",
    "t": "Recompilation"
   },
   {
@@ -9068,6 +9260,23 @@
    "pr": "disney-pixar-toy-story-racer-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Disney/Pixar Up",
+   "id": "db:base64e/disney-pixar-up-android-port-recomp-",
+   "k": "base64e/disney-pixar-up-android-port-recomp-",
+   "lc": "2026-12-11T16:55:20Z",
+   "p": "PS2",
+   "po": [
+    "Android"
+   ],
+   "pr": "Disney-Pixar-Up-Android-Port-Recomp-",
+   "pre": false,
+   "rel": "2.3(beta)",
    "t": "Recompilation"
   },
   {
@@ -9173,7 +9382,7 @@
    ],
    "pr": "TreasurePlanetRecomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -9210,7 +9419,7 @@
    ],
    "pr": "Dissidia012-PC",
    "pre": false,
-   "rel": "v1.1.11",
+   "rel": "v1.2.1",
    "t": "Recompilation"
   },
   {
@@ -9228,6 +9437,23 @@
    "pr": "Dissidia012-Releases",
    "pre": false,
    "rel": "v1.0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "DmC: Devil May Cry Definitive Edition 高帧率 PC 移植层 (1080p/1440p/4K · 60/120 FPS) — 开源软件，GPL-2.0。基于 shadPS4 / bbport。不含游戏本体与密钥。",
+   "g": "DmC: Devil May Cry Definitive Edition",
+   "id": "db:baishantao/dmc-h120",
+   "k": "baishantao/dmc-h120",
+   "lc": "2026-12-13T19:22:51Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "DmC-H120",
+   "pre": false,
+   "rel": "v0.2.2",
    "t": "Recompilation"
   },
   {
@@ -9336,7 +9562,7 @@
    ],
    "pr": "ddp2-recomp",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -9442,24 +9668,6 @@
    "pr": "dk64-vr",
    "pre": true,
    "rel": "v0.1.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-08",
-   "d": "Native PlayStation 5 (Fat/Slim) static recompilation port of Donkey Kong Bananza",
-   "g": "Donkey Kong Bananza",
-   "id": "db:cloudiny/dkb-ps5-recomp",
-   "k": "cloudiny/dkb-ps5-recomp",
-   "lc": "2026-12-08T11:33:27Z",
-   "p": "Switch 2",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "dkb-ps5-recomp",
-   "pre": false,
-   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -9774,6 +9982,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-07",
+   "d": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
+   "g": "Doritos Crash Course",
+   "id": "db:otakinho-radiscal/nacho-recomp",
+   "k": "otakinho-radiscal/nacho-recomp",
+   "lc": "2026-12-13T09:36:02Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Nacho-recomp",
+   "pre": false,
+   "rel": "v0.1.3",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-12-07",
    "d": "Static recompilation of Doritos Crash Course for PC.",
@@ -10032,7 +10257,7 @@
    ],
    "pr": "fuseport",
    "pre": false,
-   "rel": "v0.4.0",
+   "rel": "v0.5.2",
    "t": "Recompilation"
   },
   {
@@ -10135,7 +10360,7 @@
    ],
    "pr": "Dragon-Ball-Z-Attack-of-the-Saiyans-Enhanced",
    "pre": false,
-   "rel": "v0.6.0",
+   "rel": "v0.6.6",
    "t": "Recompilation"
   },
   {
@@ -10153,6 +10378,57 @@
    "pr": "battle-of-z-pc",
    "pre": false,
    "rel": "v0.1.8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Static decompilation of Dragon Ball Z: Battle of Z (PS3) that runs natively on Windows. Needs your own copy of the game.",
+   "g": "Dragon Ball Z: Battle of Z",
+   "id": "db:sayamodding/battle-of-z-static-decompilation",
+   "k": "sayamodding/battle-of-z-static-decompilation",
+   "lc": "2026-12-12T07:24:02Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "battle-of-z-static-decompilation",
+   "pre": false,
+   "rel": "v0.1.8",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Ps2 games budokai Native pc ",
+   "g": "Dragon Ball Z: Budokai",
+   "id": "db:thomasdevweb/dbz-budokai-recomp-ps2-all-version",
+   "k": "thomasdevweb/dbz-budokai-recomp-ps2-all-version",
+   "lc": "2026-12-12T13:11:03Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows",
+    "Android"
+   ],
+   "pr": "DBZ-budokai-recomp-ps2-all-version",
+   "pre": true,
+   "rel": "devtest-0.0.178",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Dragon Ball Z: Budokai 3 for the PS Vita: a native port (the game's executable recompiled), no game data included",
+   "g": "Dragon Ball Z: Budokai 3",
+   "id": "db:arielxflores/dbz-budokai-3-vita",
+   "k": "arielxflores/dbz-budokai-3-vita",
+   "lc": "2026-12-12T07:08:06Z",
+   "p": "PS2",
+   "po": [],
+   "pr": "DBZ-Budokai-3-Vita",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -11269,7 +11545,7 @@
    ],
    "pr": "EatLeadRecomp",
    "pre": true,
-   "rel": "v0.1.0-playtest.2",
+   "rel": "v0.1.0-playtest.3",
    "t": "Recompilation"
   },
   {
@@ -11492,7 +11768,7 @@
    ],
    "pr": "enter-the-matrix-recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -11854,6 +12130,23 @@
   },
   {
    "ai": true,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Excitebike",
+   "id": "db:samerixx/excitebike-recompiled",
+   "k": "samerixx/excitebike-recompiled",
+   "lc": "2026-12-13T19:44:13Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Excitebike-Recompiled",
+   "pre": true,
+   "rel": "v0.1.0-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
    "at": "2026-11-18",
    "d": "AI-written static recompilation of Excitebike 64 (N64, USA) for PC and the web. Bring your own ROM.",
    "g": "Excitebike 64",
@@ -11869,6 +12162,24 @@
    "pre": false,
    "rel": "v0.1.35",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-07",
+   "d": "Extreme-G 2, rebuilt from the ground up: a byte-matching N64 decompilation and a native PC port with widescreen, high resolution and unlocked fps. Bring your own ROM.",
+   "g": "Extreme-G 2",
+   "id": "db:jrnelluc/xg2-decomp",
+   "k": "jrnelluc/xg2-decomp",
+   "lc": "2026-12-14T05:38:26Z",
+   "p": "N64",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "xg2-decomp",
+   "pre": false,
+   "rel": "v1.0.2",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -11936,7 +12247,7 @@
    ],
    "pr": "piconet-native",
    "pre": false,
-   "rel": "v0.7.53",
+   "rel": "v0.7.60",
    "t": "Decompilation"
   },
   {
@@ -12077,6 +12388,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native PC port of FabStyle (3DS) via static recompilation",
+   "g": "FabStyle",
+   "id": "db:gomualbe/restyle-3d",
+   "k": "gomualbe/restyle-3d",
+   "lc": "2026-12-12T17:51:50Z",
+   "p": "3DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "restyle-3d",
+   "pre": true,
+   "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-17",
    "d": "A native PC port of The Fairyland Story by Taito using DragonRuby.",
@@ -12093,6 +12421,21 @@
    "pr": "Copernicus",
    "pre": false,
    "rel": "v1.01.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Project G.E.C.K., a native recompilation of Fallout 3 for the Nintendo Switch.",
+   "g": "Fallout 3",
+   "id": "db:robzilla10001/project_g.e.c.k.",
+   "k": "robzilla10001/project_g.e.c.k.",
+   "lc": "2026-12-12T01:40:17Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "Project_G.E.C.K.",
+   "pre": false,
+   "rel": "v0.7.0",
    "t": "Recompilation"
   },
   {
@@ -12143,7 +12486,25 @@
    ],
    "pr": "FASTFusion-Recomp",
    "pre": false,
-   "rel": "v0.1.9",
+   "rel": "v0.1.13",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Static recompilation of FAST Fusion for Windows and Linux. Requires your own legally dumped copy. Contains no game code or assets.",
+   "g": "FAST Fusion",
+   "id": "db:mcm190/fzfr",
+   "k": "mcm190/fzfr",
+   "lc": "2026-12-13T22:07:48Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "FZFr",
+   "pre": false,
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -12236,7 +12597,7 @@
    ],
    "pr": "ReFury",
    "pre": false,
-   "rel": "v0.1.14",
+   "rel": "v0.1.15",
    "t": "Recompilation"
   },
   {
@@ -12533,7 +12894,7 @@
    ],
    "pr": "fncreborn-android",
    "pre": false,
-   "rel": "v1.1.0",
+   "rel": "v2.0.2",
    "t": "Recompilation"
   },
   {
@@ -12946,6 +13307,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Final Fantasy Mystic Quest (SNES) recompiled for PC: 240 Hz smooth motion, plasma/CRT TV mode, still softening, dash, battle fast-forward",
+   "g": "Final Fantasy Mystic Quest",
+   "id": "db:gabbycat4/finalfantasymysticquestrecomp",
+   "k": "gabbycat4/finalfantasymysticquestrecomp",
+   "lc": "2026-12-14T01:32:46Z",
+   "p": "SNES",
+   "po": [
+    "Linux"
+   ],
+   "pr": "FinalFantasyMysticQuestRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "Native PC port of Final Fantasy Mystic Quest (SNES): widescreen up to 32:9, run-ahead, in-game settings menu, optional bug fixes and cheats, MSU-1 music, RetroAchievements. Bring your own ROM.",
    "g": "Final Fantasy Mystic Quest",
@@ -12958,7 +13336,7 @@
    ],
    "pr": "FinalFantasyMysticQuestSNESRecomp",
    "pre": true,
-   "rel": "v0.4.9",
+   "rel": "v0.5.2",
    "t": "Recompilation"
   },
   {
@@ -13080,7 +13458,7 @@
    ],
    "pr": "ff7-3ds",
    "pre": false,
-   "rel": "v0.1.0-alpha.3",
+   "rel": "v0.1.0-alpha.4",
    "t": "Decompilation"
   },
   {
@@ -13151,6 +13529,23 @@
    "pr": "ff8-recomp-anydump",
    "pre": false,
    "rel": "v0.1.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native PC port of Final Fantasy X (PS2, European/International SCES-50490), built from your own disc. No game files included.",
+   "g": "Final Fantasy X",
+   "id": "db:squall1904/ffx-recomp",
+   "k": "squall1904/ffx-recomp",
+   "lc": "2026-12-14T04:51:36Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ffx-recomp",
+   "pre": false,
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -13541,7 +13936,7 @@
    ],
    "pr": "forzamacos",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.1.1",
    "t": "Recompilation"
   },
   {
@@ -13580,6 +13975,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Forza Horizon 2 port for iOS and iPadOS, powered by native ARM64 static recompilation, Direct Metal rendering, built-in ISO importer, touch controls, and gamepad support. Requires iOS 26+ and an original game disc image.",
+   "g": "Forza Horizon 2",
+   "id": "db:portlibrary/forza-horizon-2-ios",
+   "k": "portlibrary/forza-horizon-2-ios",
+   "lc": "2026-12-13T21:27:56Z",
+   "p": "Xbox 360",
+   "po": [
+    "iOS"
+   ],
+   "pr": "forza-horizon-2-ios",
+   "pre": false,
+   "rel": "ForzaHorizon2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "FM X64: the original Forza Motorsport recompiled for modern Windows PCs. Website and downloads.",
    "g": "Forza Motorsport",
@@ -13592,7 +14004,7 @@
    ],
    "pr": "fmx64",
    "pre": false,
-   "rel": "v0.3.12",
+   "rel": "v0.3.14",
    "t": "Recompilation"
   },
   {
@@ -13643,7 +14055,7 @@
    ],
    "pr": "FM4ever",
    "pre": false,
-   "rel": "v0.7.5",
+   "rel": "v0.7.6",
    "t": "Recompilation"
   },
   {
@@ -13694,7 +14106,7 @@
    ],
    "pr": "FroggerAncientShadow-Recompiled",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -13711,7 +14123,7 @@
    ],
    "pr": "FroggerBeyond-Recompiled",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.7",
    "t": "Recompilation"
   },
   {
@@ -14183,7 +14595,7 @@
    ],
    "pr": "geometry-wars-2-pc-plus",
    "pre": false,
-   "rel": "v2.0.0",
+   "rel": "v2.0.1",
    "t": "Recompilation"
   },
   {
@@ -14202,6 +14614,24 @@
    "pre": false,
    "rel": "v0.1.0",
    "t": "Decompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
+   "g": "Geometry Wars: Retro Evolved 2",
+   "id": "db:rauwman/geometry-wars-retro-evolved-2-online",
+   "k": "rauwman/geometry-wars-retro-evolved-2-online",
+   "lc": "2026-12-12T23:01:13Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "geometry-wars-retro-evolved-2-online",
+   "pre": false,
+   "rel": "v1.4.2",
+   "t": "Recompilation"
   },
   {
    "ai": true,
@@ -14470,7 +14900,7 @@
    ],
    "pr": "gowc-pc",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.5",
    "t": "Decompilation"
   },
   {
@@ -14488,7 +14918,7 @@
    ],
    "pr": "God-of-War-2-Recompiled",
    "pre": false,
-   "rel": "v0.4.1",
+   "rel": "v0.5.2",
    "t": "Recompilation"
   },
   {
@@ -15164,7 +15594,7 @@
    ],
    "pr": "GT-Enhanced",
    "pre": false,
-   "rel": "v0.9.4",
+   "rel": "v0.9.41",
    "t": "Recompilation"
   },
   {
@@ -15353,7 +15783,7 @@
    ],
    "pr": "Project-Tourline-5",
    "pre": true,
-   "rel": "v0.5.0",
+   "rel": "v0.6.1",
    "t": "Recompilation"
   },
   {
@@ -15371,6 +15801,23 @@
    "pr": "gt6-native",
    "pre": false,
    "rel": "v1.00",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-23",
+   "d": "Native Windows PC port of Gran Turismo 6 (EU BCES01893, update 1.22): static recompilation and a one-click setup launcher. The game is not included.",
+   "g": "Gran Turismo 6",
+   "id": "db:primetimerer/project-grand-tourer-advanced",
+   "k": "primetimerer/project-grand-tourer-advanced",
+   "lc": "2026-11-23T05:30:25Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Project-Grand-Tourer-Advanced",
+   "pre": false,
+   "rel": "v20261211-1215",
    "t": "Recompilation"
   },
   {
@@ -16915,7 +17362,7 @@
    ],
    "pr": "halo4recomp",
    "pre": false,
-   "rel": "v1.1.0",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -17781,7 +18228,7 @@
    ],
    "pr": "BilboRecomp",
    "pre": false,
-   "rel": "v1.2.0",
+   "rel": "v1.2.4",
    "t": "Recompilation"
   },
   {
@@ -17816,7 +18263,7 @@
    ],
    "pr": "hook-arcade-recomp",
    "pre": false,
-   "rel": "v0.4.1",
+   "rel": "v0.5.1",
    "t": "Recompilation"
   },
   {
@@ -17994,6 +18441,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-17",
+   "d": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
+   "g": "The House of the Dead 4",
+   "id": "db:davidptrssvea/hotd4-recomp",
+   "k": "davidptrssvea/hotd4-recomp",
+   "lc": "2026-11-17T14:04:27Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "HOTD4-recomp",
+   "pre": false,
+   "rel": "v1.3.29",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Six experimental Chihiro standalone ports for Linux and Android, with source, APKs, releases and screenshots.",
    "g": "The House of the Dead III",
@@ -18081,7 +18545,7 @@
    ],
    "pr": "hunter-redeemer-recomp",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -18408,6 +18872,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Static recompilation of Illbleed (Dreamcast, USA) for Windows. Bring your own disc.",
+   "g": "Illbleed",
+   "id": "db:recompost/stillbleed",
+   "k": "recompost/stillbleed",
+   "lc": "2026-12-13T19:48:13Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "STILLBLEED",
+   "pre": false,
+   "rel": "v1.0.2",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-11",
    "d": "Illusion of Time / Gaia SNES Recompiled (Native PC & Linux Port) - Widescreen 16:9 FOV, High-DPI Launcher, 60/144/240Hz, Modern Presets & Shaders",
@@ -18558,6 +19039,23 @@
    "pr": "IncredibleCrashDummies-Recomp",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "The Incredible Hulk (2008) for Windows. Xbox 360 recompilation with higher-resolution rendering, PC controls and a bilingual launcher.",
+   "g": "The Incredible Hulk",
+   "id": "db:genrythefox0/project-gamma",
+   "k": "genrythefox0/project-gamma",
+   "lc": "2026-12-13T23:15:56Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Project-Gamma",
+   "pre": true,
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -18751,6 +19249,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Hybrid PC port of inFAMOUS Second Son (compatibility engine, Vulkan renderer, PC features). Game files not included.",
+   "g": "inFAMOUS Second Son",
+   "id": "db:driftciphrrr/infamoussecondson-pc",
+   "k": "driftciphrrr/infamoussecondson-pc",
+   "lc": "2026-12-14T07:07:59Z",
+   "p": "PS4",
+   "po": [
+    "Windows"
+   ],
+   "pr": "InfamousSecondSon-PC",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "inFAMOUS: Second Son on Windows: the PS4 game's own x86-64 code runs natively on the PC CPU (AVX), on our runtime, PM4 command processor, Vulkan 1.3 backend and GCN shader translator. DLSS / FSR 3.1, PC settings, keyboard and mouse.",
    "g": "inFAMOUS: Second Son",
@@ -18817,6 +19332,23 @@
    "pr": "infinite-undiscovery-recomp",
    "pre": true,
    "rel": "v1.0.0-rc5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "PS3「頭文字D EXTREME STAGE」静态重编译移植(A native PC port of Initial D Extreme Stage via static recompilation) — 画面/菜单/比赛/BGM/音效全部正常",
+   "g": "Initial D Extreme Stage",
+   "id": "db:riverzhou/initiald",
+   "k": "riverzhou/initiald",
+   "lc": "2026-12-13T12:45:59Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "InitialD",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -18909,6 +19441,30 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Native recompilation of International Track & Field 1 and 2 (PS1) for Linux, Windows and Android via psxrecomp",
+   "g": "International Track & Field",
+   "games": [
+    {
+     "platform": "PS1",
+     "title": "International Track & Field 2"
+    }
+   ],
+   "id": "db:taktloss/itf-collection",
+   "k": "taktloss/itf-collection",
+   "lc": "2026-12-12T15:46:16Z",
+   "p": "PS1",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "itf-collection",
+   "pre": false,
+   "rel": "v0.9.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-26",
    "d": "Native static recompilation of Choutetsu Brikin'ger / Iron Clad (Neo Geo, 1996) for Windows and Steam Deck, built on neogeorecomp. 100% native 68000-to-C code, 0 verify mismatches, byte-identical frames. Game ROMs and Neo Geo BIOS are NOT included - supply your own legally obtained dumps.",
    "g": "Iron Clad",
@@ -18956,7 +19512,42 @@
    ],
    "pr": "im2_remix",
    "pre": false,
+   "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Iron Man 2",
+   "id": "db:saulob/iron-man-2-recompiled",
+   "k": "saulob/iron-man-2-recompiled",
+   "lc": "2026-12-13T01:25:52Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "iron-man-2-recompiled",
+   "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-09",
+   "d": "Unofficial static recompilation of Iron Man (2008) for Windows, built on a customized ReXGlue SDK with a custom native Direct3D 12 renderer, native keyboard and mouse input, and controller support. (WIP)",
+   "g": "Iron Man (2008)",
+   "id": "db:nitrogear504-1/iron-man-recomp",
+   "k": "nitrogear504-1/iron-man-recomp",
+   "lc": "2026-12-12T14:11:34Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Iron-Man-Recomp",
+   "pre": false,
+   "rel": "v0.1.0-alpha.2.1",
    "t": "Recompilation"
   },
   {
@@ -18974,6 +19565,24 @@
    "pr": "IronPhoenix_port",
    "pre": false,
    "rel": "nightly",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial native PC runtime for the Super Off-Road arcade romset (bring your own files). Windows, Linux, Steam Machine.",
+   "g": "Ironman Ivan Stewart's Super Off-Road",
+   "id": "db:deten/offroad-recomp",
+   "k": "deten/offroad-recomp",
+   "lc": "2026-12-14T04:56:12Z",
+   "p": "Arcade",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "offroad-recomp",
+   "pre": false,
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -19185,33 +19794,6 @@
    "pr": "JakAndDaxter-Quest-VR",
    "pre": false,
    "rel": "v0.1.9",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-10-26",
-   "d": "Precursor: unofficial Android (ARM64) port of the Jak and Daxter trilogy, powered by OpenGOAL (AI-assisted)",
-   "g": "Jak and Daxter: The Precursor Legacy",
-   "games": [
-    {
-     "platform": "PS2",
-     "title": "Jak II"
-    },
-    {
-     "platform": "PS2",
-     "title": "Jak 3"
-    }
-   ],
-   "id": "db:thebardockgames/precursor",
-   "k": "thebardockgames/precursor",
-   "lc": "2026-10-25T02:07:52Z",
-   "p": "PS2",
-   "po": [
-    "Android"
-   ],
-   "pr": "Precursor",
-   "pre": false,
-   "rel": "v0.2.1-beta",
    "t": "Recompilation"
   },
   {
@@ -19521,7 +20103,7 @@
    ],
    "pr": "ReJet",
    "pre": true,
-   "rel": "v0.6.1",
+   "rel": "v0.7.1",
    "t": "Recompilation"
   },
   {
@@ -19808,7 +20390,7 @@
    ],
    "pr": "KOn-Houkago-Live-Recompiled",
    "pre": false,
-   "rel": "v0.4.0",
+   "rel": "v0.5.0",
    "t": "Recompilation"
   },
   {
@@ -20003,6 +20585,23 @@
    "pr": "kanelynch-nx",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Kessen II (PS2) static recompilation to native PC, built with PS2Recomp. Bring your own disc. AI-assisted.",
+   "g": "Kessen II",
+   "id": "db:nacholuver1/kessen2-recomp",
+   "k": "nacholuver1/kessen2-recomp",
+   "lc": "2026-12-13T22:05:06Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Kessen2-Recomp",
+   "pre": false,
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -20207,7 +20806,7 @@
    ],
    "pr": "kid_remix",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -20224,7 +20823,7 @@
    ],
    "pr": "killzone-shadowfall-owl",
    "pre": false,
-   "rel": "v1.0",
+   "rel": "v1.0.4",
    "t": "Recompilation"
   },
   {
@@ -20583,7 +21182,7 @@
    ],
    "pr": "LuxAntiqua",
    "pre": false,
-   "rel": "v0.5.2",
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -21225,7 +21824,7 @@
    ],
    "pr": "the-last-guardian-definitive",
    "pre": false,
-   "rel": "v0.21.0-release",
+   "rel": "v0.22.0-release",
    "t": "Recompilation"
   },
   {
@@ -21279,6 +21878,23 @@
    "pr": "tlou-ps4-port-pc",
    "pre": false,
    "rel": "1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial native PC recompilation of The Last Story (Wii), featuring OpenGL and Vulkan rendering, enhanced graphics, customizable settings, and offline installation using original NTSC-U game files.",
+   "g": "The Last Story",
+   "id": "db:mjuarbe23/the-last-story-recomp",
+   "k": "mjuarbe23/the-last-story-recomp",
+   "lc": "2026-12-12T06:24:54Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "The-Last-Story-Recomp",
+   "pre": true,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -21517,7 +22133,7 @@
    ],
    "pr": "lom-native",
    "pre": false,
-   "rel": "v1.7.0",
+   "rel": "v1.8.0",
    "t": "Decompilation"
   },
   {
@@ -21537,6 +22153,23 @@
    "pr": "Legend-of-Mana-Recomp",
    "pre": false,
    "rel": "v0.1.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native PC port of The Legend of Spyro: The Eternal Night (PS2) via static recompilation — bring your own disc ISO",
+   "g": "The Legend of Spyro: The Eternal Night",
+   "id": "db:razielravena/spyro-eternal-night-pc",
+   "k": "razielravena/spyro-eternal-night-pc",
+   "lc": "2026-12-12T02:58:41Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "spyro-eternal-night-pc",
+   "pre": false,
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -21719,6 +22352,25 @@
   },
   {
    "ai": false,
+   "at": "2026-10-14",
+   "d": "PC Port of The Legend of Zelda: A Link to the Past ",
+   "g": "The Legend of Zelda: A Link to the Past",
+   "id": "db:yeoldpress/alttp-dx",
+   "k": "yeoldpress/alttp-dx",
+   "lc": "2026-10-12T16:21:47Z",
+   "p": "SNES",
+   "po": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "pr": "alttp-dx",
+   "pre": true,
+   "rel": "v1.8.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
    "g": "The Legend of Zelda: Breath of the Wild",
@@ -21782,7 +22434,7 @@
    ],
    "pr": "WildWinds",
    "pre": false,
-   "rel": "0.1.3",
+   "rel": "0.2.0",
    "t": "Recompilation"
   },
   {
@@ -21833,7 +22485,7 @@
    ],
    "pr": "eow-ps5-recomp",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -21921,7 +22573,7 @@
    ],
    "pr": "Pedestal",
    "pre": true,
-   "rel": "v0.0.1-alpha",
+   "rel": "v0.0.2-alpha",
    "t": "Recompilation"
   },
   {
@@ -22389,6 +23041,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "MasterSword — Pure-Rust static recompilation of Ocarina of Time (1.1.3 & 1.1.1) for PC with automatic Vulkan 1.4 fast-path, DLSS 4.5 / 2x-6x MFG, FSR 4.1, XeSS 2.0 & native MSVC Setup Wizard",
+   "g": "The Legend of Zelda: Ocarina of Time",
+   "id": "db:sts78721/oot-mastersword",
+   "k": "sts78721/oot-mastersword",
+   "lc": "2026-12-12T13:00:39Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "OOT-MASTERSWORD",
+   "pre": false,
+   "rel": "0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-18",
    "d": "Ocarina of Time on PC: a native Windows port with 2K-4K, FSR upscaling and frame generation. Bring your own game file.",
    "g": "The Legend of Zelda: Ocarina of Time",
@@ -22423,6 +23092,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial Zelda PC port based on HeyListen and Hookshot, focused on Vulkan performance, faster texture loading, memory optimization and improved accessibility for mid-range gaming PCs.",
+   "g": "The Legend of Zelda: Ocarina of Time",
+   "id": "db:zalgon-entertainment/kairos",
+   "k": "zalgon-entertainment/kairos",
+   "lc": "2026-12-12T12:44:30Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "KAIROS",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-18",
    "d": "Ahead of Time recompiler for the Ocarina of Time Remake",
    "g": "The Legend of Zelda: Ocarina of Time 3D",
@@ -22452,7 +23138,7 @@
    ],
    "pr": "mergeship",
    "pre": false,
-   "rel": "v1.0.9",
+   "rel": "v1.0.10",
    "t": "Recompilation"
   },
   {
@@ -22605,7 +23291,7 @@
    ],
    "pr": "PH-PC-Recomp",
    "pre": false,
-   "rel": "v0.9.3",
+   "rel": "v0.9.5",
    "t": "Recompilation"
   },
   {
@@ -22627,6 +23313,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "A native PC port of The Legend of Zelda: Spirit Tracks (DS): one widescreen picture, played with keyboard, mouse or controller. Bring your own ROM.",
+   "g": "The Legend of Zelda: Spirit Tracks",
+   "id": "db:linkfarore/st-pc-recomp",
+   "k": "linkfarore/st-pc-recomp",
+   "lc": "2026-12-13T11:28:52Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ST-PC-Recomp",
+   "pre": false,
+   "rel": "v0.9.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-12-01",
    "d": "TotK PC recomp (base: valentderah/totk-pc-recomp) + launcher",
@@ -22645,23 +23348,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-01",
-   "d": "Native PlayStation 5 port & all-in-one Linux AppImage builder for Tears of the Kingdom (PPSA99199) — 1440p @ 120Hz, AMD FSR 3.1.5 Frame Gen, 38 PS5 Trophies, DualSense & GameBanana Mod Browser",
-   "g": "The Legend of Zelda: Tears of the Kingdom",
-   "id": "db:cloudiny/totk-ps5-recomp",
-   "k": "cloudiny/totk-ps5-recomp",
-   "lc": "2026-11-28T17:39:07Z",
-   "p": "Switch",
-   "po": [
-    "Linux"
-   ],
-   "pr": "totk-ps5-recomp",
-   "pre": false,
-   "rel": "v0.1.12",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-19",
    "d": "Zonith: a native Windows and Linux recompilation of Tears of the Kingdom, aiming for a stable 60 fps. No game files.",
    "g": "The Legend of Zelda: Tears of the Kingdom",
@@ -22676,6 +23362,23 @@
    "pr": "Zonith",
    "pre": false,
    "rel": "v0.7.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Unofficial native PC build of Tears of the Kingdom, made on your PC from your own dump. No game files included. Fork of totk-pc-recomp (MIT).",
+   "g": "The Legend of Zelda: Tears of the Kingdom",
+   "id": "db:horimix/horimist",
+   "k": "horimix/horimist",
+   "lc": "2026-12-12T18:48:27Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "horimist",
+   "pre": true,
+   "rel": "v1.0.0-rc1",
    "t": "Recompilation"
   },
   {
@@ -23253,6 +23956,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-11",
+   "d": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac.",
+   "g": "LittleBigPlanet",
+   "id": "db:aynthor-recomps/littlebigplanet-vita",
+   "k": "aynthor-recomps/littlebigplanet-vita",
+   "lc": "2026-12-11T17:25:14Z",
+   "p": "Mobile",
+   "po": [
+    "Windows",
+    "macOS",
+    "Android"
+   ],
+   "pr": "littlebigplanet-vita",
+   "pre": false,
+   "rel": "v1.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-02",
    "d": "Unofficial native Windows x64 port of LittleBigPlanet (PS3, NPUA80472) via static recompilation and Direct3D 12. In development - pre-releases only.",
    "g": "LittleBigPlanet",
@@ -23455,7 +24177,7 @@
    "po": [],
    "pr": "towers-rebuilt-vita",
    "pre": false,
-   "rel": "v1.0",
+   "rel": "v1.5",
    "t": "Recompilation"
   },
   {
@@ -24281,7 +25003,7 @@
    ],
    "pr": "dream-team-pc",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -24351,7 +25073,7 @@
    ],
    "pr": "Toadstool_ReTour",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -24387,6 +25109,24 @@
    "pr": "Deluxe8",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Mario Kart Arcade GP DX",
+   "id": "db:mrpinguimbr/arcade-gdx",
+   "k": "mrpinguimbr/arcade-gdx",
+   "lc": "2026-12-12T19:57:53Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Arcade-GDX",
+   "pre": false,
+   "rel": "v1.0.18",
    "t": "Recompilation"
   },
   {
@@ -24637,6 +25377,25 @@
    "pr": "PartyBoard-NX",
    "pre": false,
    "rel": "v0.2.0-preview",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Static recompilation project for Mario Party 7 (USA / GP7E01) using DolRecomp and ModernGekko. Bring your own dump.",
+   "g": "Mario Party 7",
+   "id": "db:vyzroh/mp7-recomp",
+   "k": "vyzroh/mp7-recomp",
+   "lc": "2026-12-13T16:14:31Z",
+   "p": "GameCube",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "mp7-recomp",
+   "pre": false,
+   "rel": "v0.3.6",
    "t": "Recompilation"
   },
   {
@@ -24944,7 +25703,7 @@
    ],
    "pr": "PathOfNeo-Recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.11",
    "t": "Recompilation"
   },
   {
@@ -25120,7 +25879,7 @@
    ],
    "pr": "project-golden-lion",
    "pre": false,
-   "rel": "v0.5.3",
+   "rel": "v0.5.4",
    "t": "Recompilation"
   },
   {
@@ -25293,7 +26052,7 @@
    ],
    "pr": "MegaMan2NESRecomp",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -25470,6 +26229,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-11",
+   "d": "",
+   "g": "Mega Man 8",
+   "id": "db:desmou/mm8recomp",
+   "k": "desmou/mm8recomp",
+   "lc": "2026-12-13T21:31:30Z",
+   "p": "Saturn",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MM8Recomp",
+   "pre": false,
+   "rel": "v0.1.5",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-10-20",
    "d": "A PSX recompilation project for Mega Man 8. Built using mstan's PSXRecomp tool. The project does not include the original game ROM, BIN, CUE, disc image, or copyrighted game assets. Original game and Mega Man IP belong to their respective copyright holders.",
@@ -25502,6 +26279,24 @@
    "pre": true,
    "rel": "v0.1.5",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Mega Man Legends 1 Decompilation",
+   "g": "Mega Man Legends",
+   "id": "db:ch3mic4l/mega_man_legends_1_decompiled",
+   "k": "ch3mic4l/mega_man_legends_1_decompiled",
+   "lc": "2026-12-06T06:35:12Z",
+   "p": "PS1",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "mega_man_legends_1_decompiled",
+   "pre": false,
+   "rel": "v1.0-windows",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -25585,6 +26380,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-11",
+   "d": "Mega Man V (Game Boy) running natively on PC, built from your own ROM, with no sprite flicker, no slowdown, weapon quick-switch and automatic save. Windows x64.",
+   "g": "Mega Man V",
+   "id": "db:desmou/mmvrecomp",
+   "k": "desmou/mmvrecomp",
+   "lc": "2026-12-11T18:32:13Z",
+   "p": "Game Boy",
+   "po": [
+    "Windows"
+   ],
+   "pr": "MMVRecomp",
+   "pre": true,
+   "rel": "v0.5.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "Port no oficial de Mega Man X (SNES) para New 3DS con 3D estereoscópico. Requiere tu propia ROM.",
    "g": "Mega Man X",
@@ -25631,7 +26443,7 @@
    ],
    "pr": "MMXCMRecomp",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -25670,6 +26482,24 @@
    "pr": "psx-mega-man-x4",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Mega Man X8 (PlayStation 2) running natively on PC, built from your own disc. Windows x64.",
+   "g": "Mega Man X8",
+   "id": "db:desmou/mmx8recomp",
+   "k": "desmou/mmx8recomp",
+   "lc": "2026-12-13T21:30:51Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MMX8Recomp",
+   "pre": false,
+   "rel": "v0.5.0",
    "t": "Recompilation"
   },
   {
@@ -25897,6 +26727,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "MGSTT 2.1 - fan project: PC port of Metal Gear Solid: The Twin Snakes (installer, launcher, project page)",
+   "g": "Metal Gear Solid: The Twin Snakes",
+   "id": "db:rickubik/rickubik-twinsnakes-pc",
+   "k": "rickubik/rickubik-twinsnakes-pc",
+   "lc": "2026-12-13T15:05:21Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Rickubik-TwinSnakes-PC",
+   "pre": false,
+   "rel": "v2.1.3",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Metal Gear Solid - VR Missions (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -26087,6 +26934,23 @@
    "pr": "MetroidFusionRecomp",
    "pre": true,
    "rel": "v0.1.0-preview",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "A fan-made Windows recomp of Metroid II: Return of Samus for Game Boy. Adds a minimap, a pannable pause map, beam switching, save states, smooth scrolling, CRT filters, and optional gameplay enhancements like Snappy Movement. Players supply their own Game Boy ROM and apply the EJRTQ Colorization v1.3 patch.",
+   "g": "Metroid II: Return of Samus",
+   "id": "db:mysterion3201/sr388-recharted",
+   "k": "mysterion3201/sr388-recharted",
+   "lc": "2026-12-13T20:27:42Z",
+   "p": "Game Boy",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SR388-Recharted",
+   "pre": false,
+   "rel": "1.00",
    "t": "Recompilation"
   },
   {
@@ -26347,6 +27211,25 @@
    "pr": "MoonDancer",
    "pre": true,
    "rel": "v0.9.1b",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Micro Machines V3 (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+   "g": "Micro Machines V3",
+   "id": "db:benglut/micromachinesv3recomp",
+   "k": "benglut/micromachinesv3recomp",
+   "lc": "2026-12-13T13:41:24Z",
+   "p": "PS1",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "MicroMachinesV3Recomp",
+   "pre": false,
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -26850,7 +27733,7 @@
    ],
    "pr": "mlb-15-recomp",
    "pre": false,
-   "rel": "0.2.0",
+   "rel": "0.5.0",
    "t": "Recompilation"
   },
   {
@@ -26941,7 +27824,7 @@
    ],
    "pr": "show-pc-launcher",
    "pre": false,
-   "rel": "v1.9.2",
+   "rel": "v1.9.8",
    "t": "Recompilation"
   },
   {
@@ -26958,7 +27841,7 @@
    ],
    "pr": "show23-pc",
    "pre": true,
-   "rel": "set-v0.3.0-beta.7",
+   "rel": "set-v0.3.0-beta.8",
    "t": "Recompilation"
   },
   {
@@ -26975,7 +27858,7 @@
    ],
    "pr": "show24-pc",
    "pre": true,
-   "rel": "set-v0.1.8-beta.4",
+   "rel": "set-v0.1.8-beta.6",
    "t": "Recompilation"
   },
   {
@@ -27240,7 +28123,7 @@
    ],
    "pr": "heavenfall-recomp-android",
    "pre": false,
-   "rel": "v1.1.2",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -27258,6 +28141,24 @@
    "pr": "MHGURecomp-iOS",
    "pre": false,
    "rel": "0.22.2.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Monster Hunter Generations Ultimate (MHGU) native PlayStation 5 port (MHGURecomp-PS5 / PPSA99888) — 4K/120 Hz, DualSense, native PS5 keyboard, online play, mods, and Windows/Linux PC Helpers.",
+   "g": "Monster Hunter Generations Ultimate",
+   "id": "db:fiqiri-arifi/mhgurecomp-ps5",
+   "k": "fiqiri-arifi/mhgurecomp-ps5",
+   "lc": "2026-12-13T02:26:26Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MHGURecomp-PS5",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -27437,6 +28338,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Monster Rancher 2 (PS1) on the original Nintendo 3DS by static recompilation. Bring your own disc: the builder makes the CIA on your PC.",
+   "g": "Monster Rancher 2",
+   "id": "db:randygil/mr23ds",
+   "k": "randygil/mr23ds",
+   "lc": "2026-12-11T20:31:16Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "mr23ds",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-10",
    "d": "Mortal Kombat (Super NES, 1993) as a native Windows program: 65816 code recompiled to C, two-player fights on one PC or online, any controller. Bring your own ROM.",
    "g": "Mortal Kombat",
@@ -27582,6 +28500,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-09",
+   "d": "Mortal Kombat: Shaolin Monks native PC port (PS2 static recompilation with PS2Recomp): 60 fps, Vulkan, widescreen, Windows launcher. Unofficial fan project.",
+   "g": "Mortal Kombat: Shaolin Monks",
+   "id": "db:joaodvalexandre/wushi-recomp",
+   "k": "joaodvalexandre/wushi-recomp",
+   "lc": "2026-12-11T18:15:59Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "wushi-recomp",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-13",
    "d": "Static recompilation of Mortal Kombat: Shaolin Monks (PS2) to native PC code with PS2Recomp. Vulkan GS renderer, VU1 JIT. No game data included: bring your own copy.",
    "g": "Mortal Kombat: Shaolin Monks",
@@ -27663,7 +28598,7 @@
    ],
    "pr": "Moto_GP4_Recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -27838,7 +28773,7 @@
    ],
    "pr": "MSSagaNative",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -28652,6 +29587,30 @@
   },
   {
    "ai": false,
+   "at": "2026-12-11",
+   "d": "Football Launcher for PC: NCAA Football 12 and Madden NFL 12 (Madden 12) recomp for Windows, Linux and Steam Deck. NCAA 12 recomp, Madden 12 recomp. Unofficial fan project; uses your own game discs, no game files included.",
+   "g": "NCAA Football 12",
+   "games": [
+    {
+     "platform": "Xbox 360",
+     "title": "Madden NFL 12"
+    }
+   ],
+   "id": "db:oantar/xbox-sports-recomp",
+   "k": "oantar/xbox-sports-recomp",
+   "lc": "2026-12-13T18:31:42Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "xbox-sports-recomp",
+   "pre": false,
+   "rel": "v0.7.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-14",
    "d": "NCAA Football 14 (Xbox 360) recompiled for Windows and Linux with the ReXGlue SDK",
    "g": "NCAA Football 14",
@@ -28802,7 +29761,7 @@
    ],
    "pr": "nfshpr_nx2android",
    "pre": false,
-   "rel": "v2.1.0",
+   "rel": "v2.1.2",
    "t": "Recompilation"
   },
   {
@@ -28923,7 +29882,7 @@
    "po": [],
    "pr": "mw12-nx",
    "pre": true,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -29117,6 +30076,23 @@
    "pr": "adam-",
    "pre": true,
    "rel": "latest-build",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "NeverDead",
+   "id": "db:zonehammer/neverdead-recomp",
+   "k": "zonehammer/neverdead-recomp",
+   "lc": "2026-12-14T04:53:25Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "neverdead-recomp",
+   "pre": false,
+   "rel": "v1.1.3",
    "t": "Recompilation"
   },
   {
@@ -29377,7 +30353,7 @@
    "po": [],
    "pr": "nflstreet2",
    "pre": false,
-   "rel": "v0.9.0",
+   "rel": "v0.9.1",
    "t": "Recompilation"
   },
   {
@@ -29712,23 +30688,6 @@
   },
   {
    "ai": false,
-   "at": "2026-10-26",
-   "d": "Native Windows PC port of The Nightmare Before Christmas: Oogie's Revenge (Xbox, 2005) by static recompilation",
-   "g": "The Nightmare Before Christmas: Oogie's Revenge",
-   "id": "db:pallypots/projectoogie",
-   "k": "pallypots/projectoogie",
-   "lc": "2026-10-26T01:03:24Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Windows"
-   ],
-   "pr": "ProjectOogie",
-   "pre": false,
-   "rel": "v0.3.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-21",
    "d": "Static recompilation of Nightmare Creatures (PS1, 1997) to a native Linux build. Ships the tool, not the game: you supply your own disc.",
    "g": "Nightmare Creatures",
@@ -29781,6 +30740,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
+   "g": "Ninja Blade",
+   "id": "db:originalswayze/ninja-blade-enhanced-edition-recomp",
+   "k": "originalswayze/ninja-blade-enhanced-edition-recomp",
+   "lc": "2026-12-14T00:05:13Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ninja-blade-enhanced-edition-recomp",
+   "pre": false,
+   "rel": "v1.0.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "Ninja Gaiden (NES) recompiled to native PC: 240 Hz smooth motion, no flicker, eased camera. Needs your own ROM.",
    "g": "Ninja Gaiden",
@@ -29812,6 +30788,45 @@
    "pr": "ng3-recomp",
    "pre": true,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "XBOX OG NINJA×DOA PC Launcher: Ninja Gaiden + Dead or Alive (original Xbox) native PC port - releases only",
+   "g": "Ninja Gaiden Black",
+   "games": [
+    {
+     "platform": "Xbox (original)",
+     "title": "Ninja Gaiden (2004)"
+    },
+    {
+     "platform": "Xbox (original)",
+     "title": "Dead or Alive 1 Ultimate"
+    },
+    {
+     "platform": "Xbox (original)",
+     "title": "Dead or Alive 2 Ultimate"
+    },
+    {
+     "platform": "Xbox (original)",
+     "title": "Dead or Alive 3"
+    },
+    {
+     "platform": "Xbox (original)",
+     "title": "Dead or Alive Xtreme Beach Volleyball"
+    }
+   ],
+   "id": "db:akirahayabusa/xbox-og-ninja-x-doa-pc-launcher-release",
+   "k": "akirahayabusa/xbox-og-ninja-x-doa-pc-launcher-release",
+   "lc": "2026-12-12T14:14:10Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "xbox-og-ninja-x-doa-pc-launcher-release",
+   "pre": false,
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -30478,7 +31493,7 @@
    ],
    "pr": "pt-pc",
    "pre": false,
-   "rel": "v1.1.2",
+   "rel": "v1.1.3",
    "t": "Recompilation"
   },
   {
@@ -30544,7 +31559,7 @@
    ],
    "pr": "pmw2-pc-port",
    "pre": false,
-   "rel": "v1.2.5",
+   "rel": "v1.2.8",
    "t": "Recompilation"
   },
   {
@@ -30813,6 +31828,25 @@
    "pr": "parappa-the-rapper-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Static recompilation PC port of PaRappa the Rapper 2 (USA / SCUS-97167) using ps-recomp (Odin + Vulkan + SDL2). Bring your own dump.",
+   "g": "PaRappa the Rapper 2",
+   "id": "db:vyzroh/parappa2-recomp",
+   "k": "vyzroh/parappa2-recomp",
+   "lc": "2026-12-14T02:28:33Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "parappa2-recomp",
+   "pre": false,
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -32328,7 +33362,7 @@
    ],
    "pr": "Project-Oracion-Seis-Recompiled",
    "pre": false,
-   "rel": "v0.1.0-delta.1",
+   "rel": "v0.1.0-delta.2",
    "t": "Recompilation"
   },
   {
@@ -32523,7 +33557,7 @@
    ],
    "pr": "Pokopia-PS5-Recomp",
    "pre": false,
-   "rel": "v1.3.12",
+   "rel": "v1.3.15",
    "t": "Recompilation"
   },
   {
@@ -32649,7 +33683,7 @@
    ],
    "pr": "PokiNative",
    "pre": false,
-   "rel": "0.6.5",
+   "rel": "0.7.0",
    "t": "Recompilation"
   },
   {
@@ -33029,6 +34063,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Projeto pessoal: recompilação nativa de Pop'n Music Portable 2 (ULJM05959) para Windows x64 (e futuramente Android) com configuração independente de timing/offset e controles Arcade 1000 Hz (BYOD).",
+   "g": "Pop'n Music Portable 2",
+   "id": "db:rising-flow/popn-music-portable-2-recomp",
+   "k": "rising-flow/popn-music-portable-2-recomp",
+   "lc": "2026-12-12T15:58:40Z",
+   "p": "PSP",
+   "po": [
+    "Windows"
+   ],
+   "pr": "popn-music-portable-2-recomp",
+   "pre": true,
+   "rel": "v0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "",
    "g": "Pop'n Tanks!",
@@ -33235,7 +34286,7 @@
    ],
    "pr": "PrinceOfPersia-SoT-Recompiled",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -33252,7 +34303,7 @@
    ],
    "pr": "TwoThronesRecomp",
    "pre": false,
-   "rel": "v0.1.6",
+   "rel": "v0.6.1",
    "t": "Recompilation"
   },
   {
@@ -33269,7 +34320,7 @@
    ],
    "pr": "WarriorWithin-Recompiled",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.12",
    "t": "Recompilation"
   },
   {
@@ -33487,6 +34538,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Professor Layton and the Miracle Mask",
+   "id": "db:elijaowo/layton-miracle-mask-recomp",
+   "k": "elijaowo/layton-miracle-mask-recomp",
+   "lc": "2026-12-13T19:40:44Z",
+   "p": "3DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Layton-Miracle-Mask-recomp",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "A native PC port of Progear (Capcom/Cave, 2001, CPS-2), statically recompiled with cps2recomp. No game data: bring your own ROM set.",
    "g": "Progear",
@@ -33531,6 +34599,21 @@
    "p": "Xbox 360",
    "po": [],
    "pr": "pgr3-nx",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Project Gotham Racing 4 (Xbox 360) on the Nintendo Switch (homebrew): a ReXGlue static recompilation with the Renut renderer.",
+   "g": "Project Gotham Racing 4",
+   "id": "db:chanseyisthebest/pgr4-nx",
+   "k": "chanseyisthebest/pgr4-nx",
+   "lc": "2026-12-14T00:23:37Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "pgr4-nx",
    "pre": false,
    "rel": "v1.0.0",
    "t": "Recompilation"
@@ -33587,6 +34670,24 @@
    "pr": "project-overkill-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native static recompilation port for Windows x64 and Android 10+ ARM64 (Original Xbox PAL/EU, TitleID 0x4D530059, XDK 4928)",
+   "g": "Project Zero",
+   "id": "db:kiridor123/fatal-project",
+   "k": "kiridor123/fatal-project",
+   "lc": "2026-12-13T15:24:39Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Android",
+    "Windows"
+   ],
+   "pr": "Fatal-Project",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -34208,6 +35309,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "R: Racing Evolution PS2 recompilation launcher for your own disc",
+   "g": "R: Racing Evolution",
+   "id": "db:pipeknight/r-racing-evolution",
+   "k": "pipeknight/r-racing-evolution",
+   "lc": "2026-12-14T10:59:28Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "r-racing-evolution",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-05",
    "d": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
    "g": "R4: Ridge Racer Type 4",
@@ -34587,6 +35706,25 @@
    "pr": "Raycrisis-Series-Termination-Recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native recompilation host for RayForce (Taito F3 / gunlock), built on the Taitof3Decomp decompilation",
+   "g": "RayForce",
+   "id": "db:danimanx/replicantlayerzero",
+   "k": "danimanx/replicantlayerzero",
+   "lc": "2026-12-14T00:55:12Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "ReplicantLayerZero",
+   "pre": false,
+   "rel": "0.1",
    "t": "Recompilation"
   },
   {
@@ -35440,7 +36578,7 @@
    ],
    "pr": "RidgeRacer7--QilinRecomp",
    "pre": false,
-   "rel": "v0.16.1",
+   "rel": "v0.16.2",
    "t": "Recompilation"
   },
   {
@@ -35592,6 +36730,23 @@
    "pr": "RoadRashTrilogy_Recomp",
    "pre": true,
    "rel": "v0.70",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native Windows port of the PS2 game Roadkill (USA), made by static recompilation; no emulator. Adds HD resolutions, widescreen, 4-player split screen, LAN online play, keyboard and mouse, and French, Spanish and Italian. Requires your own disc image.",
+   "g": "Roadkill",
+   "id": "db:burrrrr1s/roadkill-recomp",
+   "k": "burrrrr1s/roadkill-recomp",
+   "lc": "2026-12-12T23:10:17Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Roadkill-recomp",
+   "pre": false,
+   "rel": "Release-1.2",
    "t": "Recompilation"
   },
   {
@@ -35855,6 +37010,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial PC port of Rogue Galaxy (PS2), built from your own disc. Beta.",
+   "g": "Rogue Galaxy",
+   "id": "db:dahsidiabdallah/dorgenark",
+   "k": "dahsidiabdallah/dorgenark",
+   "lc": "2026-12-12T16:57:50Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "dorgenark",
+   "pre": true,
+   "rel": "v0.5.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-05",
    "d": "Rogue Galaxy (PS2) as a native Windows game: 60 fps, ultrawide to 32:9, HD textures and cutscenes, built from your own disc. GPL-3.0.",
    "g": "Rogue Galaxy",
@@ -35992,6 +37164,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native PC port of Rush'n Attack (NES) via static recompilation (NESRecomp), with enhancements. Bring your own ROM.",
+   "g": "Rush'n Attack",
+   "id": "db:geekcom/rushnattackrecomp",
+   "k": "geekcom/rushnattackrecomp",
+   "lc": "2026-12-13T16:23:53Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "RushnAttackRecomp",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of SaGa Frontier (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -36045,6 +37234,23 @@
    "pre": false,
    "rel": "v1.0.1",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-08",
+   "d": "Port nativo para PC de Saint Seiya: The Sanctuary (PS2, SLES-53201) por recompilación estática. v0.8 Beta Pública, Windows x64: bajás, elegís tu ISO y jugás. Necesita tu propia copia del juego.",
+   "g": "Saint Seiya: The Sanctuary",
+   "id": "db:nicolasalucin/saint-seiya-sanctuary-decomp",
+   "k": "nicolasalucin/saint-seiya-sanctuary-decomp",
+   "lc": "2026-12-13T18:44:58Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "saint-seiya-sanctuary-decomp",
+   "pre": true,
+   "rel": "v0.8.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -36452,7 +37658,7 @@
    ],
    "pr": "littlerecomp",
    "pre": true,
-   "rel": "v0.5.0-beta",
+   "rel": "v0.6.0-beta",
    "t": "Recompilation"
   },
   {
@@ -36658,7 +37864,7 @@
    ],
    "pr": "re-evermore",
    "pre": false,
-   "rel": "v0.6.0",
+   "rel": "v0.7.0",
    "t": "Recompilation"
   },
   {
@@ -36729,6 +37935,41 @@
    "pr": "rally2-recomp-android",
    "pre": true,
    "rel": "v0.65-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Sega Rally 2006 PS2 recompilation launcher for your own disc",
+   "g": "Sega Rally 2006",
+   "id": "db:pipeknight/sega-rally-2006",
+   "k": "pipeknight/sega-rally-2006",
+   "lc": "2026-12-14T10:59:47Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "sega-rally-2006",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Stratos: PC port of Sega Rally for the Saturn",
+   "g": "Sega Rally Championship",
+   "id": "db:danisandoval/stratos",
+   "k": "danisandoval/stratos",
+   "lc": "2026-12-12T00:42:01Z",
+   "p": "Saturn",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Stratos",
+   "pre": false,
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -37062,6 +38303,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial PC and Steam Deck port system for a classic PS2 game. Builds the game on your machine from your own disc; no game data included.",
+   "g": "Shadow of the Colossus",
+   "id": "db:iamchuck504/sotc-recomps2",
+   "k": "iamchuck504/sotc-recomps2",
+   "lc": "2026-12-13T01:28:16Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "SOTC-Recomps2",
+   "pre": false,
+   "rel": "v2026.12.12",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-05",
    "d": "",
@@ -37356,6 +38615,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-05",
+   "d": "Dagda — Native PC port of Shin Megami Tensei IV: Apocalypse (SMT4A) / Shin Megami Tensei IV: FINAL (真・女神転生IV FINAL, SMT4F)",
+   "g": "Shin Megami Tensei IV: Apocalypse",
+   "id": "db:k1ngst0m/dagda",
+   "k": "k1ngst0m/dagda",
+   "lc": "2026-12-13T14:21:26Z",
+   "p": "3DS",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Dagda",
+   "pre": true,
+   "rel": "v0.1.3-preview",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "Native Windows recompilation of Shin Megami Tensei NINE. Builds Japanese from your retail ISO, optionally Chinese; imports English-patched ISOs via Config.",
    "g": "Shin Megami Tensei NINE",
@@ -37403,7 +38680,7 @@
    ],
    "pr": "persona-psp-recomp",
    "pre": false,
-   "rel": "v0.2.2",
+   "rel": "v0.3.2",
    "t": "Recompilation"
   },
   {
@@ -37421,7 +38698,7 @@
    ],
    "pr": "Orpheus",
    "pre": true,
-   "rel": "v0.3.0",
+   "rel": "v0.3.5",
    "t": "Decompilation"
   },
   {
@@ -37439,7 +38716,7 @@
    ],
    "pr": "Izanagi",
    "pre": true,
-   "rel": "v0.1.7.1",
+   "rel": "v0.1.8.4",
    "t": "Recompilation"
   },
   {
@@ -37646,7 +38923,24 @@
    ],
    "pr": "Shrek-Smash-n-crash-Recomp",
    "pre": false,
-   "rel": "v1.3.0",
+   "rel": "v1.4.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-11",
+   "d": "Native PC build of Shrek Treasure Hunt (PlayStation, USA, 2002, SLUS-01463; The Code Monkeys / TDK Mediactive). The game's MIPS executables are statically recompiled to C by psxrecomp and linked against a runtime that stands in for the console hardware. It is an ordinary Windows program, not an emulator.",
+   "g": "Shrek Treasure Hunt",
+   "id": "db:blake20039/shrektreasurehuntrecomp",
+   "k": "blake20039/shrektreasurehuntrecomp",
+   "lc": "2026-12-11T15:01:31Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ShrekTreasureHuntRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -37732,7 +39026,7 @@
    ],
    "pr": "silent-hill-rust-remaster",
    "pre": false,
-   "rel": "v1.4",
+   "rel": "v1.5",
    "t": "Recompilation"
   },
   {
@@ -37747,7 +39041,7 @@
    "po": [],
    "pr": "sh-3ds",
    "pre": false,
-   "rel": "sh-3ds-v0.9.1.1",
+   "rel": "sh-3ds-v0.9.5",
    "t": "Recompilation"
   },
   {
@@ -38612,7 +39906,7 @@
    ],
    "pr": "GiantsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.1",
+   "rel": "v0.10.0-beta.2",
    "t": "Recompilation"
   },
   {
@@ -38629,7 +39923,7 @@
    ],
    "pr": "ImaginatorsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.5",
+   "rel": "v0.10.0-beta.6",
    "t": "Recompilation"
   },
   {
@@ -38652,7 +39946,7 @@
    ],
    "pr": "winlanders",
    "pre": false,
-   "rel": "v0.8.0",
+   "rel": "v0.8.1",
    "t": "Recompilation"
   },
   {
@@ -38720,7 +40014,7 @@
    ],
    "pr": "SuperChargersRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.3",
+   "rel": "v0.10.0-beta.4",
    "t": "Recompilation"
   },
   {
@@ -38754,7 +40048,7 @@
    ],
    "pr": "SwapForceRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.3",
+   "rel": "v0.10.0-beta.4",
    "t": "Recompilation"
   },
   {
@@ -38788,7 +40082,7 @@
    ],
    "pr": "TrapTeamRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.5",
+   "rel": "v0.10.0-beta.6",
    "t": "Recompilation"
   },
   {
@@ -39192,6 +40486,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "A native Windows PC port of Sonic Advance 2",
+   "g": "Sonic Advance 2",
+   "id": "db:killerbunny12/sonic-advance-2-redux",
+   "k": "killerbunny12/sonic-advance-2-redux",
+   "lc": "2026-12-13T06:11:22Z",
+   "p": "GBA",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Sonic-Advance-2-Redux",
+   "pre": false,
+   "rel": "1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "A Full Decompile of the USA Dreamcast version of Sonic Adventure. Eventual Android/3DS Ports",
    "g": "Sonic Adventure",
@@ -39238,7 +40549,7 @@
    ],
    "pr": "RecompArch",
    "pre": true,
-   "rel": "v0.1.44",
+   "rel": "v0.1.49",
    "t": "Recompilation"
   },
   {
@@ -39358,7 +40669,7 @@
    ],
    "pr": "RecompHeroes",
    "pre": false,
-   "rel": "v0.9.5",
+   "rel": "v0.9.6",
    "t": "Recompilation"
   },
   {
@@ -39446,6 +40757,23 @@
    "pr": "shuffle-recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Unofficial Android launcher for Sonic Spinball (Game Gear) using the Genesis Plus GX core. No ROM included: you must own the original cartridge and supply your own .gg file via the in-app picker. Requires Android 7+ (arm64). Personal use only. Not affiliated with SEGA.",
+   "g": "Sonic Spinball",
+   "id": "db:hyperboyfx/pinball-plus-gx",
+   "k": "hyperboyfx/pinball-plus-gx",
+   "lc": "2026-12-11T17:14:31Z",
+   "p": "Game Gear",
+   "po": [
+    "Android"
+   ],
+   "pr": "pinball-plus-gx",
+   "pre": false,
+   "rel": "V1.0",
    "t": "Recompilation"
   },
   {
@@ -39702,7 +41030,7 @@
    ],
    "pr": "ss-delta",
    "pre": false,
-   "rel": "v0.7.5",
+   "rel": "v0.8.3",
    "t": "Recompilation"
   },
   {
@@ -39789,7 +41117,7 @@
    ],
    "pr": "soundshapes-pc",
    "pre": false,
-   "rel": "v0.9.9",
+   "rel": "v0.9.10",
    "t": "Recompilation"
   },
   {
@@ -39805,6 +41133,23 @@
     "Windows"
    ],
    "pr": "South-Park-Recomp",
+   "pre": false,
+   "rel": "v0.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "PC static recompilation of South Park (Nintendo 64, Brazilian Portuguese). Releases only; source in ADHD-TISM/South-Park-Recomp. No game data included.",
+   "g": "South Park",
+   "id": "db:adhd-tism/south-park-recomp-brazil",
+   "k": "adhd-tism/south-park-recomp-brazil",
+   "lc": "2026-12-12T05:16:01Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "South-Park-Recomp-Brazil",
    "pre": false,
    "rel": "v0.3.0",
    "t": "Recompilation"
@@ -39982,7 +41327,7 @@
    ],
    "pr": "SFC-Recomp",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.7.8",
    "t": "Recompilation"
   },
   {
@@ -40059,6 +41404,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "An exclusive native iOS port of Spider-Man: Edge of Time, optimized for iPhone and iPad by PortLibrary. Powered by ARM64 recompilation, with iOS 18+ support. Visit https://portlibrary.com/ for more native iOS ports.",
+   "g": "Spider-Man: Edge of Time",
+   "id": "db:portlibrary/edge-of-time-ios",
+   "k": "portlibrary/edge-of-time-ios",
+   "lc": "2026-12-13T19:22:17Z",
+   "p": "Xbox 360",
+   "po": [
+    "iOS"
+   ],
+   "pr": "edge-of-time-ios",
+   "pre": false,
+   "rel": "Spiderman",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-29",
    "d": "Native ROM-free recompilation of Sega's 1991 arcade Spider-Man: The Videogame (System 32, 4-player). The NEC V60 program is translated to native C/x86-64 and verified frame-for-frame against MAME; the board, video, input and EEPROM are modelled in C. Windows x64 and Steam Deck AppImage. Supply your spidman.zip; sound uses a reference Z80 fallback.",
    "g": "Spider-Man: The Videogame",
@@ -40123,7 +41485,7 @@
    ],
    "pr": "Splashdown-Recompiled",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -40214,6 +41576,23 @@
    "pr": "sh-arcade-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-11",
+   "d": "",
+   "g": "Splatterhouse",
+   "id": "db:zonehammer/splatterhouse-recomp",
+   "k": "zonehammer/splatterhouse-recomp",
+   "lc": "2026-12-11T18:42:57Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Splatterhouse-recomp",
+   "pre": false,
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -40397,7 +41776,7 @@
    ],
    "pr": "OceanCrab",
    "pre": false,
-   "rel": "v0.11.0",
+   "rel": "v0.15.0",
    "t": "Recompilation"
   },
   {
@@ -40431,7 +41810,7 @@
    "po": [],
    "pr": "Spyro-PSX2CTR-N3DS",
    "pre": false,
-   "rel": "v0.1.0-beta",
+   "rel": "v0.1.2-beta",
    "t": "Recompilation"
   },
   {
@@ -40464,6 +41843,24 @@
    "pr": "spyro3-recomp",
    "pre": true,
    "rel": "v0.1.1-alpha",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-09",
+   "d": "A native PC port of SSX (2012), decoded with help from Claude from the Xbox 360 disc and rebuilt in Rust on Bevy.",
+   "g": "SSX",
+   "id": "db:mnkyarts/projectavalanche",
+   "k": "mnkyarts/projectavalanche",
+   "lc": "2026-11-08T16:57:10Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "ProjectAvalanche",
+   "pre": false,
+   "rel": "v0.4.4",
    "t": "Recompilation"
   },
   {
@@ -40844,6 +42241,25 @@
   },
   {
    "ai": true,
+   "at": "2026-10-19",
+   "d": "Star Wars Battlefront (2004) and Battlefront II (2005) rebuilt as one native PC game in Rust. Open-source reimplementation for Windows and Linux.",
+   "g": "Star Wars: Battlefront",
+   "id": "db:sprucey149/openbf",
+   "k": "sprucey149/openbf",
+   "lc": "2026-12-12T22:52:01Z",
+   "p": "PS2",
+   "po": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "pr": "openbf",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Reimplementation"
+  },
+  {
+   "ai": true,
    "at": "2026-11-18",
    "d": "Unofficial PC recompilation of Star Wars Battlefront: Elite Squadron (PSP). Bring your own ISO.",
    "g": "Star Wars Battlefront: Elite Squadron",
@@ -40891,7 +42307,7 @@
    ],
    "pr": "SWBF3-PC",
    "pre": false,
-   "rel": "v0.5.3",
+   "rel": "v0.6.1",
    "t": "Recompilation"
   },
   {
@@ -41062,7 +42478,7 @@
    ],
    "pr": "Steambot_Chronicles_Recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -41619,7 +43035,7 @@
    ],
    "pr": "sunset-port",
    "pre": false,
-   "rel": "v1.0.3",
+   "rel": "v1.0.4",
    "t": "Decompilation"
   },
   {
@@ -41752,7 +43168,7 @@
    ],
    "pr": "3DNewLand",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.7",
    "t": "Recompilation"
   },
   {
@@ -41770,6 +43186,25 @@
    "pr": "super-mario-3d-land-recompiled",
    "pre": false,
    "rel": "v1.1.11",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Unofficial native Nintendo Switch port of Super Mario 3D Land",
+   "g": "Super Mario 3D Land",
+   "id": "db:starboard-nx/sm3dl-switch",
+   "k": "starboard-nx/sm3dl-switch",
+   "lc": "2026-12-14T12:51:46Z",
+   "p": "3DS",
+   "po": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "pr": "sm3dl-switch",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -42143,7 +43578,7 @@
    ],
    "pr": "smb3",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.6.3",
    "t": "Recompilation"
   },
   {
@@ -42248,6 +43683,25 @@
    "pr": "smg2-reverse-engineering",
    "pre": true,
    "rel": "macos-preview-0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Static recompilation project for Super Mario Galaxy 2 (USA SB4E01, Europe SB4P01, and Japan SB4J01) using DolRecomp and ModernGekko (zero game files)",
+   "g": "Super Mario Galaxy 2",
+   "id": "db:vyzroh/smg2-recomp",
+   "k": "vyzroh/smg2-recomp",
+   "lc": "2026-12-14T00:46:36Z",
+   "p": "Wii",
+   "po": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "pr": "smg2-recomp",
+   "pre": false,
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -43198,6 +44652,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Experimental Super Volleyball Sega Genesis recompilation for Linux",
+   "g": "Super Volleyball",
+   "id": "db:zuhairamahdi/supervolleyballrecomp",
+   "k": "zuhairamahdi/supervolleyballrecomp",
+   "lc": "2026-12-14T09:31:50Z",
+   "p": "Mega Drive",
+   "po": [
+    "Linux"
+   ],
+   "pr": "SuperVolleyballRecomp",
+   "pre": false,
+   "rel": "0.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-05",
    "d": "",
    "g": "Superman Returns",
@@ -43211,6 +44682,23 @@
    ],
    "pr": "superman-returns-recomp",
    "pre": true,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Port nativo para PC de Superman Returns (Xbox 360): recompilação estática com a camada do port em Rust, otimizado para placas NVIDIA",
+   "g": "Superman Returns",
+   "id": "db:petermtps/superman-returns-pc",
+   "k": "petermtps/superman-returns-pc",
+   "lc": "2026-12-13T22:04:35Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "superman-returns-pc",
+   "pre": false,
    "rel": "v0.1.0",
    "t": "Recompilation"
   },
@@ -43343,7 +44831,7 @@
    ],
    "pr": "syphon-filter-3-recomp",
    "pre": true,
-   "rel": "v0.12.0",
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -43450,7 +44938,24 @@
    ],
    "pr": "taito-x-x2-online-app",
    "pre": false,
-   "rel": "v0.9.3",
+   "rel": "v0.9.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Port nativo para PC do Tales of Eternia (PS1) via PSXRecomp: instalador grafico, script de setup e fluxo de trabalho com IA. Traga sua propria copia do jogo.",
+   "g": "Tales of Eternia",
+   "id": "db:wilkipe/talesofeterniarecomp",
+   "k": "wilkipe/talesofeterniarecomp",
+   "lc": "2026-12-12T22:08:45Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "TalesOfEterniaRecomp",
+   "pre": false,
+   "rel": "files-2026-12-12",
    "t": "Recompilation"
   },
   {
@@ -43748,7 +45253,7 @@
    ],
    "pr": "Tekken4NativeRecomp",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -43891,6 +45396,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Static recompilation of Tenchu: Fatal Shadows (PS2) to native Windows. Very early, not playable. Bring your own game.",
+   "g": "Tenchu: Fatal Shadows",
+   "id": "db:adhd-tism/tenchu-fatal-shadows-recomp",
+   "k": "adhd-tism/tenchu-fatal-shadows-recomp",
+   "lc": "2026-12-14T05:39:09Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Tenchu-Fatal-Shadows-Recomp",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-10",
    "d": "Native port of the Tenchu: Shinobi Gaisen PS1 game.",
    "g": "Tenchu: Shinobi Gaisen",
@@ -43905,7 +45427,7 @@
    ],
    "pr": "tenchu-shinobi-gaisen-pc",
    "pre": false,
-   "rel": "v0.53.1",
+   "rel": "v0.55.0",
    "t": "Recompilation"
   },
   {
@@ -43944,6 +45466,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-11",
+   "d": "Development tracker for an unofficial native Windows x64 recompilation of Terminator: Dawn of Fate (PS2 PAL, SLES-50922).",
+   "g": "The Terminator: Dawn of Fate",
+   "id": "db:venomsnaketwitch/dawn-of-fate-recompiled",
+   "k": "venomsnaketwitch/dawn-of-fate-recompiled",
+   "lc": "2026-12-11T16:12:48Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "dawn-of-fate-recompiled",
+   "pre": true,
+   "rel": "v0.0.1-test.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-12-01",
    "d": "",
@@ -43959,7 +45498,7 @@
    ],
    "pr": "terra-diver-enhanced-edition",
    "pre": false,
-   "rel": "v0.4.50",
+   "rel": "v0.4.61",
    "t": "Recompilation"
   },
   {
@@ -44030,7 +45569,7 @@
    ],
    "pr": "TDEOD-XBERecomp",
    "pre": false,
-   "rel": "0.7.0",
+   "rel": "0.8.1",
    "t": "Recompilation"
   },
   {
@@ -44188,6 +45727,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Byte-matching decompilation & PC port of Tetris: The Grand Master",
+   "g": "Tetris: The Grand Master",
+   "id": "db:retro-meister/tgm-decomp",
+   "k": "retro-meister/tgm-decomp",
+   "lc": "2026-12-11T22:06:31Z",
+   "p": "Arcade",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "tgm-decomp",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "Play the PS4 party game That's You! on Mac and PC, with phones as controllers via a web page. Bring your own copy.",
    "g": "That's You!",
@@ -44254,6 +45812,23 @@
    "pr": "TIF2-Enhanced",
    "pre": true,
    "rel": "TIF2psx0-1-0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native Android (arm64-v8a) static recompilation port of Thousand Arms (PS1, 1998) with OpenGL ES 3.0 PGXP, Touch & Gamepad controls, Dual Audio (EN/JP), 116 Trophies, 100s Rewind, and 11-language localization.",
+   "g": "Thousand Arms",
+   "id": "db:santolege/thousandarmsandroid",
+   "k": "santolege/thousandarmsandroid",
+   "lc": "2026-12-13T13:23:06Z",
+   "p": "PS1",
+   "po": [
+    "Android"
+   ],
+   "pr": "ThousandArmsAndroid",
+   "pre": false,
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -44862,6 +46437,32 @@
   },
   {
    "ai": false,
+   "at": "2026-12-09",
+   "d": "",
+   "g": "Tokyo Bus Guide: Kyou kara Kimi mo Untenshu",
+   "games": [
+    {
+     "platform": "PS2",
+     "title": "Tokyo Bus Guide 2"
+    }
+   ],
+   "id": "db:qilin1066/tokyobusguide--qilinrecomp",
+   "k": "qilin1066/tokyobusguide--qilinrecomp",
+   "lc": "2026-12-13T21:04:07Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "Android"
+   ],
+   "pr": "TokyoBusGuide--QilinRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-10",
    "d": "Tokyo Jungle Recomp",
    "g": "Tokyo Jungle",
@@ -44892,6 +46493,23 @@
    "pr": "TMSRecomp",
    "pre": false,
    "rel": "v0.2.7-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "An unofficial ARM64 Android port of the Nintendo Switch version of Tokyo Xanadu eX+, powered by binary recompilation, an integrated compatibility runtime, Vulkan rendering and a dedicated game-themed frontend.",
+   "g": "Tokyo Xanadu eX+",
+   "id": "db:betax24/tokyo-xanadu-ex-plus-native-android-port",
+   "k": "betax24/tokyo-xanadu-ex-plus-native-android-port",
+   "lc": "2026-12-13T17:13:33Z",
+   "p": "Switch",
+   "po": [
+    "Android"
+   ],
+   "pr": "Tokyo-Xanadu-eX-Plus-Native-Android-Port",
+   "pre": false,
+   "rel": "v1.1",
    "t": "Recompilation"
   },
   {
@@ -44980,6 +46598,23 @@
    "pr": "tom-jerry-war-of-the-whiskers-pc",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "Tom and Jerry in War of the Whiskers",
+   "id": "db:ricky69gameplays69caballo/wotw-pc-port",
+   "k": "ricky69gameplays69caballo/wotw-pc-port",
+   "lc": "2026-12-13T06:54:41Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "wotw-pc-port",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -45484,7 +47119,7 @@
    ],
    "pr": "THUG2-Recompiled",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -45566,7 +47201,7 @@
    ],
    "pr": "TopGear3000-Recompiled",
    "pre": true,
-   "rel": "v0.1.0-beta",
+   "rel": "v0.2.3-beta",
    "t": "Recompilation"
   },
   {
@@ -45754,6 +47389,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Toy Commander (Dreamcast): behavior-verified decompilation (not byte-matching), native Windows port on Direct3D 11 via PortPipeline, and GHQ tools. No game data.",
+   "g": "Toy Commander",
+   "id": "db:phangrade-ports/toycommander_dc_nativeport",
+   "k": "phangrade-ports/toycommander_dc_nativeport",
+   "lc": "2026-10-18T01:23:40Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ToyCommander_DC_NativePort",
+   "pre": true,
+   "rel": "v0.1.2-preview",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-21",
    "d": "Static recompilations of Toy Commander (Dreamcast, 1999) and Toy Racer (Dreamcast, 2000) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
    "g": "Toy Commander",
@@ -45916,6 +47568,23 @@
    "pr": "treasures-of-the-deep-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Native Windows port of Trials HD (Xbox 360) by static recompilation. Bring your own game files.",
+   "g": "Trials HD",
+   "id": "db:jadekitten/trials-hd-recomp",
+   "k": "jadekitten/trials-hd-recomp",
+   "lc": "2026-12-13T02:52:16Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "trials-hd-recomp",
+   "pre": true,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -46231,7 +47900,7 @@
    "po": [],
    "pr": "Undisputed3-NX",
    "pre": true,
-   "rel": "v0.150.0",
+   "rel": "v0.171.0",
    "t": "Recompilation"
   },
   {
@@ -46629,6 +48298,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Unreal Championship (Xbox, 2002) running natively on Windows by static recompilation. Bring your own disc image: the setup builds the game on your PC.",
+   "g": "Unreal Championship",
+   "id": "db:grabisoft/unrealchampionshippc",
+   "k": "grabisoft/unrealchampionshippc",
+   "lc": "2026-12-12T01:35:12Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "UnrealChampionshipPC",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-30",
    "d": "Native Linux port of Unreal Championship 2 (Xbox) by static recompilation. Bring your own disc; no game data included.",
    "g": "Unreal Championship 2: The Liandri Conflict",
@@ -46642,6 +48328,24 @@
    "pr": "uc2-linux",
    "pre": false,
    "rel": "v1.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Dreamcast Unreal Tournament recompiled for Windows and Linux. True 16:9, up to 4K, dual sticks and local split-screen. Requires your own NTSC-U disc image.",
+   "g": "Unreal Tournament",
+   "id": "db:djultra64/unreal-tournament-dc-recomp",
+   "k": "djultra64/unreal-tournament-dc-recomp",
+   "lc": "2026-12-13T20:01:09Z",
+   "p": "Dreamcast",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Unreal-Tournament-DC-Recomp",
+   "pre": true,
+   "rel": "v0.5.0",
    "t": "Recompilation"
   },
   {
@@ -46748,26 +48452,6 @@
    "pr": "VagrantStory-Port",
    "pre": true,
    "rel": "v0.5.2",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-16",
-   "d": "The project took its downloads down. It comes back the moment a new one is posted.",
-   "g": "Vagrant Story",
-   "id": "db:rakuensoftware/vagrant",
-   "k": "rakuensoftware/vagrant",
-   "lc": "2026-12-05T15:36:24Z",
-   "p": "PS1",
-   "po": [
-    "macOS",
-    "Android",
-    "Linux",
-    "Windows"
-   ],
-   "pr": "vagrant",
-   "pre": true,
-   "rel": "v0.1.0-preview.main.47536638403",
    "t": "Recompilation"
   },
   {
@@ -46964,7 +48648,7 @@
    ],
    "pr": "recompful-joe",
    "pre": false,
-   "rel": "v1.2",
+   "rel": "v1.3",
    "t": "Recompilation"
   },
   {
@@ -47281,7 +48965,7 @@
    ],
    "pr": "model1-recomps",
    "pre": false,
-   "rel": "v0.12.1",
+   "rel": "v0.13.1",
    "t": "Recompilation"
   },
   {
@@ -47510,24 +49194,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-07",
-   "d": "Warcraft II reimplemented from scratch: a complete engine with both the PlayStation and PC editions, played from your own discs on RP2350 boards (FRANK, Olimex, Adafruit Fruit Jam and more), macOS and Windows",
-   "g": "Warcraft II: The Dark Saga",
-   "id": "db:rh1tech/frank-war2",
-   "k": "rh1tech/frank-war2",
-   "lc": "2026-11-29T11:45:19Z",
-   "p": "PS1",
-   "po": [
-    "Windows",
-    "macOS"
-   ],
-   "pr": "frank-war2",
-   "pre": false,
-   "rel": "v1.01",
-   "t": "Reimplementation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-28",
    "d": "Unofficial static recompilation of Wario Blast Featuring Bomberman! (Game Boy / Super Game Boy, 1994) - bring your own ROM",
    "g": "Wario Blast Featuring Bomberman!",
@@ -47748,6 +49414,23 @@
    "pr": "The-Warriors-Xbox-Recomp",
    "pre": false,
    "rel": "v0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Warriors Orochi (PS2) for Windows, built from your own disc with Recomp Cook",
+   "g": "Warriors Orochi",
+   "id": "db:pkiesshauer/warriors-orochi-recomp-cook",
+   "k": "pkiesshauer/warriors-orochi-recomp-cook",
+   "lc": "2026-12-13T14:43:04Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "warriors-orochi-recomp-cook",
+   "pre": false,
+   "rel": "v1.5.1",
    "t": "Recompilation"
   },
   {
@@ -48074,7 +49757,7 @@
    ],
    "pr": "WiiSports-WiiPlay--QilinRecomp",
    "pre": false,
-   "rel": "v0.2.4",
+   "rel": "v0.2.5",
    "t": "Recompilation"
   },
   {
@@ -48523,7 +50206,7 @@
    ],
    "pr": "WRC-Recomp",
    "pre": true,
-   "rel": "v0.1.6",
+   "rel": "v0.1.8",
    "t": "Recompilation"
   },
   {
@@ -48677,7 +50360,7 @@
    ],
    "pr": "SvR2009Rewrite",
    "pre": false,
-   "rel": "v2026.12.07",
+   "rel": "v2026.12.13",
    "t": "Recompilation"
   },
   {
@@ -49123,7 +50806,7 @@
    ],
    "pr": "XC2-PC-PORT",
    "pre": false,
-   "rel": "v1.0.5",
+   "rel": "v1.0.6",
    "t": "Recompilation"
   },
   {
@@ -49162,6 +50845,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Xenoblade Chronicles 3 - Switch 2 Edition native PS5 recompilation port (GPL-3.0-or-later, no game data)",
+   "g": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+   "id": "db:cloudiny/xc3n2-ps5-recomp",
+   "k": "cloudiny/xc3n2-ps5-recomp",
+   "lc": "2026-12-12T19:22:53Z",
+   "p": "Switch 2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "xc3n2-ps5-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "Static recompilation of Xenoblade Chronicles 3 – Nintendo Switch 2 Edition to native Linux & Windows + Vulkan",
    "g": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
@@ -49192,7 +50893,7 @@
    ],
    "pr": "XC3-PC-PORT",
    "pre": false,
-   "rel": "v1.0.6",
+   "rel": "v1.0.7",
    "t": "Recompilation"
   },
   {
@@ -49244,7 +50945,7 @@
    ],
    "pr": "XC1-PC-PORT",
    "pre": false,
-   "rel": "v1.0.5",
+   "rel": "v1.0.6",
    "t": "Recompilation"
   },
   {
@@ -49278,7 +50979,7 @@
    ],
    "pr": "XCX-PC-PORT",
    "pre": false,
-   "rel": "v1.0.6",
+   "rel": "v1.0.7",
    "t": "Recompilation"
   },
   {
@@ -49357,6 +51058,35 @@
    "pr": "Weltall",
    "pre": false,
    "rel": "v1.0.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Unofficial PC port of the Xenosaga trilogy",
+   "g": "Xenosaga Episode I: Der Wille zur Macht",
+   "games": [
+    {
+     "platform": "PS2",
+     "title": "Xenosaga Episode II: Jenseits von Gut und Böse"
+    },
+    {
+     "platform": "PS2",
+     "title": "Xenosaga Episode III: Also sprach Zarathustra"
+    }
+   ],
+   "id": "db:opokxeno/project-zohar",
+   "k": "opokxeno/project-zohar",
+   "lc": "2026-12-13T18:09:19Z",
+   "p": "PS2",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "project-zohar",
+   "pre": false,
+   "rel": "0.1.5",
    "t": "Recompilation"
   },
   {
@@ -49539,7 +51269,7 @@
    ],
    "pr": "YoshisSafariRecomp",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -49556,7 +51286,7 @@
    ],
    "pr": "yoshis-story-recomp",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -49743,6 +51473,23 @@
    "pr": "zak-wiki-recomp",
    "pre": false,
    "rel": "v0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Recompilation of Hoverbat's Zelda II Enhanced for Android, with some additions.",
+   "g": "Zelda II: The Adventure of Link",
+   "id": "db:nelynes/z2e-plus",
+   "k": "nelynes/z2e-plus",
+   "lc": "2026-12-14T03:48:18Z",
+   "p": "NES",
+   "po": [
+    "Android"
+   ],
+   "pr": "Z2E-Plus",
+   "pre": true,
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
