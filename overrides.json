@@ -1,7 +1,7 @@
 {
   "format": "port-watch-overrides",
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "projects": {
     "0c0de/splatterhouse-decomp": {
       "_game": "Splatterhouse (2010)",
@@ -734,6 +734,7 @@
       ]
     },
     "gerisson1996/gow-collection-nx": {
+      "_game": "God of War",
       "platform": "PS Vita",
       "games": [
         {
@@ -1048,6 +1049,7 @@
       "title": "R4: Ridge Racer Type 4"
     },
     "kiltedkernel/cogbox-trilogy": {
+      "_game": "Gears of War 3",
       "games": [
         {
           "title": "Gears of War",
@@ -1100,6 +1102,7 @@
       ]
     },
     "leoncon99/spyro-recomp-trilogy": {
+      "_game": "Spyro the Dragon",
       "games": [
         {
           "title": "Spyro 2: Ripto's Rage!",
@@ -1416,7 +1419,10 @@
           "title": "Fire Emblem: Fortune's Weave",
           "platform": "Switch 2"
         }
-      ]
+      ],
+      "gameCovers": {
+        "Fire Emblem: Fortune's Weave": "https://cdn2.steamgriddb.com/thumb/5b5e26b3ca72e2f8ea8bf8bdea28d048.jpg"
+      }
     },
     "madelrandel-blip/nfsmw-recompiled": {
       "title": "Need for Speed: Most Wanted (2005)",
@@ -1689,6 +1695,11 @@
     "mercurialw0rld/rb3deluxe-pcport": {
       "title": "Rock Band 3",
       "note": "Rock Band 3 Deluxe mod."
+    },
+    "metrist38/fefw-recomp": {
+      "_game": "Fire Emblem: Fortune's Weave",
+      "cover": "https://cdn2.steamgriddb.com/thumb/5b5e26b3ca72e2f8ea8bf8bdea28d048.jpg",
+      "groupCover": true
     },
     "middleducky/hp-ps-xbox-recomp": {
       "_game": "Harry Potter and the Sorcerer's Stone",
@@ -2147,6 +2158,7 @@
       ]
     },
     "originalswayze/streets-of-rage-collection-recomp": {
+      "_game": "Streets of Rage",
       "games": [
         {
           "title": "Streets of Rage 2",
@@ -2176,6 +2188,7 @@
       "note": "The 2005 game, not the 2012 one"
     },
     "pablovsouza/typex2-recomp": {
+      "_game": "The King of Fighters XII",
       "games": [
         {
           "title": "The King of Fighters XIII",
@@ -2265,6 +2278,7 @@
       "title": "007: Nightfire"
     },
     "pascalpixel/alchemy": {
+      "_game": "Golden Sun",
       "games": [
         {
           "title": "Golden Sun: The Lost Age",
@@ -2515,6 +2529,7 @@
       "platform": "Xbox (original)"
     },
     "sat-r/sa2": {
+      "_game": "Sonic Advance 2",
       "games": [
         {
           "title": "Sonic Advance",
@@ -2654,6 +2669,7 @@
       ]
     },
     "snuri00/psp-web-recomp": {
+      "_game": "God of War: Chains of Olympus",
       "games": [
         {
           "title": "God of War: Ghost of Sparta",
@@ -3054,6 +3070,7 @@
       "note": "Fan game, not a port of a retail game"
     },
     "tmcleroy/cps2recomp": {
+      "_game": "Street Fighter Alpha 2",
       "games": [
         {
           "title": "Super Puzzle Fighter II Turbo",
@@ -3509,6 +3526,13 @@
     },
     "zippingrocks/destroy-all-humans-2005-static-recompilation": {
       "title": "Destroy All Humans! (2005)"
+    },
+    "zorde23/uncharted_collection_pc": {
+      "cover": "https://cdn2.steamgriddb.com/thumb/6b36339afe9ff0d156ad56f6c3fd11a0.jpg",
+      "gameCovers": {
+        "Uncharted 2: Among Thieves": "https://cdn2.steamgriddb.com/thumb/1d6342347f13d911514e45ecb02786a6.jpg",
+        "Uncharted 3: Drake's Deception": "https://cdn2.steamgriddb.com/thumb/c77fe938475d68aecc38d2a49400979b.jpg"
+      }
     }
   },
   "added": {
