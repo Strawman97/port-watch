@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:29:57+00:00",
+ "generated": "2026-12-15T11:59:36+00:00",
  "projects": [
   {
    "ai": false,
@@ -731,6 +731,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+   "g": "Adventure Island II",
+   "id": "db:davlink/egg-island",
+   "k": "davlink/egg-island",
+   "lc": "2026-12-15T02:02:21Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "egg-island",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-27",
    "d": "The Adventures of Batman and Robin (Genesis) as a native PC game, from a full decompilation: widescreen, high frame rate, no sprite flicker. Bring your own ROM.",
@@ -745,7 +762,7 @@
    ],
    "pr": "batmanrobin-pc",
    "pre": false,
-   "rel": "v1.3",
+   "rel": "v1.4",
    "t": "Decompilation"
   },
   {
@@ -803,7 +820,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-28",
    "d": "Aggressive Inline Xbox Recomp Project",
    "g": "Aggressive Inline",
@@ -1017,6 +1034,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
+   "g": "Alien Trilogy",
+   "id": "db:atlantean98/alien-trilogy-enhanced-version",
+   "k": "atlantean98/alien-trilogy-enhanced-version",
+   "lc": "2026-12-10T16:31:02Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Alien-Trilogy-Enhanced-Version",
+   "pre": true,
+   "rel": "v0.9.7.1-beta",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-21",
    "d": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
    "g": "Alien Trilogy",
@@ -1083,7 +1117,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-14",
    "d": "Alienation PS4 running natively on Windows and Linux/Steam Deck with Vulkan, 4K, True Ultrawide, high-refresh presentation, local and online co-op for up to 4 players",
    "g": "Alienation",
@@ -1322,7 +1356,7 @@
    ],
    "pr": "AMPEDUP",
    "pre": false,
-   "rel": "v1.0",
+   "rel": "v1.1",
    "t": "Recompilation"
   },
   {
@@ -1432,7 +1466,7 @@
    "t": "Decompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-03",
    "d": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
    "g": "Animal Crossing: New Horizons",
@@ -1819,7 +1853,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-28",
    "d": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon.",
    "g": "Army Men: Sarge's Heroes",
@@ -2147,7 +2181,7 @@
    ],
    "pr": "Axelay-RECOMP_CO-OP",
    "pre": false,
-   "rel": "Axelay",
+   "rel": "Axelay_V1.3",
    "t": "Recompilation"
   },
   {
@@ -2217,6 +2251,40 @@
    "pr": "BackbreakerRecomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Project Vestroia - static recompilation of Bakugan: Battle Brawlers (Xbox 360) for PC. Source only: no game files.",
+   "g": "Bakugan: Battle Brawlers",
+   "id": "db:higor046/project-vestroia",
+   "k": "higor046/project-vestroia",
+   "lc": "2026-12-14T16:31:01Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "project-vestroia",
+   "pre": false,
+   "rel": "alfa-01",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "Native iPhone and iPad port of Bakugan: Battle Brawlers (PS3, BLES00758 PAL) built with static PPU and SPU recompilation for ARM64. Features Metal rendering, optional MetalFX upscaling, touch controls, controller support, gyroscope aiming and a browser-based ROMFS builder.",
+   "g": "Bakugan: Battle Brawlers",
+   "id": "db:mauryln/bakugan-battle-brawlers-ios-recomp",
+   "k": "mauryln/bakugan-battle-brawlers-ios-recomp",
+   "lc": "2026-12-15T00:08:22Z",
+   "p": "PS3",
+   "po": [
+    "iOS"
+   ],
+   "pr": "Bakugan-Battle-Brawlers-iOS-recomp",
+   "pre": false,
+   "rel": "v1.0.18",
    "t": "Recompilation"
   },
   {
@@ -2427,7 +2495,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-29",
    "d": "Recompilation for 3DS",
    "g": "Banjo-Tooie",
@@ -2495,7 +2563,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-11-02",
    "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
    "g": "Baroque",
@@ -3651,7 +3719,7 @@
    ],
    "pr": "NightwatchCoop",
    "pre": false,
-   "rel": "v0.3.4-beta.3",
+   "rel": "v0.3.4-beta.2",
    "t": "Recompilation"
   },
   {
@@ -4261,7 +4329,7 @@
    ],
    "pr": "Hellmouth",
    "pre": false,
-   "rel": "v0.5.2",
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -4509,7 +4577,7 @@
    ],
    "pr": "bpr_nx2android",
    "pre": false,
-   "rel": "v2.0.1",
+   "rel": "v2.0.2",
    "t": "Recompilation"
   },
   {
@@ -4566,7 +4634,7 @@
    ],
    "pr": "OpenGroove",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -4841,7 +4909,7 @@
    ],
    "pr": "CaptainRecomp",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -4964,7 +5032,7 @@
    ],
    "pr": "RamaPort",
    "pre": false,
-   "rel": "v1.0.5",
+   "rel": "v1.0.8",
    "t": "Recompilation"
   },
   {
@@ -5215,7 +5283,7 @@
    ],
    "pr": "CHDPS3Recomp",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -5372,7 +5440,7 @@
    ],
    "pr": "catherinefullbody",
    "pre": false,
-   "rel": "v2.0.3",
+   "rel": "v2.0.4",
    "t": "Recompilation"
   },
   {
@@ -5603,6 +5671,23 @@
    "pr": "Triggered-Chrono-RecompHD2D",
    "pre": true,
    "rel": "v0.1.0-alpha.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "PlayStation Vita port of Egg of Time — native static recompilation of Chrono Trigger (Nintendo DS)",
+   "g": "Chrono Trigger",
+   "id": "db:hctrrb/egg-of-time-vita",
+   "k": "hctrrb/egg-of-time-vita",
+   "lc": "2026-12-14T19:32:50Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "egg-of-time-vita",
+   "pre": false,
+   "rel": "v0.5",
    "t": "Recompilation"
   },
   {
@@ -6011,7 +6096,7 @@
    ],
    "pr": "conan-recomp",
    "pre": false,
-   "rel": "v0.1.7",
+   "rel": "v0.1.9",
    "t": "Recompilation"
   },
   {
@@ -6405,7 +6490,25 @@
    ],
    "pr": "CrackdownRewrite",
    "pre": false,
-   "rel": "v2026.11.26",
+   "rel": "v2026.12.14",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Crackdown: The Agency Edition • Unofficial PC recompilation for Windows and native Linux, built with Xbox360XEXRecomp by TGP482 and contributors. Requires your own Xbox 360 game files.",
+   "g": "Crackdown",
+   "id": "db:linkssy2/crackdown-the-agency-edition",
+   "k": "linkssy2/crackdown-the-agency-edition",
+   "lc": "2026-12-14T18:23:42Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Crackdown-The-Agency-Edition",
+   "pre": false,
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -6775,7 +6878,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
    "g": "Crash Team Racing",
@@ -6981,7 +7084,7 @@
    ],
    "pr": "Crimson-Skies-High-Road-To-Revenge-Repo",
    "pre": false,
-   "rel": "v1.21.0",
+   "rel": "v1.22.0",
    "t": "Recompilation"
   },
   {
@@ -7099,7 +7202,7 @@
    ],
    "pr": "crusader-of-centy-recomp",
    "pre": false,
-   "rel": "v1.1",
+   "rel": "v1.2",
    "t": "Recompilation"
   },
   {
@@ -7399,7 +7502,7 @@
    ],
    "pr": "darksector-recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.3",
    "t": "Recompilation"
   },
   {
@@ -7599,12 +7702,6 @@
    "at": "2026-11-14",
    "d": "Static recompilation of Dave Mirra Freestyle BMX (PS1) for Windows. Bring your own disc image.",
    "g": "Dave Mirra Freestyle BMX",
-   "games": [
-    {
-     "platform": "PS1",
-     "title": "Dave Mirra Freestyle BMX: Maximum Remix"
-    }
-   ],
    "id": "db:adhd-tism/dave-mirra-recomp",
    "k": "adhd-tism/dave-mirra-recomp",
    "lc": "2026-11-15T08:11:26Z",
@@ -7685,7 +7782,7 @@
    ],
    "pr": "Dave-Mirra-Maximum-Remix-Recomp",
    "pre": false,
-   "rel": "v1.2.13",
+   "rel": "v1.2.14",
    "t": "Recompilation"
   },
   {
@@ -7701,6 +7798,23 @@
    "pr": "DaytonaArm",
    "pre": false,
    "rel": "v1.2.0-arm64",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Daytona USA - Saturn PC Port ",
+   "g": "Daytona USA",
+   "id": "db:danisandoval/hornet",
+   "k": "danisandoval/hornet",
+   "lc": "2026-12-14T20:54:50Z",
+   "p": "Saturn",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Hornet",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -7768,23 +7882,6 @@
    ],
    "pr": "DC-PS5",
    "pre": false,
-   "rel": "v0.1.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-01",
-   "d": "",
-   "g": "Dead or Alive",
-   "id": "db:3dge7161/jiggle-or-physics",
-   "k": "3dge7161/jiggle-or-physics",
-   "lc": "2026-09-28T22:15:13Z",
-   "p": "PS1",
-   "po": [
-    "Windows"
-   ],
-   "pr": "Jiggle-or-Physics",
-   "pre": true,
    "rel": "v0.1.0",
    "t": "Recompilation"
   },
@@ -8324,7 +8421,7 @@
    ],
    "pr": "Regaliant",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -8616,7 +8713,7 @@
    ],
    "pr": "devils-third-recomp",
    "pre": false,
-   "rel": "v0.2.4",
+   "rel": "v0.2.5",
    "t": "Recompilation"
   },
   {
@@ -8685,7 +8782,7 @@
    ],
    "pr": "NSD3Recomp",
    "pre": true,
-   "rel": "v0.4.47",
+   "rel": "v0.4.63",
    "t": "Recompilation"
   },
   {
@@ -9184,7 +9281,7 @@
    ],
    "pr": "doc-recomp",
    "pre": true,
-   "rel": "v0.1.3",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -9995,7 +10092,7 @@
    ],
    "pr": "Nacho-recomp",
    "pre": false,
-   "rel": "v0.1.3",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -10973,7 +11070,7 @@
    ],
    "pr": "Drakan2PC",
    "pre": false,
-   "rel": "v0.1.88",
+   "rel": "v0.1.89",
    "t": "Recompilation"
   },
   {
@@ -11733,7 +11830,7 @@
    ],
    "pr": "ebaouendan_musiclives",
    "pre": true,
-   "rel": "v1.3.3",
+   "rel": "v1.3.4",
    "t": "Recompilation"
   },
   {
@@ -12233,7 +12330,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-07",
    "d": "F-Zero GX built from its decompilation as a native PC program, with Piconet's online races.",
    "g": "F-Zero GX",
@@ -12504,7 +12601,7 @@
    ],
    "pr": "FZFr",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -12877,7 +12974,7 @@
    ],
    "pr": "fightnight-recomp",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.10",
    "t": "Recompilation"
   },
   {
@@ -13285,7 +13382,7 @@
    ],
    "pr": "red-wings",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -13336,7 +13433,7 @@
    ],
    "pr": "FinalFantasyMysticQuestSNESRecomp",
    "pre": true,
-   "rel": "v0.5.2",
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -14004,7 +14101,7 @@
    ],
    "pr": "fmx64",
    "pre": false,
-   "rel": "v0.3.14",
+   "rel": "v0.3.16",
    "t": "Recompilation"
   },
   {
@@ -14042,7 +14139,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-04",
    "d": "Forza Motorsport 4, on your PC, with tons of added content.",
    "g": "Forza Motorsport 4",
@@ -14055,7 +14152,7 @@
    ],
    "pr": "FM4ever",
    "pre": false,
-   "rel": "v0.7.6",
+   "rel": "v0.7.7",
    "t": "Recompilation"
   },
   {
@@ -14398,7 +14495,7 @@
    ],
    "pr": "Project-Gauntlet",
    "pre": false,
-   "rel": "v0.2.14",
+   "rel": "v0.2.16",
    "t": "Recompilation"
   },
   {
@@ -14630,7 +14727,7 @@
    ],
    "pr": "geometry-wars-retro-evolved-2-online",
    "pre": false,
-   "rel": "v1.4.2",
+   "rel": "v1.5.0",
    "t": "Recompilation"
   },
   {
@@ -14888,6 +14985,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "God of War Collection",
+   "id": "db:luisxl15/god-of-war-hd-collection-android-port",
+   "k": "luisxl15/god-of-war-hd-collection-android-port",
+   "lc": "2026-12-12T03:41:05Z",
+   "p": "PS3",
+   "po": [
+    "Android"
+   ],
+   "pr": "GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT",
+   "pre": false,
+   "rel": "v0.1.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-08",
    "d": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy.",
    "g": "God of War Collection",
@@ -14900,7 +15014,7 @@
    ],
    "pr": "gowc-pc",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.6",
    "t": "Decompilation"
   },
   {
@@ -15022,6 +15136,23 @@
    "pr": "SoS-PS5",
    "pre": false,
    "rel": "sos-v0.4.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "",
+   "g": "The Godfather: The Game",
+   "id": "db:neo-recomp/the-godfather-recomp",
+   "k": "neo-recomp/the-godfather-recomp",
+   "lc": "2026-12-14T19:07:40Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "The-Godfather-Recomp",
+   "pre": false,
+   "rel": "v0.1.0-alpha.2",
    "t": "Recompilation"
   },
   {
@@ -15304,7 +15435,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-07",
    "d": "GoldeneyeMP: a native PC port built from the decompilation, with online multiplayer. Bring your own ROM. · Discord: https://discord.gg/RSKcUhEQvj",
    "g": "GoldenEye 007",
@@ -15317,7 +15448,7 @@
    ],
    "pr": "GoldeneyeMP",
    "pre": false,
-   "rel": "v1.1.1",
+   "rel": "v1.0.1",
    "t": "Decompilation"
   },
   {
@@ -15766,7 +15897,7 @@
    ],
    "pr": "Gran-Turismo-4-ReGPU",
    "pre": false,
-   "rel": "v0.4.6-beta",
+   "rel": "v0.6.6-beta",
    "t": "Decompilation"
   },
   {
@@ -15817,7 +15948,7 @@
    ],
    "pr": "Project-Grand-Tourer-Advanced",
    "pre": false,
-   "rel": "v20261211-1215",
+   "rel": "v20261215-0146",
    "t": "Recompilation"
   },
   {
@@ -16099,6 +16230,24 @@
    "pr": "PSPRecomp",
    "pre": false,
    "rel": "",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "A native port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590) for Windows, Linux and macOS: the game's code recompiled to C++, drawn natively. Bring your own disc.",
+   "g": "Grand Theft Auto: Vice City Stories",
+   "id": "db:minty1804/miami-stories-recompiled",
+   "k": "minty1804/miami-stories-recompiled",
+   "lc": "2026-12-14T18:01:13Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "miami-stories-recompiled",
+   "pre": false,
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -17093,7 +17242,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-19",
    "d": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
    "g": ".hack",
@@ -17345,7 +17494,7 @@
    ],
    "pr": "halo-3-odst",
    "pre": false,
-   "rel": "v0.1.3",
+   "rel": "v0.2.5",
    "t": "Recompilation"
   },
   {
@@ -18263,7 +18412,7 @@
    ],
    "pr": "hook-arcade-recomp",
    "pre": false,
-   "rel": "v0.5.1",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -18872,7 +19021,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-14",
    "d": "Static recompilation of Illbleed (Dreamcast, USA) for Windows. Bring your own disc.",
    "g": "Illbleed",
@@ -18885,7 +19034,7 @@
    ],
    "pr": "STILLBLEED",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -19314,7 +19463,7 @@
    ],
    "pr": "infected-vita",
    "pre": false,
-   "rel": "v2.0",
+   "rel": "v2.1.1",
    "t": "Recompilation"
   },
   {
@@ -19582,7 +19731,7 @@
    ],
    "pr": "offroad-recomp",
    "pre": false,
-   "rel": "v0.5.3",
+   "rel": "v0.5.5",
    "t": "Recompilation"
   },
   {
@@ -19668,7 +19817,7 @@
    ],
    "pr": "jsp-vs-ex",
    "pre": true,
-   "rel": "v0.7.1",
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -20014,6 +20163,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-15",
+   "d": "PC source port of Jet Set Radio Future",
+   "g": "Jet Set Radio Future",
+   "id": "db:2jet2set/jet2",
+   "k": "2jet2set/jet2",
+   "lc": "2026-12-12T07:44:22Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "pr": "Jet2",
+   "pre": false,
+   "rel": "v0.9.0",
+   "t": "Source Port"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "Jet Set Radio Future — xbox recomp",
    "g": "Jet Set Radio Future",
@@ -20103,7 +20271,7 @@
    ],
    "pr": "ReJet",
    "pre": true,
-   "rel": "v0.7.1",
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -20390,7 +20558,7 @@
    ],
    "pr": "KOn-Houkago-Live-Recompiled",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -20823,7 +20991,7 @@
    ],
    "pr": "killzone-shadowfall-owl",
    "pre": false,
-   "rel": "v1.0.4",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -21058,7 +21226,7 @@
    ],
    "pr": "kofxi-port",
    "pre": false,
-   "rel": "v9.12.1",
+   "rel": "v9.6",
    "t": "Recompilation"
   },
   {
@@ -21286,7 +21454,7 @@
    ],
    "pr": "mass-attack-recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -21932,7 +22100,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-21",
    "d": "Open source PC port of Soul Reaver, which reincorporates originally planned features for the game.",
    "g": "Legacy of Kain: Soul Reaver",
@@ -22082,7 +22250,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-20",
    "d": "Reverse-engineering Legend of Legaia (PSX, 1999): Ghidra-traced format documentation, Rust extractors for every asset on the disc, and an engine reimplementation targeting wgpu/SDL3 with optional WASM.  BYO-disc model, no assets distributed.",
    "g": "Legend of Legaia",
@@ -22097,7 +22265,7 @@
    ],
    "pr": "legend-of-legaia-re",
    "pre": false,
-   "rel": "v1.58.1",
+   "rel": "v1.59.0",
    "t": "Reimplementation"
   },
   {
@@ -22434,7 +22602,7 @@
    ],
    "pr": "WildWinds",
    "pre": false,
-   "rel": "0.2.0",
+   "rel": "0.2.1",
    "t": "Recompilation"
   },
   {
@@ -22485,7 +22653,7 @@
    ],
    "pr": "eow-ps5-recomp",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.5",
    "t": "Recompilation"
   },
   {
@@ -23257,7 +23425,7 @@
    ],
    "pr": "top",
    "pre": false,
-   "rel": "v1.5.0",
+   "rel": "v1.6.0",
    "t": "Recompilation"
   },
   {
@@ -23291,7 +23459,7 @@
    ],
    "pr": "PH-PC-Recomp",
    "pre": false,
-   "rel": "v0.9.5",
+   "rel": "v0.9.6",
    "t": "Recompilation"
   },
   {
@@ -23401,7 +23569,7 @@
    ],
    "pr": "MacNativeGames",
    "pre": true,
-   "rel": "launcher-v1.2.5",
+   "rel": "launcher-v1.2.6",
    "t": "Recompilation"
   },
   {
@@ -25126,7 +25294,7 @@
    ],
    "pr": "Arcade-GDX",
    "pre": false,
-   "rel": "v1.0.18",
+   "rel": "v1.0.20",
    "t": "Recompilation"
   },
   {
@@ -25196,7 +25364,7 @@
    ],
    "pr": "MKDSrust",
    "pre": false,
-   "rel": "v2.6.1",
+   "rel": "v2.6.4",
    "t": "Recompilation"
   },
   {
@@ -26191,7 +26359,7 @@
    ],
    "pr": "MM7Recomp",
    "pre": false,
-   "rel": "v1.1.2",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -26243,7 +26411,7 @@
    ],
    "pr": "MM8Recomp",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.7",
    "t": "Recompilation"
   },
   {
@@ -26392,7 +26560,7 @@
    ],
    "pr": "MMVRecomp",
    "pre": true,
-   "rel": "v0.5.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -27824,7 +27992,7 @@
    ],
    "pr": "show-pc-launcher",
    "pre": false,
-   "rel": "v1.9.8",
+   "rel": "v1.9.10",
    "t": "Recompilation"
   },
   {
@@ -27841,7 +28009,7 @@
    ],
    "pr": "show23-pc",
    "pre": true,
-   "rel": "set-v0.3.0-beta.8",
+   "rel": "set-v0.3.0-beta.7",
    "t": "Recompilation"
   },
   {
@@ -27858,7 +28026,7 @@
    ],
    "pr": "show24-pc",
    "pre": true,
-   "rel": "set-v0.1.8-beta.6",
+   "rel": "set-v0.1.8-beta.9",
    "t": "Recompilation"
   },
   {
@@ -28140,7 +28308,7 @@
    ],
    "pr": "MHGURecomp-iOS",
    "pre": false,
-   "rel": "0.22.2.1",
+   "rel": "0.22.4.1",
    "t": "Recompilation"
   },
   {
@@ -29278,6 +29446,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Port não oficial do game Naruto Ultimate Ninja 5 de PS2 para PC!",
+   "g": "Naruto: Ultimate Ninja 5",
+   "id": "db:rdaoficial/ultimateninja5recomp",
+   "k": "rdaoficial/ultimateninja5recomp",
+   "lc": "2026-12-14T17:03:24Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ultimateninja5recomp",
+   "pre": true,
+   "rel": "1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-29",
    "d": "Experimental Naruto Ultimate Ninja Storm PS3 recompilation port for Windows/D3D12. Sources and tools only.",
    "g": "Naruto: Ultimate Ninja Storm",
@@ -29606,7 +29791,7 @@
    ],
    "pr": "xbox-sports-recomp",
    "pre": false,
-   "rel": "v0.7.5",
+   "rel": "v0.7.7",
    "t": "Recompilation"
   },
   {
@@ -30059,6 +30244,23 @@
    "pr": "neodriftout",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-29",
+   "d": "A static recompilation of Neon Genesis Evangelion (新世紀エヴァンゲリオン) into a native Windows program, built with N64Recomp.",
+   "g": "Neon Genesis Evangelion",
+   "id": "db:evaa-01/adam",
+   "k": "evaa-01/adam",
+   "lc": "2026-10-13T16:30:30Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "adam",
+   "pre": false,
+   "rel": "0.1.1",
    "t": "Recompilation"
   },
   {
@@ -30826,7 +31028,7 @@
    ],
    "pr": "xbox-og-ninja-x-doa-pc-launcher-release",
    "pre": false,
-   "rel": "v1.1.0",
+   "rel": "v1.1.1",
    "t": "Recompilation"
   },
   {
@@ -31475,7 +31677,7 @@
    ],
    "pr": "pt-pc",
    "pre": false,
-   "rel": "v1.1.3",
+   "rel": "v1.1.4",
    "t": "Recompilation"
   },
   {
@@ -31884,7 +32086,7 @@
    "t": "Decompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-01",
    "d": "Peggle 2 Recomp for iOS, Android, Windows, and Linux",
    "g": "Peggle 2",
@@ -31915,7 +32117,7 @@
    ],
    "pr": "Peggle2Recomp",
    "pre": false,
-   "rel": "v0.3.4",
+   "rel": "v0.3.5",
    "t": "Recompilation"
   },
   {
@@ -31949,7 +32151,7 @@
    ],
    "pr": "pd-friends-of-joanna",
    "pre": true,
-   "rel": "friends-of-joanna-v0.3.9.6",
+   "rel": "friends-of-joanna-v0.3.9.7",
    "t": "Recompilation"
   },
   {
@@ -32773,7 +32975,7 @@
    ],
    "pr": "allstars-port",
    "pre": false,
-   "rel": "v0.7.7",
+   "rel": "v0.7.8",
    "t": "Recompilation"
   },
   {
@@ -33683,7 +33885,7 @@
    ],
    "pr": "PokiNative",
    "pre": false,
-   "rel": "0.7.0",
+   "rel": "0.7.4",
    "t": "Recompilation"
   },
   {
@@ -33700,7 +33902,7 @@
    ],
    "pr": "Galar-Native-Android",
    "pre": false,
-   "rel": "v1.1.12",
+   "rel": "v1.1.13",
    "t": "Recompilation"
   },
   {
@@ -34303,7 +34505,7 @@
    ],
    "pr": "TwoThronesRecomp",
    "pre": false,
-   "rel": "v0.6.1",
+   "rel": "v0.6.4",
    "t": "Recompilation"
   },
   {
@@ -35219,7 +35421,7 @@
    ],
    "pr": "The-Punisher-Uncensored-Recomped",
    "pre": false,
-   "rel": "v0.3.1",
+   "rel": "v0.3.2",
    "t": "Recompilation"
   },
   {
@@ -35236,7 +35438,7 @@
    ],
    "pr": "TeKComps-Punisher",
    "pre": false,
-   "rel": "v1.0.9",
+   "rel": "v1.0.10",
    "t": "Recompilation"
   },
   {
@@ -35322,7 +35524,7 @@
    ],
    "pr": "r-racing-evolution",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -35607,7 +35809,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-03",
    "d": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work: in our tests Tools of Destruction plays its first levels; not playable yet.",
    "g": "Ratchet & Clank Future: Tools of Destruction",
@@ -35724,7 +35926,7 @@
    ],
    "pr": "ReplicantLayerZero",
    "pre": false,
-   "rel": "0.1",
+   "rel": "0.3.1",
    "t": "Recompilation"
   },
   {
@@ -36132,7 +36334,7 @@
    ],
    "pr": "Rust.Recomp.RE4",
    "pre": false,
-   "rel": "v0.2.1",
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -36733,6 +36935,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-15",
+   "d": "Matching decompilation of Road Rash: Jailbreak (PS1) and a native Windows PC port. No game assets included.",
+   "g": "Road Rash: Jailbreak",
+   "id": "db:toxicunicorn/roadrash-jailbreak-decomp",
+   "k": "toxicunicorn/roadrash-jailbreak-decomp",
+   "lc": "2026-12-14T23:37:39Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "roadrash-jailbreak-decomp",
+   "pre": false,
+   "rel": "v0.1-alpha",
+   "t": "Decompilation"
+  },
+  {
    "ai": false,
    "at": "2026-12-14",
    "d": "Native Windows port of the PS2 game Roadkill (USA), made by static recompilation; no emulator. Adds HD resolutions, widescreen, 4-player split screen, LAN online play, keyboard and mouse, and French, Spanish and Italian. Requires your own disc image.",
@@ -37177,7 +37396,7 @@
    ],
    "pr": "RushnAttackRecomp",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -37324,6 +37543,24 @@
    "pr": "sr2-recomp-release",
    "pre": false,
    "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "Saiyuki: Journey West (PS1) - tradução PT-BR + port nativo (PSXRecomp) para Windows e Android: widescreen, 60 fps, texturas e texto em HD. PT-BR translation + native remaster.",
+   "g": "Saiyuki: Journey West",
+   "id": "db:luukasr1/saiyuki-journey-west-recomp",
+   "k": "luukasr1/saiyuki-journey-west-recomp",
+   "lc": "2026-12-15T03:33:33Z",
+   "p": "PS1",
+   "po": [
+    "Android",
+    "Windows"
+   ],
+   "pr": "saiyuki-journey-west-recomp",
+   "pre": false,
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -37698,7 +37935,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-24",
    "d": "A static recompilation of Scooby-Doo! Mystery Mayhem for the original Xbox.",
    "g": "Scooby-Doo! Mystery Mayhem",
@@ -37711,7 +37948,7 @@
    ],
    "pr": "scoobymm-recompilation",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -37917,7 +38154,7 @@
    ],
    "pr": "sega_gt_online_recompilation",
    "pre": false,
-   "rel": "v1.71",
+   "rel": "v1.77",
    "t": "Recompilation"
   },
   {
@@ -37952,7 +38189,7 @@
    ],
    "pr": "sega-rally-2006",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -38265,7 +38502,7 @@
    ],
    "pr": "ShadowOfTheColossus-PC",
    "pre": false,
-   "rel": "v0.80",
+   "rel": "v0.80.1",
    "t": "Recompilation"
   },
   {
@@ -38628,7 +38865,7 @@
    ],
    "pr": "Dagda",
    "pre": true,
-   "rel": "v0.1.3-preview",
+   "rel": "v0.1.4-preview",
    "t": "Recompilation"
   },
   {
@@ -38698,7 +38935,7 @@
    ],
    "pr": "Orpheus",
    "pre": true,
-   "rel": "v0.3.5",
+   "rel": "v0.3.6",
    "t": "Decompilation"
   },
   {
@@ -38716,7 +38953,7 @@
    ],
    "pr": "Izanagi",
    "pre": true,
-   "rel": "v0.1.8.4",
+   "rel": "v0.1.8.5",
    "t": "Recompilation"
   },
   {
@@ -39150,6 +39387,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-15",
+   "d": "A native port of Silent Hill Origins from PS2 to PC and possibly more",
+   "g": "Silent Hill: Origins",
+   "id": "db:jawsotw/silent-hill-origins-native-port",
+   "k": "jawsotw/silent-hill-origins-native-port",
+   "lc": "2026-12-12T22:51:54Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Silent-Hill-Origins-Native-Port",
+   "pre": true,
+   "rel": "v0.88",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-22",
    "d": "",
@@ -39369,7 +39623,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-25",
    "d": "The Simpsons Game (Xbox 360, 2007), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
    "g": "The Simpsons Game",
@@ -39383,7 +39637,26 @@
    ],
    "pr": "TheSimpsonsGameRewrite",
    "pre": false,
-   "rel": "v2026.11.26",
+   "rel": "v2026.12.14",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Simpsons Hit And Run Recomp!",
+   "g": "The Simpsons: Hit & Run",
+   "id": "db:nvd123-yt/hitandrunrecomp",
+   "k": "nvd123-yt/hitandrunrecomp",
+   "lc": "2026-12-14T21:24:16Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "pr": "HitAndRunRecomp",
+   "pre": false,
+   "rel": "v1.2",
    "t": "Recompilation"
   },
   {
@@ -39892,7 +40165,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-01",
    "d": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
    "g": "Skylanders: Giants",
@@ -39906,11 +40179,11 @@
    ],
    "pr": "GiantsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.2",
+   "rel": "v0.10.0-beta.3",
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-26",
    "d": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360) via ReXGlue static recompilation",
    "g": "Skylanders: Imaginators",
@@ -39923,7 +40196,7 @@
    ],
    "pr": "ImaginatorsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.6",
+   "rel": "v0.10.0-beta.7",
    "t": "Recompilation"
   },
   {
@@ -40014,7 +40287,7 @@
    ],
    "pr": "SuperChargersRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.4",
+   "rel": "v0.10.0-beta.5",
    "t": "Recompilation"
   },
   {
@@ -40571,6 +40844,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Widescreen Static Recompilation of Sonic Blast for the Sega Game Gear.",
+   "g": "Sonic Blast",
+   "id": "db:sanicslopball/sonicblastwide",
+   "k": "sanicslopball/sonicblastwide",
+   "lc": "2026-12-15T02:59:25Z",
+   "p": "Game Gear",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SonicBlastWide",
+   "pre": false,
+   "rel": "recomp",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "Decompilation of Sonic Gems Collection's Sonic CD port, and a custom executable to run it with.",
    "g": "Sonic CD",
@@ -40602,6 +40892,23 @@
    "pr": "SonicCDRecomp",
    "pre": false,
    "rel": "v0.0.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Static Recompilation of Sonic Chronicles for the Nintendo DS, including the option to replace the game's soundtrack, and widescreen battle screens.",
+   "g": "Sonic Chronicles: The Dark Brotherhood",
+   "id": "db:sanicslopball/sonicchroniclespc",
+   "k": "sanicslopball/sonicchroniclespc",
+   "lc": "2026-12-15T03:24:50Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SonicChroniclesPC",
+   "pre": false,
+   "rel": "recomp",
    "t": "Recompilation"
   },
   {
@@ -40670,6 +40977,23 @@
    "pr": "RecompHeroes",
    "pre": false,
    "rel": "v0.9.6",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Widescreen Static Recompilation of Sonic Labyrinth for the Sega Game Gear.",
+   "g": "Sonic Labyrinth",
+   "id": "db:sanicslopball/soniclabyrinthwide",
+   "k": "sanicslopball/soniclabyrinthwide",
+   "lc": "2026-12-15T03:08:11Z",
+   "p": "Game Gear",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SonicLabyrinthWide",
+   "pre": false,
+   "rel": "recomp",
    "t": "Recompilation"
   },
   {
@@ -40774,6 +41098,40 @@
    "pr": "pinball-plus-gx",
    "pre": false,
    "rel": "V1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Widescreen Static Recompilation of Sonic Spinball for the Sega Genesis.",
+   "g": "Sonic Spinball",
+   "id": "db:sanicslopball/sonicslopball-genesis-",
+   "k": "sanicslopball/sonicslopball-genesis-",
+   "lc": "2026-12-15T02:26:55Z",
+   "p": "Mega Drive",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SonicSlopball-Genesis-",
+   "pre": false,
+   "rel": "Recomp",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Widescreen Static Recompilation of Sonic Spinball for the Sega Game Gear and Master System (Both versions supported).",
+   "g": "Sonic Spinball",
+   "id": "db:sanicslopball/sonicslopball-ms-gg-",
+   "k": "sanicslopball/sonicslopball-ms-gg-",
+   "lc": "2026-12-15T02:38:14Z",
+   "p": "Master System",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SonicSlopball-MS-GG-",
+   "pre": false,
+   "rel": "recomp",
    "t": "Recompilation"
   },
   {
@@ -41580,6 +41938,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-28",
+   "d": "A PC Engine / TurboGrafx-16 static recompilation of Splatterhouse, built with PCERecomp",
+   "g": "Splatterhouse",
+   "id": "db:tanookistudios/removed-by-request-splatterhouse",
+   "k": "tanookistudios/removed-by-request-splatterhouse",
+   "lc": "2026-11-28T02:55:34Z",
+   "p": "PC Engine",
+   "po": [
+    "Windows"
+   ],
+   "pr": "removed-by-request-splatterhouse",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-11",
    "d": "",
    "g": "Splatterhouse",
@@ -41711,6 +42086,23 @@
   },
   {
    "ai": true,
+   "at": "2026-12-04",
+   "d": "Split/Second (Xbox 360, 2010), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+   "g": "Split/Second",
+   "id": "db:gaetanvigner/splitsecondrewrite",
+   "k": "gaetanvigner/splitsecondrewrite",
+   "lc": "2026-12-14T22:32:42Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SplitSecondRewrite",
+   "pre": false,
+   "rel": "v2026.12.14",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
    "at": "2026-10-05",
    "d": "Native Linux & Windows ports of 'Splosion Man (Xbox 360 XBLA) — ReXGlue recomp with bespoke TP launchers. Bring your own game data.",
    "g": "'Splosion Man",
@@ -41776,7 +42168,7 @@
    ],
    "pr": "OceanCrab",
    "pre": false,
-   "rel": "v0.15.0",
+   "rel": "v0.16.0",
    "t": "Recompilation"
   },
   {
@@ -42255,7 +42647,7 @@
    ],
    "pr": "openbf",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Reimplementation"
   },
   {
@@ -43035,7 +43427,7 @@
    ],
    "pr": "sunset-port",
    "pre": false,
-   "rel": "v1.0.4",
+   "rel": "v1.0.5",
    "t": "Decompilation"
   },
   {
@@ -43204,7 +43596,7 @@
    ],
    "pr": "sm3dl-switch",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -43891,6 +44283,24 @@
    "pr": "PowerfulMoon",
    "pre": false,
    "rel": "v0.2.0-powerfulmoon.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "100% Pure-Rust native PC static recompilation of Super Mario Party Jamboree - Switch 2 Edition + Jamboree TV (Windows & Linux / Steam Deck)",
+   "g": "Super Mario Party Jamboree",
+   "id": "db:sts78721/smpj-dicebreaker",
+   "k": "sts78721/smpj-dicebreaker",
+   "lc": "2026-12-14T20:52:27Z",
+   "p": "Switch 2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "SMPJ-DiceBreaker",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -44797,7 +45207,7 @@
    ],
    "pr": "Syphon-Filtered-Recomp",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.3.2",
    "t": "Recompilation"
   },
   {
@@ -44925,6 +45335,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-15",
+   "d": "A PC Widescreen Static Recompilation of Tails Sky Patrol for the Game Gear.",
+   "g": "Tails' Sky Patrol",
+   "id": "db:sanicslopball/skypatrolwide",
+   "k": "sanicslopball/skypatrolwide",
+   "lc": "2026-12-15T02:45:44Z",
+   "p": "Game Gear",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SkyPatrolWide",
+   "pre": false,
+   "rel": "recomp",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "taito interface recomp with online lobby for steamdeck windows linux",
    "g": "Taito Type X / X2 Online",
@@ -44956,6 +45383,24 @@
    "pr": "TalesOfEterniaRecomp",
    "pre": false,
    "rel": "files-2026-12-12",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-14",
+   "d": "Build Tales of Hearts R (PS Vita, US 1.00) for PC from your own game files using Project Nativ. Windows installer and experimental Linux support.",
+   "g": "Tales of Hearts R",
+   "id": "db:joao-rab/tales-of-hearts-r-recomp",
+   "k": "joao-rab/tales-of-hearts-r-recomp",
+   "lc": "2026-12-14T16:11:52Z",
+   "p": "PS Vita",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "tales-of-hearts-r-recomp",
+   "pre": false,
+   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -45041,7 +45486,7 @@
    ],
    "pr": "tank-battles-recomp",
    "pre": false,
-   "rel": "v1.3.0",
+   "rel": "v1.2.3",
    "t": "Recompilation"
   },
   {
@@ -45217,7 +45662,7 @@
    ],
    "pr": "openkumite",
    "pre": false,
-   "rel": "v0.8.2",
+   "rel": "v0.9.2",
    "t": "Recompilation"
   },
   {
@@ -45338,7 +45783,7 @@
    ],
    "pr": "TekkenTagNativeRecomp",
    "pre": false,
-   "rel": "v0.2.1",
+   "rel": "v0.2.2",
    "t": "Recompilation"
   },
   {
@@ -45373,6 +45818,23 @@
    "pr": "Tekken-Tag-2-Ultimate-Edition",
    "pre": false,
    "rel": "v0.8.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "Tekken Tag Tournament 2 for iOS and iPadOS ported - ARM64 static recompilation with Metal rendering",
+   "g": "Tekken Tag Tournament 2",
+   "id": "db:portlibrary/ttt2-ios",
+   "k": "portlibrary/ttt2-ios",
+   "lc": "2026-12-14T18:32:19Z",
+   "p": "Wii U",
+   "po": [
+    "iOS"
+   ],
+   "pr": "TTT2-iOS",
+   "pre": false,
+   "rel": "TTS2",
    "t": "Recompilation"
   },
   {
@@ -45941,6 +46403,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-14",
+   "d": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
+   "g": "Time Crisis 4",
+   "id": "db:davidptrssvea/time-crisis-4-recomp",
+   "k": "davidptrssvea/time-crisis-4-recomp",
+   "lc": "2026-12-14T16:53:13Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Time-Crisis-4-Recomp",
+   "pre": false,
+   "rel": "v0.2.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "A recomp of Time Crisis 5 with support for lightguns, game controllers, mouse/kb, local and online co-op, settings and much more.",
    "g": "Time Crisis 5",
@@ -45953,7 +46432,7 @@
    ],
    "pr": "Time-Crisis-5-recomp",
    "pre": false,
-   "rel": "v1.0.6",
+   "rel": "v1.0.9",
    "t": "Recompilation"
   },
   {
@@ -46342,7 +46821,7 @@
    ],
    "pr": "Tobal2Recomp",
    "pre": false,
-   "rel": "v0.4.0",
+   "rel": "v0.4.1",
    "t": "Recompilation"
   },
   {
@@ -46462,7 +46941,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-10",
    "d": "Tokyo Jungle Recomp",
    "g": "Tokyo Jungle",
@@ -47803,6 +48282,25 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": " (Early Development) Twisted Metal Series Recompiled to Run Natively on PC ",
+   "g": "Twisted Metal",
+   "id": "db:7v0biscuit/nativetm",
+   "k": "7v0biscuit/nativetm",
+   "lc": "2026-12-15T02:52:48Z",
+   "p": "PS1",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "NativeTM",
+   "pre": true,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-10-17",
    "d": "Twisted Metal 1-4 (USA) recompiled for the Sony PlayStation using psxrecomp",
@@ -47902,6 +48400,26 @@
    "pre": true,
    "rel": "v0.171.0",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "UMK3 arcade game code rewritten in Rust, function by function, checked against the original (see UMK3-Arcade-Decomp)",
+   "g": "Ultimate Mortal Kombat 3",
+   "id": "db:dabdavis/umk3-rust",
+   "k": "dabdavis/umk3-rust",
+   "lc": "2026-12-14T01:35:04Z",
+   "p": "Arcade",
+   "po": [
+    "Linux",
+    "Android",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "umk3-rust",
+   "pre": false,
+   "rel": "dev-2026-12-13b",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -48154,7 +48672,7 @@
    ],
    "pr": "UCMR",
    "pre": false,
-   "rel": "v0.86.036",
+   "rel": "v0.86.042",
    "t": "Recompilation"
   },
   {
@@ -48293,7 +48811,7 @@
    ],
    "pr": "Uno-2006-Xbox-360-Recompilation",
    "pre": false,
-   "rel": "v0.6.6",
+   "rel": "v1.3.2",
    "t": "Recompilation"
   },
   {
@@ -48452,6 +48970,23 @@
    "pr": "VagrantStory-Port",
    "pre": true,
    "rel": "v0.5.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "Unofficial fan remaster of Vagrant Story for PC: a native port with path-traced lighting, 4K reimagined textures with tessellation, full voice acting, Merlose as a companion, modern menus and many crash fixes. Built on rood-boi. Not affiliated with Square Enix. Requires your own copy of the game.",
+   "g": "Vagrant Story",
+   "id": "db:hdrcade-tylerfreeman/vagrant-story-reimagined",
+   "k": "hdrcade-tylerfreeman/vagrant-story-reimagined",
+   "lc": "2026-12-10T15:40:34Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "vagrant-story-reimagined",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -49419,6 +49954,23 @@
   {
    "ai": false,
    "at": "2026-12-14",
+   "d": "Recomp Cook recipe: Warriors Orochi (PS2) from your own disc with ps2-native-recomp, 60 fps battles (experimental)",
+   "g": "Warriors Orochi",
+   "id": "db:pkiesshauer/warriors-orochi-native-recomp-cook",
+   "k": "pkiesshauer/warriors-orochi-native-recomp-cook",
+   "lc": "2026-12-14T16:31:34Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "warriors-orochi-native-recomp-cook",
+   "pre": false,
+   "rel": "v0.2.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
    "d": "Warriors Orochi (PS2) for Windows, built from your own disc with Recomp Cook",
    "g": "Warriors Orochi",
    "id": "db:pkiesshauer/warriors-orochi-recomp-cook",
@@ -49601,7 +50153,7 @@
    ],
    "pr": "wet-recomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.3",
    "t": "Recompilation"
   },
   {
@@ -49812,6 +50364,23 @@
    "pr": "wild-arms-2-recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "The Wild Thornberrys: Animal Adventures (PS1), recompiled to run natively on Windows. Bring your own disc.",
+   "g": "The Wild Thornberrys: Animal Adventures",
+   "id": "db:terptoke/smashingrecomp",
+   "k": "terptoke/smashingrecomp",
+   "lc": "2026-12-15T01:03:36Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SmashingRecomp",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -50189,7 +50758,7 @@
    ],
    "pr": "wrc-rally-evolved",
    "pre": true,
-   "rel": "v0.2.5",
+   "rel": "v0.2.6",
    "t": "Recompilation"
   },
   {
@@ -51086,7 +51655,7 @@
    ],
    "pr": "project-zohar",
    "pre": false,
-   "rel": "0.1.5",
+   "rel": "0.2.0",
    "t": "Recompilation"
   },
   {
