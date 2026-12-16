@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:56:06+00:00",
+ "generated": "2026-12-16T17:12:33+00:00",
  "projects": [
   {
    "ai": false,
@@ -438,23 +438,6 @@
   },
   {
    "ai": false,
-   "at": "2026-10-17",
-   "d": "Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
-   "g": "Ace Combat 04: Shattered Skies",
-   "id": "db:presidentraptor/ace-combat-04-pc-port",
-   "k": "presidentraptor/ace-combat-04-pc-port",
-   "lc": "2026-10-16T00:55:13Z",
-   "p": "PS2",
-   "po": [
-    "Windows"
-   ],
-   "pr": "Ace-Combat-04-PC-Port",
-   "pre": false,
-   "rel": "v2.2.4-beta",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-16",
    "d": "Ace Combat 04: Shattered Skies PC port (Vulkan), basado en el AC04 PC Port de PresidentRaptor. Sin datos del juego: necesitas tu propia copia.",
    "g": "Ace Combat 04: Shattered Skies",
@@ -762,7 +745,7 @@
    ],
    "pr": "egg-island",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -1664,7 +1647,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-09",
    "d": "Armed Police Batrider + CHASE! on the Xbox 360 (xsdk .xex)",
    "g": "Armed Police Batrider",
@@ -1680,20 +1663,20 @@
   },
   {
    "ai": false,
-   "at": "2026-10-17",
+   "at": "2026-12-14",
    "d": "",
-   "g": "Armored Core",
-   "id": "db:neonlightning/ac1recomp",
-   "k": "neonlightning/ac1recomp",
-   "lc": "2026-10-14T16:11:56Z",
-   "p": "PS1",
+   "g": "Armored Core 2",
+   "id": "db:zexyen/phobos",
+   "k": "zexyen/phobos",
+   "lc": "2026-12-16T03:24:22Z",
+   "p": "PS2",
    "po": [
     "Windows",
     "Linux"
    ],
-   "pr": "AC1Recomp",
-   "pre": true,
-   "rel": "0.1.0",
+   "pr": "Phobos",
+   "pre": false,
+   "rel": "v0.1",
    "t": "Recompilation"
   },
   {
@@ -2322,6 +2305,23 @@
   },
   {
    "ai": false,
+   "at": "2026-10-26",
+   "d": "Native Windows x64 port of Bakugan: Battle Brawlers (PS3, BLES00758) built by static PPU+SPU recompilation - no emulator. Menus, FMVs and the narrative intro work; 3D models, gameplay and SFX are next.",
+   "g": "Bakugan: Battle Brawlers - Native PC Recompilation",
+   "id": "db:mauryln/bakugan-battle-brawlers-ps3-recomp",
+   "k": "mauryln/bakugan-battle-brawlers-ps3-recomp",
+   "lc": "2026-11-09T23:36:56Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Bakugan-Battle-Brawlers-PS3-recomp",
+   "pre": false,
+   "rel": "v1.5.2.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-19",
    "d": "Remake of Balloon fight by Groovy Gecko, created for the Retro Remakes competition 2003",
    "g": "Balloon Fight",
@@ -2832,7 +2832,7 @@
    ],
    "pr": "bayo2-ps5-recomp",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.3",
    "t": "Recompilation"
   },
   {
@@ -2902,6 +2902,23 @@
    "pr": "beach-spikers-pc",
    "pre": false,
    "rel": "v1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-01",
+   "d": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
+   "g": "Beast Busters: Second Nightmare",
+   "id": "db:quietclubgames/rebusters2nd",
+   "k": "quietclubgames/rebusters2nd",
+   "lc": "2026-12-01T14:32:00Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ReBusters2nd",
+   "pre": false,
+   "rel": "v0.1.13",
    "t": "Recompilation"
   },
   {
@@ -3322,6 +3339,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-18",
+   "d": "An unofficial native Android port of the original Xbox version of Black, featuring touch controls, gyroscope aiming, controller support, and enhanced graphics options. Powered by XboxXBE-Recomp and Vulkan.",
+   "g": "Black",
+   "id": "db:unknuwprojects/black-continue",
+   "k": "unknuwprojects/black-continue",
+   "lc": "2026-11-08T03:07:22Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Android"
+   ],
+   "pr": "Black-Continue",
+   "pre": false,
+   "rel": "v5.8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "BLACK PC: native PC port of BLACK (Xbox, 2006) by static recompilation. Installer included; the game is not.",
    "g": "BLACK",
@@ -3654,6 +3688,24 @@
    "pre": false,
    "rel": "v0.4",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-14",
+   "d": "Bloodborne (v1.09) on Windows & Linux with a decompiled C++20 graphics engine & direct Vulkan 1.3 renderer (built on bbport): native GLSL shaders, ~3–5 GB VRAM, draw batching/culling, in-game PC menus, DLSS 4.5 / FSR 4. Bring your own dump.",
+   "g": "Bloodborne",
+   "id": "db:lapothecary/bloodborne-pc-vulkan",
+   "k": "lapothecary/bloodborne-pc-vulkan",
+   "lc": "2026-11-13T11:20:44Z",
+   "p": "PS4",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "bloodborne-pc-vulkan",
+   "pre": false,
+   "rel": "v1.3.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -4393,6 +4445,23 @@
   },
   {
    "ai": false,
+   "at": "2026-11-21",
+   "d": "Buriki One (SNK, 1999, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Bring your own ROMs.",
+   "g": "Buriki One",
+   "id": "db:quietclubgames/reburiki",
+   "k": "quietclubgames/reburiki",
+   "lc": "2026-11-11T03:01:27Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ReBuriki",
+   "pre": false,
+   "rel": "v0.1.8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "A project to statically recompile the original Xbox version of Burnout 3: Takedown (2004, Criterion Games / EA) into a native Windows 11 x86-64 executable.",
    "g": "Burnout 3: Takedown",
@@ -4966,6 +5035,25 @@
    "pr": "cartoon-network-racing-recompiled",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "Unofficial native recompilation of the Xbox 360 XBLA Castle Crashers (584108B7) for Windows, macOS and Linux using ReXGlue. Bring your own game files.",
+   "g": "Castle Crashers",
+   "id": "db:nvd123-yt/castlecrashersxbla-recomp",
+   "k": "nvd123-yt/castlecrashersxbla-recomp",
+   "lc": "2026-12-16T03:53:52Z",
+   "p": "Xbox 360",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "CastleCrashersXBLA-Recomp",
+   "pre": false,
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -5922,6 +6010,23 @@
    "pr": "ComicJumperRecomp",
    "pre": false,
    "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-14",
+   "d": "COMIX SHARP is a cross-platform C# / .NET 8 static recompilation project and enhanced PC port runner for Comix Zone (USA) (Sega Mega Drive / Genesis).",
+   "g": "Comix Zone",
+   "id": "db:vetao22/comix-sharp",
+   "k": "vetao22/comix-sharp",
+   "lc": "2026-12-16T02:06:26Z",
+   "p": "Mega Drive",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Comix-Sharp",
+   "pre": false,
+   "rel": "Recomp",
    "t": "Recompilation"
   },
   {
@@ -7401,7 +7506,7 @@
    ],
    "pr": "darksector-recomp",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.5",
    "t": "Recompilation"
   },
   {
@@ -7486,7 +7591,7 @@
    ],
    "pr": "dsr-native",
    "pre": false,
-   "rel": "v0.7.0",
+   "rel": "v0.7.1",
    "t": "Recompilation"
   },
   {
@@ -8320,7 +8425,7 @@
    ],
    "pr": "Regaliant",
    "pre": false,
-   "rel": "v0.2.2",
+   "rel": "v0.2.3",
    "t": "Recompilation"
   },
   {
@@ -8396,7 +8501,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "Desert Strike SNES Recomp",
    "g": "Desert Strike: Return to the Gulf",
@@ -8649,7 +8754,7 @@
    ],
    "pr": "NSD3Recomp",
    "pre": true,
-   "rel": "v0.4.65",
+   "rel": "v0.4.66",
    "t": "Recompilation"
   },
   {
@@ -9758,7 +9863,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-10-30",
    "d": "Donkey Kong 3 SNES Recompilation",
    "g": "Donkey Kong Country 3",
@@ -10518,7 +10623,7 @@
    ],
    "pr": "dragon-ball-z-infinite-world",
    "pre": false,
-   "rel": "v1.1",
+   "rel": "v1.2",
    "t": "Recompilation"
   },
   {
@@ -10869,7 +10974,7 @@
    ],
    "pr": "Drakan2PC",
    "pre": false,
-   "rel": "v0.1.90",
+   "rel": "v0.1.92",
    "t": "Recompilation"
   },
   {
@@ -11407,6 +11512,24 @@
    "pr": "EarthboundNativePublic",
    "pre": false,
    "rel": "v1.7.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-10-01",
+   "d": "A Mother 2/EarthBound PC Port",
+   "g": "EarthBound / Mother 2",
+   "id": "db:therunaway5/phase-distorter",
+   "k": "therunaway5/phase-distorter",
+   "lc": "2026-09-27T06:24:24Z",
+   "p": "SNES",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Phase-Distorter",
+   "pre": false,
+   "rel": "0.5",
    "t": "Recompilation"
   },
   {
@@ -13570,7 +13693,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "Flashback - The Quest for Identity Recomp",
    "g": "Flashback: The Quest for Identity",
@@ -14173,7 +14296,7 @@
    ],
    "pr": "Project-Gauntlet",
    "pre": false,
-   "rel": "v0.2.16",
+   "rel": "v0.2.18",
    "t": "Recompilation"
   },
   {
@@ -15557,7 +15680,7 @@
    ],
    "pr": "Gran-Turismo-4-ReGPU",
    "pre": false,
-   "rel": "v0.7.1-beta",
+   "rel": "v0.7.2-beta",
    "t": "Decompilation"
   },
   {
@@ -15574,7 +15697,7 @@
    ],
    "pr": "Project-Tourline-5",
    "pre": true,
-   "rel": "v0.6.1",
+   "rel": "v0.6.2",
    "t": "Recompilation"
   },
   {
@@ -17119,7 +17242,7 @@
    ],
    "pr": "halo2-recomp",
    "pre": false,
-   "rel": "v1.2.1",
+   "rel": "v1.2.2",
    "t": "Recompilation"
   },
   {
@@ -18284,6 +18407,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-01",
+   "d": "",
+   "g": "The House of the Dead 2",
+   "id": "db:pocketlucho/house-of-the-dead-2---recomp",
+   "k": "pocketlucho/house-of-the-dead-2---recomp",
+   "lc": "2026-11-23T10:05:43Z",
+   "p": "Arcade",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "House-of-the-Dead-2---recomp",
+   "pre": false,
+   "rel": "2026.11.23",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-17",
    "d": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
@@ -19181,6 +19322,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-16",
+   "d": "Windows PC port launcher for Initial D Arcade Stage 5 EXP 2.0. Play your own arcade dump on PC via Linux Loader with offline card saves, timer patch, custom music, full tune, and one-click GitHub updates. No game data included.",
+   "g": "Initial D Arcade Stage 5",
+   "id": "db:muhammadraihansbq-sty/arcadestage5-native",
+   "k": "muhammadraihansbq-sty/arcadestage5-native",
+   "lc": "2026-12-16T04:45:46Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ArcadeStage5-native",
+   "pre": false,
+   "rel": "v0.3.6",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-14",
    "d": "PS3「頭文字D EXTREME STAGE」静态重编译移植(A native PC port of Initial D Extreme Stage via static recompilation) — 画面/菜单/比赛/BGM/音效全部正常",
    "g": "Initial D Extreme Stage",
@@ -19873,7 +20031,7 @@
    ],
    "pr": "Jet2",
    "pre": false,
-   "rel": "v0.9.0",
+   "rel": "v0.9.1",
    "t": "Source Port"
   },
   {
@@ -21171,7 +21329,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "Kirby Super Star Snes Recomp",
    "g": "Kirby Super Star",
@@ -21565,6 +21723,23 @@
    "pr": "komp-fu-chaos",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-16",
+   "d": "Unofficial Kung Fu Panda (Xbox 360) static recompilation for Android arm64 / AYN Thor. Bring your own dump.",
+   "g": "Kung Fu Panda",
+   "id": "db:zapiltar/kungfupandarecomp",
+   "k": "zapiltar/kungfupandarecomp",
+   "lc": "2026-12-16T03:04:33Z",
+   "p": "Xbox 360",
+   "po": [
+    "Android"
+   ],
+   "pr": "KungFuPandaRecomp",
+   "pre": true,
+   "rel": "v0.0.1",
    "t": "Recompilation"
   },
   {
@@ -22471,7 +22646,7 @@
    ],
    "pr": "Pedestal",
    "pre": true,
-   "rel": "v0.0.3-alpha",
+   "rel": "v0.0.4-alpha",
    "t": "Recompilation"
   },
   {
@@ -23178,6 +23353,31 @@
   {
    "ai": false,
    "at": "2026-12-07",
+   "d": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+   "g": "The Legend of Zelda: Phantom Hourglass",
+   "games": [
+    {
+     "platform": "DS",
+     "title": "The Legend of Zelda: Spirit Tracks"
+    }
+   ],
+   "id": "db:dguillot-gh/phantom-tracks",
+   "k": "dguillot-gh/phantom-tracks",
+   "lc": "2026-12-06T02:43:16Z",
+   "p": "DS",
+   "po": [
+    "Windows",
+    "Linux",
+    "Android"
+   ],
+   "pr": "phantom-tracks",
+   "pre": false,
+   "rel": "ph-v0.5.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-07",
    "d": "A native PC port of The Legend of Zelda: Phantom Hourglass (DS): one widescreen picture, keyboard, mouse or controller.",
    "g": "The Legend of Zelda: Phantom Hourglass",
    "id": "db:linkfarore/ph-pc-recomp",
@@ -23189,7 +23389,7 @@
    ],
    "pr": "PH-PC-Recomp",
    "pre": false,
-   "rel": "v0.9.6",
+   "rel": "v0.9.7",
    "t": "Recompilation"
   },
   {
@@ -23224,7 +23424,7 @@
    ],
    "pr": "ST-PC-Recomp",
    "pre": false,
-   "rel": "v0.9.1",
+   "rel": "v0.9.2",
    "t": "Recompilation"
   },
   {
@@ -23885,7 +24085,7 @@
    ],
    "pr": "littlebigplanet-vita",
    "pre": false,
-   "rel": "v1.7",
+   "rel": "v1.8",
    "t": "Recompilation"
   },
   {
@@ -26938,6 +27138,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-16",
+   "d": "Metroid Prime: Federation Force (3DS) as a native, single-screen PC game for Windows, macOS and Linux - bring your own dump",
+   "g": "Metroid Prime: Federation Force",
+   "id": "db:gminustwo/recomp-force",
+   "k": "gminustwo/recomp-force",
+   "lc": "2026-12-16T06:48:39Z",
+   "p": "3DS",
+   "po": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "recomp-force",
+   "pre": false,
+   "rel": "v0.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "Metroid Prime Hunters rebuilt as a native Windows and Android app. Does not include any game data. Fork of MphRead.",
    "g": "Metroid Prime Hunters",
@@ -27675,6 +27894,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-15",
+   "d": "",
+   "g": "MLB The Show 16",
+   "id": "db:kelvin-quida/mlb-16-recomp",
+   "k": "kelvin-quida/mlb-16-recomp",
+   "lc": "2026-12-16T03:40:03Z",
+   "p": "PS3",
+   "po": [
+    "Windows"
+   ],
+   "pr": "mlb-16-recomp",
+   "pre": false,
+   "rel": "0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-07",
    "d": "MLB The Show 20 on PC, with a local stand-in for the online card mode. Bring your own game. ",
    "g": "MLB The Show 20",
@@ -27704,7 +27940,7 @@
    ],
    "pr": "show-pc-launcher",
    "pre": false,
-   "rel": "v1.9.10",
+   "rel": "v1.9.11",
    "t": "Recompilation"
   },
   {
@@ -29989,7 +30225,7 @@
    ],
    "pr": "neverdead-recomp",
    "pre": false,
-   "rel": "v1.1.4",
+   "rel": "v1.1.6",
    "t": "Recompilation"
   },
   {
@@ -30077,6 +30313,24 @@
    "pr": "RedU",
    "pre": false,
    "rel": "v1.0.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-16",
+   "d": "New Super Mario Bros. U Deluxe on PC, recompiled from your own copy of the game",
+   "g": "New Super Mario Bros. U Deluxe",
+   "id": "db:gminustwo/reluxe",
+   "k": "gminustwo/reluxe",
+   "lc": "2026-12-16T07:59:40Z",
+   "p": "Switch",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "reluxe",
+   "pre": false,
+   "rel": "v0.0.1",
    "t": "Recompilation"
   },
   {
@@ -31500,24 +31754,6 @@
   },
   {
    "ai": false,
-   "at": "2026-11-09",
-   "d": "Panzer Dragoon Orta Recomp and Port",
-   "g": "Panzer Dragoon Orta",
-   "id": "db:wootbeer/ortarecomp",
-   "k": "wootbeer/ortarecomp",
-   "lc": "2026-11-07T22:29:10Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "ortarecomp",
-   "pre": false,
-   "rel": "v0.1.18",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-04",
    "d": "Reverse engineering of Panzer Dragoon Saga",
    "g": "Panzer Dragoon Saga",
@@ -32413,6 +32649,30 @@
   },
   {
    "ai": false,
+   "at": "2026-12-16",
+   "d": "Pikmin 1 and Pikmin 2 recompiled for PC: Windows, Linux and the Steam Deck. Bring your own copy.",
+   "g": "Pikmin 1",
+   "games": [
+    {
+     "platform": "Switch",
+     "title": "Pikmin 2"
+    }
+   ],
+   "id": "db:gminustwo/spaceship",
+   "k": "gminustwo/spaceship",
+   "lc": "2026-12-16T03:23:14Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "spaceship",
+   "pre": false,
+   "rel": "v0.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-25",
    "d": "Native PC port of Pikmin 2 for Linux, Windows and macOS, built on the projectPiki decomp. Bring your own disc.",
    "g": "Pikmin 2",
@@ -32429,6 +32689,24 @@
    "pre": true,
    "rel": "v0.1.0-rc.4",
    "t": "Decompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-16",
+   "d": "Pikmin 3 Deluxe recompiled for PC: Windows, Linux and the Steam Deck. Bring your own copy.",
+   "g": "Pikmin 3 Deluxe",
+   "id": "db:gminustwo/spaceship3",
+   "k": "gminustwo/spaceship3",
+   "lc": "2026-12-16T03:24:02Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "spaceship3",
+   "pre": false,
+   "rel": "v0.0.1",
+   "t": "Recompilation"
   },
   {
    "ai": true,
@@ -33565,7 +33843,7 @@
    ],
    "pr": "Galar-Native-Android",
    "pre": false,
-   "rel": "v1.1.13",
+   "rel": "v1.1.14",
    "t": "Recompilation"
   },
   {
@@ -34263,23 +34541,6 @@
    "pr": "pes2013-android",
    "pre": true,
    "rel": "build-33",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-27",
-   "d": "",
-   "g": "Pro Evolution Soccer 2017",
-   "id": "db:dzakyraf/pes2017-recomp",
-   "k": "dzakyraf/pes2017-recomp",
-   "lc": "2026-10-24T19:01:59Z",
-   "p": "Xbox 360",
-   "po": [
-    "Android"
-   ],
-   "pr": "pes2017-recomp",
-   "pre": false,
-   "rel": "0.2.0",
    "t": "Recompilation"
   },
   {
@@ -35206,7 +35467,7 @@
    ],
    "pr": "r-racing-evolution",
    "pre": false,
-   "rel": "v0.1.3",
+   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -38580,7 +38841,7 @@
    ],
    "pr": "persona-psp-recomp",
    "pre": false,
-   "rel": "v0.3.2",
+   "rel": "v0.3.3",
    "t": "Recompilation"
   },
   {
@@ -38598,7 +38859,7 @@
    ],
    "pr": "Orpheus",
    "pre": true,
-   "rel": "v0.3.6",
+   "rel": "v0.3.7",
    "t": "Decompilation"
   },
   {
@@ -38977,7 +39238,7 @@
    ],
    "pr": "SilentHill-BookOfMemories-PC",
    "pre": false,
-   "rel": "v0.3.2",
+   "rel": "v0.3.3",
    "t": "Recompilation"
   },
   {
@@ -39084,6 +39345,23 @@
    "pr": "SHSMPSP-recomp",
    "pre": true,
    "rel": "betaV1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-16",
+   "d": "SILENT HILL: The Short Message for Windows using KytyPS5 — packaged by edremix.",
+   "g": "Silent Hill: The Short Message",
+   "id": "db:edremix/silent-hill-short-message-kyty-pc-port",
+   "k": "edremix/silent-hill-short-message-kyty-pc-port",
+   "lc": "2026-12-16T01:55:03Z",
+   "p": "PS5",
+   "po": [
+    "Windows"
+   ],
+   "pr": "SILENT-HILL-Short-Message-Kyty-PC-Port",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -39237,7 +39515,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-18",
    "d": "The Simpsons - Bart's Nightmare",
    "g": "The Simpsons: Bart's Nightmare",
@@ -40161,7 +40439,7 @@
    ],
    "pr": "smashport",
    "pre": false,
-   "rel": "v1.0.28",
+   "rel": "v1.0.29",
    "t": "Recompilation"
   },
   {
@@ -40697,7 +40975,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-27",
    "d": "",
    "g": "Sonic Rush",
@@ -41626,7 +41904,7 @@
    ],
    "pr": "Splatterhouse-recomp",
    "pre": false,
-   "rel": "v1.0.4",
+   "rel": "v1.0.6",
    "t": "Recompilation"
   },
   {
@@ -41810,7 +42088,7 @@
    ],
    "pr": "OceanCrab",
    "pre": false,
-   "rel": "v0.17.1",
+   "rel": "v0.20.3",
    "t": "Recompilation"
   },
   {
@@ -42769,7 +43047,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-10",
    "d": "Street Fighter II' Turbo: Hyper Fighting Recomp",
    "g": "Street Fighter II' Turbo: Hyper Fighting",
@@ -43739,6 +44017,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-16",
+   "d": "Super Mario Galaxy (Nintendo Switch) recompiled to run natively on Windows, Linux and the Steam Deck. Bring your own game files.",
+   "g": "Super Mario Galaxy",
+   "id": "db:gminustwo/supernova1",
+   "k": "gminustwo/supernova1",
+   "lc": "2026-12-16T03:11:40Z",
+   "p": "Switch",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "SuperNova1",
+   "pre": false,
+   "rel": "v0.0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-27",
    "d": "Independent Super Mario Galaxy 2 reverse-engineering research: native C++ experiments, tools and runtime integration patches.",
    "g": "Super Mario Galaxy 2",
@@ -43752,6 +44048,43 @@
    "pr": "smg2-reverse-engineering",
    "pre": true,
    "rel": "macos-preview-0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-16",
+   "d": "Super Mario Galaxy 2 (Nintendo Switch) recompiled to run natively on Windows, Linux and the Steam Deck. Bring your own game files.",
+   "g": "Super Mario Galaxy 2",
+   "id": "db:gminustwo/supernova2",
+   "k": "gminustwo/supernova2",
+   "lc": "2026-12-16T03:12:28Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "SuperNova2",
+   "pre": false,
+   "rel": "v0.0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-15",
+   "d": "Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC exe; the game's own Vulkan runs on your driver. Boots to the title screen, not playable yet. Roadmap: docs/galaxy-plan.md. No game files included.",
+   "g": "Super Mario Galaxy 2",
+   "id": "db:lucas-blip-png/smg2-pc-recomp",
+   "k": "lucas-blip-png/smg2-pc-recomp",
+   "lc": "2026-12-16T02:43:25Z",
+   "p": "Switch",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "smg2-pc-recomp",
+   "pre": true,
+   "rel": "v0.1.0-rc1",
    "t": "Recompilation"
   },
   {
@@ -45315,7 +45648,7 @@
    ],
    "pr": "openkumite",
    "pre": false,
-   "rel": "v0.9.2",
+   "rel": "v0.9.3",
    "t": "Recompilation"
   },
   {
@@ -46068,7 +46401,7 @@
    ],
    "pr": "Time-Crisis-4-Recomp",
    "pre": false,
-   "rel": "v0.2.6",
+   "rel": "v0.2.8",
    "t": "Recompilation"
   },
   {
@@ -46085,7 +46418,7 @@
    ],
    "pr": "Time-Crisis-5-recomp",
    "pre": false,
-   "rel": "v1.0.9",
+   "rel": "v1.0.10",
    "t": "Recompilation"
   },
   {
@@ -47011,7 +47344,7 @@
    ],
    "pr": "Tombi-Decomp",
    "pre": false,
-   "rel": "v0.9.10",
+   "rel": "v0.9.11",
    "t": "Decompilation"
   },
   {
@@ -47262,7 +47595,7 @@
    ],
    "pr": "topgear-pc",
    "pre": false,
-   "rel": "v2.2.1",
+   "rel": "v2.3.0",
    "t": "Recompilation"
   },
   {
@@ -47410,7 +47743,7 @@
    ],
    "pr": "Max-Spin",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -47609,7 +47942,7 @@
    ],
    "pr": "transformers-dotm",
    "pre": false,
-   "rel": "v1.3.0",
+   "rel": "v1.4.0",
    "t": "Recompilation"
   },
   {
@@ -48143,7 +48476,7 @@
    ],
    "pr": "Open-Catbox-Project",
    "pre": false,
-   "rel": "v1.2.2",
+   "rel": "v1.2.3",
    "t": "Recompilation"
   },
   {
@@ -48290,7 +48623,7 @@
    ],
    "pr": "UCMR",
    "pre": false,
-   "rel": "v0.86.043",
+   "rel": "v0.86.045",
    "t": "Recompilation"
   },
   {
@@ -48481,7 +48814,7 @@
    ],
    "pr": "Unreal-Tournament-DC-Recomp",
    "pre": true,
-   "rel": "v0.5.0",
+   "rel": "v0.5.1",
    "t": "Recompilation"
   },
   {
@@ -50359,7 +50692,7 @@
    ],
    "pr": "WRC-Recomp",
    "pre": true,
-   "rel": "v0.1.8",
+   "rel": "v0.1.9",
    "t": "Recompilation"
   },
   {
@@ -51239,7 +51572,7 @@
    ],
    "pr": "project-zohar",
    "pre": false,
-   "rel": "0.2.0",
+   "rel": "0.2.1",
    "t": "Recompilation"
   },
   {
