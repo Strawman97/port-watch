@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:49:17+00:00",
+ "generated": "2026-12-17T12:59:26+00:00",
  "projects": [
   {
    "ai": false,
@@ -729,23 +729,6 @@
    "pr": "agvg2-recomp",
    "pre": false,
    "rel": "v0.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-15",
-   "d": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
-   "g": "Adventure Island II",
-   "id": "db:davlink/egg-island",
-   "k": "davlink/egg-island",
-   "lc": "2026-12-15T02:02:21Z",
-   "p": "NES",
-   "po": [
-    "Windows"
-   ],
-   "pr": "egg-island",
-   "pre": false,
-   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -1957,6 +1940,24 @@
    "pr": "asterix-mega-madness-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "Native PSP recompilation of Astonishia Story for Linux and Windows. Build offline from your own US 1.02 ISO.",
+   "g": "Astonishia Story",
+   "id": "db:neonlightning/astonishia",
+   "k": "neonlightning/astonishia",
+   "lc": "2026-12-17T04:04:45Z",
+   "p": "PSP",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "astonishia",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -4317,7 +4318,7 @@
    ],
    "pr": "Bubsy3DRecomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -5001,7 +5002,7 @@
    ],
    "pr": "PistonPort",
    "pre": false,
-   "rel": "v1.1.13",
+   "rel": "v1.1.14",
    "t": "Recompilation"
   },
   {
@@ -5464,7 +5465,7 @@
    ],
    "pr": "spelunkomp",
    "pre": false,
-   "rel": "v0.11.0-beta.1",
+   "rel": "v0.12.0-beta.1",
    "t": "Recompilation"
   },
   {
@@ -5723,7 +5724,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-18",
    "d": "ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA.",
    "g": "ChuChu Rocket!",
@@ -6263,7 +6264,7 @@
    "po": [],
    "pr": "Conker3DSRecomp",
    "pre": false,
-   "rel": "v0.3.2-r2",
+   "rel": "v0.3.2-r3",
    "t": "Recompilation"
   },
   {
@@ -7065,6 +7066,24 @@
    "pr": "Crazy-Taxi-Catch-A-Ride-PC-Port",
    "pre": true,
    "rel": "prototype-1edc1f7a9f7e",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "Native PC recompilation tools for Crimson Gem Saga on PSP. Build offline from your own US 1.00 ISO on Linux or Windows.",
+   "g": "Crimson Gem Saga",
+   "id": "db:neonlightning/crimsongem",
+   "k": "neonlightning/crimsongem",
+   "lc": "2026-12-17T04:21:20Z",
+   "p": "PSP",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "crimsongem",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -11018,7 +11037,7 @@
    ],
    "pr": "Drakan2PC",
    "pre": false,
-   "rel": "v0.1.92",
+   "rel": "v0.1.94",
    "t": "Recompilation"
   },
   {
@@ -11678,7 +11697,7 @@
    ],
    "pr": "EggsOfSteelRecomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -11814,7 +11833,7 @@
    ],
    "pr": "enter-the-matrix-recomp",
    "pre": false,
-   "rel": "v0.6.0",
+   "rel": "v0.7.0",
    "t": "Recompilation"
   },
   {
@@ -12832,7 +12851,7 @@
    ],
    "pr": "fight-night-champion-venom",
    "pre": true,
-   "rel": "v0.1.21",
+   "rel": "v0.1.22",
    "t": "Recompilation"
   },
   {
@@ -13512,7 +13531,7 @@
    ],
    "pr": "ffx-recomp",
    "pre": false,
-   "rel": "v1.0.6",
+   "rel": "v1.0.7",
    "t": "Recompilation"
   },
   {
@@ -13596,7 +13615,7 @@
    ],
    "pr": "Crest",
    "pre": false,
-   "rel": "v0.1.2",
+   "rel": "v0.1.3",
    "t": "Recompilation"
   },
   {
@@ -15439,6 +15458,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-17",
+   "d": "Native Windows x64 static recompilation of Gradius III (SNES) using SNESRecomp and recomp-ui.",
+   "g": "Gradius III",
+   "id": "db:zaxaerith/gradiusiiirecomp",
+   "k": "zaxaerith/gradiusiiirecomp",
+   "lc": "2026-10-25T13:33:16Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "GradiusIIIRecomp",
+   "pre": true,
+   "rel": "v0.1.0-preview",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "Exploring PlayStation 2 static recompilation for PS4 with OpenOrbis",
    "g": "Gradius V",
@@ -15714,7 +15750,7 @@
    ],
    "pr": "Project-Tourline-5",
    "pre": true,
-   "rel": "v0.6.2",
+   "rel": "v0.6.4",
    "t": "Recompilation"
   },
   {
@@ -17261,7 +17297,7 @@
    ],
    "pr": "halo2-recomp",
    "pre": false,
-   "rel": "v1.2.2",
+   "rel": "v1.2.3",
    "t": "Recompilation"
   },
   {
@@ -18260,7 +18296,7 @@
    ],
    "pr": "HootersRoadTripRecom",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -18420,24 +18456,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-01",
-   "d": "",
-   "g": "The House of the Dead 2",
-   "id": "db:pocketlucho/house-of-the-dead-2---recomp",
-   "k": "pocketlucho/house-of-the-dead-2---recomp",
-   "lc": "2026-11-23T10:05:43Z",
-   "p": "Arcade",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "House-of-the-Dead-2---recomp",
-   "pre": false,
-   "rel": "2026.11.23",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-11-17",
    "d": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
@@ -18525,7 +18543,7 @@
    ],
    "pr": "hunter-redeemer-recomp",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -19593,7 +19611,7 @@
    ],
    "pr": "offroad-recomp",
    "pre": false,
-   "rel": "v0.11.0",
+   "rel": "v0.11.1",
    "t": "Recompilation"
   },
   {
@@ -20056,21 +20074,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-12-01",
-   "d": "Nintendo Switch port of JSRF Unleashed: Jet Set Radio Future, statically recompiled to run natively on the Switch. Unofficial fan project, not affiliated with SEGA. Homebrew for Atmosphère, launched through title takeover. You need your own copy of the US disc.",
-   "g": "Jet Set Radio Future",
-   "id": "db:eladerino/jetsetradiofuture-unleashed-nx",
-   "k": "eladerino/jetsetradiofuture-unleashed-nx",
-   "lc": "2026-11-30T23:25:07Z",
-   "p": "Xbox (original)",
-   "po": [],
-   "pr": "JetSetRadioFuture-Unleashed-NX",
-   "pre": false,
-   "rel": "v0.5.7-switch",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2026-10-18",
    "d": "",
@@ -20427,7 +20430,7 @@
    ],
    "pr": "KOn-Houkago-Live-Recompiled",
    "pre": false,
-   "rel": "v0.6.0",
+   "rel": "v0.6.1",
    "t": "Recompilation"
   },
   {
@@ -21650,7 +21653,7 @@
    ],
    "pr": "KowloonsGateRecomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -23435,7 +23438,7 @@
    ],
    "pr": "Zonith",
    "pre": false,
-   "rel": "v0.7.0",
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -23493,7 +23496,7 @@
    ],
    "pr": "MacNativeGames",
    "pre": true,
-   "rel": "launcher-v1.2.6",
+   "rel": "launcher-v1.2.7",
    "t": "Recompilation"
   },
   {
@@ -23510,7 +23513,7 @@
    ],
    "pr": "TOTKDroid",
    "pre": true,
-   "rel": "v0.5.5-beta",
+   "rel": "v0.5.6-beta",
    "t": "Recompilation"
   },
   {
@@ -25044,7 +25047,7 @@
    ],
    "pr": "dream-team-pc",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -25235,7 +25238,7 @@
    ],
    "pr": "MKDSrust",
    "pre": false,
-   "rel": "v2.6.4",
+   "rel": "v2.6.5",
    "t": "Recompilation"
   },
   {
@@ -25673,7 +25676,7 @@
    ],
    "pr": "mua3-native",
    "pre": false,
-   "rel": "v0.4.11",
+   "rel": "v0.4.12",
    "t": "Recompilation"
   },
   {
@@ -26123,7 +26126,7 @@
    ],
    "pr": "MegaMan2NESRecomp",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.5",
    "t": "Recompilation"
   },
   {
@@ -26549,6 +26552,24 @@
     "macOS"
    ],
    "pr": "psx-mega-man-x4",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "",
+   "g": "Mega Man X7",
+   "id": "db:desmou/mmx7recomp",
+   "k": "desmou/mmx7recomp",
+   "lc": "2026-12-17T02:20:57Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "MMX7Recomp",
    "pre": false,
    "rel": "v0.1.1",
    "t": "Recompilation"
@@ -30284,7 +30305,7 @@
    ],
    "pr": "reluxe",
    "pre": false,
-   "rel": "v0.0.1",
+   "rel": "v0.0.2",
    "t": "Recompilation"
   },
   {
@@ -32100,23 +32121,6 @@
   },
   {
    "ai": false,
-   "at": "2026-10-21",
-   "d": "A native Android port of the Perfect Dark decompilation, with on-screen touch controls.",
-   "g": "Perfect Dark",
-   "id": "db:mr4xd3mn/perfect-dark-android",
-   "k": "mr4xd3mn/perfect-dark-android",
-   "lc": "2026-10-20T14:56:43Z",
-   "p": "N64",
-   "po": [
-    "Android"
-   ],
-   "pr": "perfect-dark-android",
-   "pre": false,
-   "rel": "v1.3",
-   "t": "Decompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-12-01",
    "d": "AI-written static recompilation of Perfect Dark (N64, USA rev 1) for PC and the web. Bring your own ROM.",
    "g": "Perfect Dark",
@@ -32150,6 +32154,23 @@
    "pre": true,
    "rel": "ci-dev-build",
    "t": "Decompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
+   "g": "Perfect Dark Zero",
+   "id": "db:pdzrestored/perfectdarkzerorestored",
+   "k": "pdzrestored/perfectdarkzerorestored",
+   "lc": "2026-11-30T19:55:34Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PerfectDarkZeroRestored",
+   "pre": false,
+   "rel": "v1.0.5",
+   "t": "Recompilation"
   },
   {
    "ai": true,
@@ -32694,6 +32715,23 @@
    "pr": "spaceship3",
    "pre": false,
    "rel": "v0.0.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "Native Windows x64 recompilation of Pilotwings (SNES) using SNESRecomp with DSP-1 support.",
+   "g": "Pilotwings",
+   "id": "db:zaxaerith/pilotwingsrecomp",
+   "k": "zaxaerith/pilotwingsrecomp",
+   "lc": "2026-10-25T05:06:24Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PilotwingsRecomp",
+   "pre": true,
+   "rel": "v0.1.0-preview",
    "t": "Recompilation"
   },
   {
@@ -36476,7 +36514,7 @@
    ],
    "pr": "RESPeCt",
    "pre": false,
-   "rel": "v0.5",
+   "rel": "v0.5.1",
    "t": "Recompilation"
   },
   {
@@ -37304,7 +37342,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-08",
    "d": "Konami Run And Gun Recomp",
    "g": "Run and Gun",
@@ -37914,7 +37952,7 @@
    ],
    "pr": "ProjectMysteryMachine",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.6.2",
    "t": "Recompilation"
   },
   {
@@ -38829,7 +38867,7 @@
    ],
    "pr": "Dagda",
    "pre": true,
-   "rel": "v0.1.4-preview",
+   "rel": "v0.1.5-preview",
    "t": "Recompilation"
   },
   {
@@ -38917,7 +38955,7 @@
    ],
    "pr": "Izanagi",
    "pre": true,
-   "rel": "v0.1.8.6",
+   "rel": "v0.1.8.7",
    "t": "Recompilation"
   },
   {
@@ -39139,7 +39177,7 @@
    ],
    "pr": "ShrekTreasureHuntRecomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -39274,7 +39312,7 @@
    ],
    "pr": "SilentHill-BookOfMemories-PC",
    "pre": false,
-   "rel": "v0.3.6",
+   "rel": "v0.3.7",
    "t": "Recompilation"
   },
   {
@@ -40173,7 +40211,7 @@
    ],
    "pr": "GiantsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.4",
+   "rel": "v0.10.0-beta.5",
    "t": "Recompilation"
   },
   {
@@ -40190,7 +40228,7 @@
    ],
    "pr": "ImaginatorsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.9",
+   "rel": "v0.11.0-beta.1",
    "t": "Recompilation"
   },
   {
@@ -40279,7 +40317,7 @@
    ],
    "pr": "SuperChargersRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.7",
+   "rel": "v0.10.0-beta.8",
    "t": "Recompilation"
   },
   {
@@ -40313,7 +40351,7 @@
    ],
    "pr": "SwapForceRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.5",
+   "rel": "v0.10.0-beta.6",
    "t": "Recompilation"
   },
   {
@@ -40347,7 +40385,7 @@
    ],
    "pr": "TrapTeamRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.8",
+   "rel": "v0.10.0-beta.9",
    "t": "Recompilation"
   },
   {
@@ -40487,7 +40525,7 @@
    ],
    "pr": "smashport",
    "pre": false,
-   "rel": "v1.0.29",
+   "rel": "v1.0.30",
    "t": "Recompilation"
   },
   {
@@ -40750,7 +40788,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-14",
    "d": "A native Windows PC port of Sonic Advance 2",
    "g": "Sonic Advance 2",
@@ -40952,6 +40990,23 @@
    "pr": "SonicGenerations-iOS",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-17",
+   "d": "Sonic Generations (3DS) running natively on Windows via static recompilation. Bring your own game: no game files included.",
+   "g": "Sonic Generations",
+   "id": "db:meandmydawgcoco-collab/sonic-generations-pc",
+   "k": "meandmydawgcoco-collab/sonic-generations-pc",
+   "lc": "2026-12-17T04:45:20Z",
+   "p": "3DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "sonic-generations-pc",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -42278,7 +42333,7 @@
    ],
    "pr": "ss3x-recomp",
    "pre": false,
-   "rel": "v0.3.2",
+   "rel": "v0.3.4",
    "t": "Recompilation"
   },
   {
@@ -43547,7 +43602,7 @@
    ],
    "pr": "3DNewLand",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.9",
    "t": "Recompilation"
   },
   {
@@ -43762,7 +43817,7 @@
    "po": [],
    "pr": "sm64coopdx-webos",
    "pre": false,
-   "rel": "v0.1.7",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -44298,7 +44353,7 @@
    ],
    "pr": "atlas-recomp",
    "pre": false,
-   "rel": "v0.7.0",
+   "rel": "v0.8.0",
    "t": "Recompilation"
   },
   {
@@ -45666,7 +45721,7 @@
    ],
    "pr": "openkumite",
    "pre": false,
-   "rel": "v0.9.3",
+   "rel": "v0.10.0",
    "t": "Recompilation"
   },
   {
@@ -45874,7 +45929,7 @@
    ],
    "pr": "Tenchu-Fatal-Shadows-Recomp",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -45893,7 +45948,7 @@
    ],
    "pr": "tenchu-shinobi-gaisen-pc",
    "pre": false,
-   "rel": "v0.55.0",
+   "rel": "v0.56.0",
    "t": "Recompilation"
   },
   {
@@ -46591,6 +46646,25 @@
    "pre": false,
    "rel": "v1.1",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "[UNSTABLE] TimeSplitters (2000) for the PlayStation 2, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+   "g": "TimeSplitters",
+   "id": "db:moattic/dutyfree2000",
+   "k": "moattic/dutyfree2000",
+   "lc": "2026-12-17T03:57:55Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Android",
+    "Windows"
+   ],
+   "pr": "DutyFree2000",
+   "pre": false,
+   "rel": "v0.1.0-unstable.1",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -47844,7 +47918,7 @@
    ],
    "pr": "ToyCommander_DC_NativePort",
    "pre": true,
-   "rel": "v0.1.2-preview",
+   "rel": "v0.1.3-preview",
    "t": "Decompilation"
   },
   {
@@ -47920,7 +47994,7 @@
    ],
    "pr": "ToyStoryRacerRecomp",
    "pre": false,
-   "rel": "v0.4.3",
+   "rel": "v0.4.4",
    "t": "Recompilation"
   },
   {
@@ -48261,6 +48335,25 @@
    "pre": false,
    "rel": "v0.3.1",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-17",
+   "d": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+   "g": "Turok: Rage Wars",
+   "id": "db:moattic/monkeywars",
+   "k": "moattic/monkeywars",
+   "lc": "2026-12-17T01:51:35Z",
+   "p": "N64",
+   "po": [
+    "Android",
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MonkeyWars",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -48635,7 +48728,7 @@
    ],
    "pr": "UCMR",
    "pre": false,
-   "rel": "v0.86.046",
+   "rel": "v0.86.048",
    "t": "Recompilation"
   },
   {
@@ -48757,7 +48850,7 @@
    ],
    "pr": "Uno-2006-Xbox-360-Recompilation",
    "pre": false,
-   "rel": "v1.5.0",
+   "rel": "v1.6.0",
    "t": "Recompilation"
   },
   {
@@ -48862,7 +48955,7 @@
    ],
    "pr": "UrbanChaosRiotResponseBurnerEdition",
    "pre": false,
-   "rel": "v0.4.1",
+   "rel": "v0.4.2",
    "t": "Recompilation"
   },
   {
@@ -50767,6 +50860,23 @@
    "pr": "DOR2-Static-Recomp",
    "pre": false,
    "rel": "v0.1.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-17",
+   "d": "Unofficial native PC port of WWE RAW 2 (Xbox, 2003). Bring your own disc.",
+   "g": "WWE RAW 2",
+   "id": "db:kaikoclanworth1/wwe-raw2-pc",
+   "k": "kaikoclanworth1/wwe-raw2-pc",
+   "lc": "2026-12-17T03:49:37Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "wwe-raw2-pc",
+   "pre": false,
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
