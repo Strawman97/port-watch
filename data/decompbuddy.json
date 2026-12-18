@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:42:28+00:00",
+ "generated": "2026-12-18T21:57:47+00:00",
  "projects": [
   {
    "ai": false,
@@ -198,7 +198,7 @@
    ],
    "pr": "18Wheeler--QilinRecomp",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.2",
    "t": "Recompilation"
   },
   {
@@ -1045,7 +1045,7 @@
    ],
    "pr": "alien-front-recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -2853,7 +2853,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-09",
    "d": "Battletoads in Battlemaniacs SNES",
    "g": "Battletoads in Battlemaniacs",
@@ -4706,7 +4706,7 @@
    ],
    "pr": "fourth-degree-burns",
    "pre": false,
-   "rel": "v0.1",
+   "rel": "v0.2",
    "t": "Recompilation"
   },
   {
@@ -7084,7 +7084,7 @@
    ],
    "pr": "ctr-rs",
    "pre": false,
-   "rel": "v0.3.12",
+   "rel": "v0.3.13",
    "t": "Reimplementation"
   },
   {
@@ -9482,6 +9482,23 @@
    "pr": "Digimon-World-Data-Squad-Recomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-18",
+   "d": "Port nativo do Digimon World Data Squad (PS2) para macOS por recompilação estática",
+   "g": "Digimon World Data Squad",
+   "id": "db:ytaloazeredo/dwds-recomp",
+   "k": "ytaloazeredo/dwds-recomp",
+   "lc": "2026-12-18T15:09:52Z",
+   "p": "PS2",
+   "po": [
+    "macOS"
+   ],
+   "pr": "dwds-recomp",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -19498,6 +19515,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-15",
+   "d": "",
+   "g": "Indiana Jones and the Infernal Machine",
+   "id": "db:fzurita/n64-ijim-decomp",
+   "k": "fzurita/n64-ijim-decomp",
+   "lc": "2026-12-18T14:56:21Z",
+   "p": "N64",
+   "po": [
+    "Windows"
+   ],
+   "pr": "n64-ijim-decomp",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-11",
    "d": "inFAMOUS (PS3, NPUA80480) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
    "g": "inFAMOUS",
@@ -21820,7 +21854,7 @@
    ],
    "pr": "kirby-adventure-recomp",
    "pre": true,
-   "rel": "v0.2.2",
+   "rel": "v0.2.4",
    "t": "Recompilation"
   },
   {
@@ -23015,7 +23049,7 @@
    ],
    "pr": "trirod",
    "pre": false,
-   "rel": "v0.5.2",
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -24561,7 +24595,7 @@
    ],
    "pr": "littlebigplanet-vita",
    "pre": false,
-   "rel": "v2.1",
+   "rel": "v2.2",
    "t": "Recompilation"
   },
   {
@@ -25280,7 +25314,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-07",
    "d": "Windows source Alpha for the Magic: The Gathering Dreamcast recompilation",
    "g": "Magic: The Gathering",
@@ -25396,7 +25430,7 @@
    ],
    "pr": "majin-recompile",
    "pre": true,
-   "rel": "v0.1.0-alpha.4",
+   "rel": "v0.1.0-alpha.5",
    "t": "Recompilation"
   },
   {
@@ -25481,6 +25515,23 @@
    "pr": "manhunt1_nx",
    "pre": false,
    "rel": "v1.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-18",
+   "d": "Unofficial native PC port of Manhunt (Xbox, Europe) using XboxXBERecomp. Bring your own disc image.",
+   "g": "Manhunt",
+   "id": "db:meandmydawgcoco-collab/manhunt-pc",
+   "k": "meandmydawgcoco-collab/manhunt-pc",
+   "lc": "2026-12-18T15:00:53Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "manhunt-pc",
+   "pre": false,
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -25627,7 +25678,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-18",
    "d": "Mario & Luigi: Superstar Saga + Bowser's Minions (3DS) running natively on Windows via static recompilation. Bring your own game: no game files here.",
    "g": "Mario & Luigi: Superstar Saga + Bowser's Minions",
@@ -32007,7 +32058,7 @@
    ],
    "pr": "OPUC_1-2_Recomp",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.0.1",
    "t": "Recompilation"
   },
   {
@@ -33679,7 +33730,7 @@
    ],
    "pr": "allstars-port",
    "pre": false,
-   "rel": "v0.7.8",
+   "rel": "v0.7.9",
    "t": "Recompilation"
   },
   {
@@ -37063,7 +37114,7 @@
    ],
    "pr": "CyborgKitty",
    "pre": false,
-   "rel": "v0.0.3",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -37610,7 +37661,7 @@
    ],
    "pr": "RhythmHeavenFever--QilinRecomp",
    "pre": false,
-   "rel": "v0.22.0",
+   "rel": "v0.22.1",
    "t": "Recompilation"
   },
   {
@@ -39065,7 +39116,7 @@
    ],
    "pr": "sega-rally-2006",
    "pre": false,
-   "rel": "v0.1.12",
+   "rel": "v0.1.13",
    "t": "Recompilation"
   },
   {
@@ -40218,7 +40269,7 @@
    ],
    "pr": "SilentHill-BookOfMemories-PC",
    "pre": false,
-   "rel": "v0.3.12",
+   "rel": "v0.3.14",
    "t": "Recompilation"
   },
   {
@@ -41117,7 +41168,7 @@
    ],
    "pr": "GiantsRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.6",
+   "rel": "v0.10.0-beta.7",
    "t": "Recompilation"
   },
   {
@@ -41134,7 +41185,7 @@
    ],
    "pr": "ImaginatorsRecomp",
    "pre": true,
-   "rel": "v0.11.0-beta.2",
+   "rel": "v0.11.0-beta.3",
    "t": "Recompilation"
   },
   {
@@ -41223,7 +41274,7 @@
    ],
    "pr": "SuperChargersRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.9",
+   "rel": "v0.11.0-beta.1",
    "t": "Recompilation"
   },
   {
@@ -41257,7 +41308,7 @@
    ],
    "pr": "SwapForceRecomp",
    "pre": true,
-   "rel": "v0.10.0-beta.7",
+   "rel": "v0.10.0-beta.8",
    "t": "Recompilation"
   },
   {
@@ -41291,7 +41342,7 @@
    ],
    "pr": "TrapTeamRecomp",
    "pre": true,
-   "rel": "v0.11.0-beta.1",
+   "rel": "v0.11.0-beta.2",
    "t": "Recompilation"
   },
   {
@@ -41899,7 +41950,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-12-17",
    "d": "Sonic Generations (3DS) running natively on Windows via static recompilation. Bring your own game: no game files included.",
    "g": "Sonic Generations",
@@ -42610,6 +42661,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-18",
+   "d": "Clean-room static recompilation of Spawn: In the Demon's Hand (Dreamcast) for Windows x64, built on dreamcomp.",
+   "g": "Spawn: In the Demon's Hand",
+   "id": "db:artem03r/spawn-demon-recomp",
+   "k": "artem03r/spawn-demon-recomp",
+   "lc": "2026-12-18T14:09:44Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "spawn-demon-recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-03",
    "d": "SFC-Recomp is an unofficial, fan-made project. It is not affiliated with, endorsed by or sponsored by Idea Factory. Spectral Force and Spectral Force Chronicle are trademarks of their owner and are used here only to say which game this works with.",
    "g": "Spectral Force Chronicle",
@@ -43154,7 +43222,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-09",
    "d": "A native PC port of SSX (2012), decoded with help from Claude from the Xbox 360 disc and rebuilt in Rust on Bevy.",
    "g": "SSX",
@@ -45286,7 +45354,7 @@
    ],
    "pr": "atlas-recomp",
    "pre": false,
-   "rel": "v0.9.1",
+   "rel": "v0.9.2",
    "t": "Recompilation"
   },
   {
@@ -45301,7 +45369,7 @@
    "po": [],
    "pr": "super-odyssey-ps5",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -46267,7 +46335,7 @@
    ],
    "pr": "Syphon-Filtered-Recomp",
    "pre": false,
-   "rel": "v0.4.0",
+   "rel": "v0.4.1",
    "t": "Recompilation"
   },
   {
@@ -46479,7 +46547,7 @@
    ],
    "pr": "tales-of-hearts-r-recomp",
    "pre": false,
-   "rel": "v1.4",
+   "rel": "v1.4.1",
    "t": "Recompilation"
   },
   {
@@ -47039,7 +47107,7 @@
    ],
    "pr": "terra-diver-enhanced-edition",
    "pre": false,
-   "rel": "v0.4.63",
+   "rel": "v0.4.65",
    "t": "Recompilation"
   },
   {
@@ -47529,7 +47597,7 @@
    ],
    "pr": "Time-Crisis-5-recomp",
    "pre": false,
-   "rel": "v1.0.17",
+   "rel": "v1.0.18",
    "t": "Recompilation"
   },
   {
@@ -47977,7 +48045,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-03",
    "d": "Native recompilation launcher for TOCA Race Driver 2 on PlayStation 2",
    "g": "TOCA Race Driver 2",
@@ -49067,7 +49135,7 @@
    ],
    "pr": "transformers-dotm",
    "pre": false,
-   "rel": "v1.4.0",
+   "rel": "v1.4.5",
    "t": "Recompilation"
   },
   {
@@ -49767,7 +49835,7 @@
    ],
    "pr": "UCMR",
    "pre": false,
-   "rel": "v0.86.052",
+   "rel": "v0.86.053",
    "t": "Recompilation"
   },
   {
@@ -50101,26 +50169,6 @@
    "pr": "vagrant-story-reimagined",
    "pre": false,
    "rel": "v1.0.3",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-16",
-   "d": "The project took its downloads down. It comes back the moment a new one is posted.",
-   "g": "Vagrant Story",
-   "id": "db:rakuensoftware/vagrant",
-   "k": "rakuensoftware/vagrant",
-   "lc": "2026-12-05T15:36:24Z",
-   "p": "PS1",
-   "po": [
-    "macOS",
-    "Android",
-    "Linux",
-    "Windows"
-   ],
-   "pr": "vagrant",
-   "pre": true,
-   "rel": "v0.1.0-preview.main.47536638403",
    "t": "Recompilation"
   },
   {
@@ -50651,7 +50699,7 @@
    ],
    "pr": "vs4-2006-enhanced",
    "pre": false,
-   "rel": "v1.3",
+   "rel": "v1.4",
    "t": "Recompilation"
   },
   {
@@ -51424,7 +51472,7 @@
    ],
    "pr": "WiiSports-WiiPlay--QilinRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -52816,7 +52864,7 @@
    ],
    "pr": "project-zohar",
    "pre": false,
-   "rel": "0.3.0",
+   "rel": "0.3.1",
    "t": "Recompilation"
   },
   {
