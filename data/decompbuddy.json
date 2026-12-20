@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:15:47+00:00",
+ "generated": "2026-12-19T23:53:48+00:00",
  "projects": [
   {
    "ai": false,
@@ -921,7 +921,7 @@
    ],
    "pr": "hbht",
    "pre": false,
-   "rel": "v4",
+   "rel": "v5",
    "t": "Reimplementation"
   },
   {
@@ -1079,7 +1079,7 @@
    ],
    "pr": "alien-front-recomp",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -1766,6 +1766,24 @@
   },
   {
    "ai": false,
+   "at": "2026-12-18",
+   "d": "Native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U, SLUS-20249)",
+   "g": "Armored Core 2: Another Age",
+   "id": "db:zexyen/deimos",
+   "k": "zexyen/deimos",
+   "lc": "2026-12-19T06:21:20Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Deimos",
+   "pre": false,
+   "rel": "v0.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-17",
    "d": "Local Windows x64 recompilation tools for ACLR (SLPS_254.62, JP / standard CN). Bring your own disc image.",
    "g": "Armored Core: Last Raven",
@@ -1863,7 +1881,7 @@
    ],
    "pr": "ACVD-Port",
    "pre": true,
-   "rel": "v0.1.0-beta",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -1898,7 +1916,7 @@
    ],
    "pr": "arms-vr",
    "pre": false,
-   "rel": "v1.1.1",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -2233,6 +2251,23 @@
    "pr": "asura-wrath-pc",
    "pre": false,
    "rel": "asura",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "A native Windows version of the PlayStation 2 game ATV Offroad Fury 2. The game's program has been translated into PC code (a static recompilation), so it runs without an emulator.",
+   "g": "ATV Offroad Fury 2",
+   "id": "db:burrrrr1s/atv-offroad-fury-2-recomp",
+   "k": "burrrrr1s/atv-offroad-fury-2-recomp",
+   "lc": "2026-12-19T15:39:43Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ATV-Offroad-Fury-2-recomp",
+   "pre": false,
+   "rel": "Initial_Release",
    "t": "Recompilation"
   },
   {
@@ -2951,7 +2986,7 @@
    ],
    "pr": "BTTSNESRecomp",
    "pre": false,
-   "rel": "v0.2.3",
+   "rel": "v0.2.4",
    "t": "Recompilation"
   },
   {
@@ -4336,6 +4371,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-19",
+   "d": "Static recompilation of Breath of Fire (SNES) with snesrecomp. No ROM or game data included.",
+   "g": "Breath of Fire",
+   "id": "db:rages4calm/breathoffiresnesrecomp",
+   "k": "rages4calm/breathoffiresnesrecomp",
+   "lc": "2026-12-19T17:33:31Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "BreathOfFireSNESRecomp",
+   "pre": false,
+   "rel": "v0.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-30",
    "d": "Native PC port of Breath of Fire: Dragon Quarter (PS2, SLUS-20499), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
    "g": "Breath of Fire: Dragon Quarter",
@@ -5085,7 +5137,7 @@
    ],
    "pr": "cod-rtv-pc",
    "pre": true,
-   "rel": "v1.0.0",
+   "rel": "v1.0.1",
    "t": "Decompilation"
   },
   {
@@ -5584,6 +5636,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
+   "g": "Castlevania: Portrait of Ruin",
+   "id": "db:neguchads/cpor-nds-recomp",
+   "k": "neguchads/cpor-nds-recomp",
+   "lc": "2026-12-19T06:16:34Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "cpor-nds-recomp",
+   "pre": true,
+   "rel": "v0.1.0-alpha.1",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-20",
    "d": "Port experimental nativo de Castlevania Symphony of the Night Saturn: motor, recompilador, ferramentas e testes; sem arquivos do jogo.",
@@ -5651,6 +5720,25 @@
    "pre": false,
    "rel": "v0.8.200",
    "t": "Decompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Castlevania: The Dracula X Chronicles on Windows, Linux and Android. Recompiled from the PSP original, with true 60 fps.",
+   "g": "Castlevania: The Dracula X Chronicles",
+   "id": "db:greenstrangerjr/aljibaxc-recomp",
+   "k": "greenstrangerjr/aljibaxc-recomp",
+   "lc": "2026-12-19T18:07:42Z",
+   "p": "PSP",
+   "po": [
+    "Windows",
+    "Android",
+    "Linux"
+   ],
+   "pr": "AljibaXC-Recomp",
+   "pre": false,
+   "rel": "v1.00",
+   "t": "Recompilation"
   },
   {
    "ai": false,
@@ -7429,7 +7517,7 @@
    ],
    "pr": "Crimson-Sea-PC-Port",
    "pre": false,
-   "rel": "v0.8.0",
+   "rel": "v0.8.1",
    "t": "Recompilation"
   },
   {
@@ -7446,7 +7534,7 @@
    ],
    "pr": "Crimson-Skies-High-Road-To-Revenge-Repo",
    "pre": false,
-   "rel": "v1.24.1",
+   "rel": "v1.25.0",
    "t": "Recompilation"
   },
   {
@@ -8252,7 +8340,7 @@
    ],
    "pr": "Cab603",
    "pre": false,
-   "rel": "v0.1.12",
+   "rel": "v0.1.13",
    "t": "Recompilation"
   },
   {
@@ -8946,7 +9034,7 @@
    ],
    "pr": "DSSNESRecomp",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -9954,7 +10042,7 @@
    ],
    "pr": "Dissidia012-PC",
    "pre": false,
-   "rel": "v1.2.2",
+   "rel": "v1.2.3",
    "t": "Recompilation"
   },
   {
@@ -10363,7 +10451,7 @@
    ],
    "pr": "DK3SNESRecomp",
    "pre": false,
-   "rel": "v0.2.3",
+   "rel": "v0.2.4",
    "t": "Recompilation"
   },
   {
@@ -11258,7 +11346,7 @@
    ],
    "pr": "Bianca",
    "pre": true,
-   "rel": "v0.1.0-preview",
+   "rel": "v0.1.2-preview",
    "t": "Recompilation"
   },
   {
@@ -11399,7 +11487,7 @@
    ],
    "pr": "dqm-dwm-recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -11988,7 +12076,7 @@
    ],
    "pr": "PORTHEON",
    "pre": false,
-   "rel": "7.4",
+   "rel": "7.5",
    "t": "Recompilation"
   },
   {
@@ -12621,6 +12709,23 @@
     "macOS"
    ],
    "pr": "evil-dead-hail-to-the-king-recomp",
+   "pre": false,
+   "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-19",
+   "d": "Evil Night (Konami M2 arcade) recompiled for Windows. Bring your own MAME files.",
+   "g": "Evil Night",
+   "id": "db:quietclubgames/renight",
+   "k": "quietclubgames/renight",
+   "lc": "2026-12-19T11:39:23Z",
+   "p": "Arcade",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ReNight",
    "pre": false,
    "rel": "v0.1.1",
    "t": "Recompilation"
@@ -14345,7 +14450,30 @@
    ],
    "pr": "FBSNESRecomp",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "FlatOut and FlatOut 2 (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+   "g": "FlatOut",
+   "games": [
+    {
+     "platform": "Xbox (original)",
+     "title": "FlatOut 2"
+    }
+   ],
+   "id": "db:sanyokkua/flatout-xbox-port",
+   "k": "sanyokkua/flatout-xbox-port",
+   "lc": "2026-12-19T09:11:34Z",
+   "p": "Xbox (original)",
+   "po": [
+    "macOS"
+   ],
+   "pr": "flatout-xbox-port",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -15059,6 +15187,29 @@
   },
   {
    "ai": false,
+   "at": "2026-12-19",
+   "d": "A static recompilation of the original PS1 and GBA Fighting Game, with tons of features, omake gallery and history, a true homage to the NAPS team games!",
+   "g": "Gekido: Urban Fighters",
+   "games": [
+    {
+     "platform": "GBA",
+     "title": "Gekido Advance: Kintaro's Revenge"
+    }
+   ],
+   "id": "db:kingpinzero/gekido-collection",
+   "k": "kingpinzero/gekido-collection",
+   "lc": "2026-12-19T18:07:15Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Gekido-Collection",
+   "pre": false,
+   "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-22",
    "d": "Genma Onimusha Android ARM64 (API 29+, Vulkan 1.0+) static recompilation port & APK release pipeline",
    "g": "Genma Onimusha",
@@ -15419,6 +15570,23 @@
    "pr": "gogoackman1recomp",
    "pre": false,
    "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Builds your own copy of Go Vacation into a native Windows program. Contains no game code or assets.",
+   "g": "Go Vacation",
+   "id": "db:hottuck71/vacationrecomp",
+   "k": "hottuck71/vacationrecomp",
+   "lc": "2026-12-19T08:06:50Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "VacationRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -16381,7 +16549,7 @@
    ],
    "pr": "Gran-Turismo-4-ReGPU",
    "pre": false,
-   "rel": "v0.8.1-beta",
+   "rel": "v0.8.2-beta",
    "t": "Decompilation"
   },
   {
@@ -16433,6 +16601,23 @@
    "pr": "Project-Grand-Tourer-Advanced",
    "pre": false,
    "rel": "v20261218-1537",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+   "g": "Gran Turismo 7",
+   "id": "db:0xbiel/armgt",
+   "k": "0xbiel/armgt",
+   "lc": "2026-12-19T16:43:00Z",
+   "p": "PS4",
+   "po": [
+    "macOS"
+   ],
+   "pr": "armGT",
+   "pre": false,
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -17756,7 +17941,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
+   "ai": false,
    "at": "2026-10-19",
    "d": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
    "g": ".hack",
@@ -18058,24 +18243,6 @@
    "pr": "halo-64",
    "pre": false,
    "rel": "v0.8.0",
-   "t": "Decompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-12",
-   "d": "Halo: Combat Evolved for the PS Vita (decomp port)",
-   "g": "Halo: Combat Evolved",
-   "id": "db:birchwoodgod/halo-ce-vita",
-   "k": "birchwoodgod/halo-ce-vita",
-   "lc": "2026-11-03T00:33:13Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "halo-ce-vita",
-   "pre": false,
-   "rel": "v1.1.3",
    "t": "Decompilation"
   },
   {
@@ -18569,7 +18736,7 @@
    ],
    "pr": "animal-parade-remarched",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -19126,7 +19293,7 @@
    ],
    "pr": "HOTD4-recomp",
    "pre": false,
-   "rel": "v1.3.36",
+   "rel": "v1.3.37",
    "t": "Recompilation"
   },
   {
@@ -21862,7 +22029,7 @@
    ],
    "pr": "verdite1",
    "pre": true,
-   "rel": "v0.4.1",
+   "rel": "v0.4.2",
    "t": "Recompilation"
   },
   {
@@ -21933,7 +22100,7 @@
    ],
    "pr": "holyland",
    "pre": true,
-   "rel": "v0.4.3",
+   "rel": "v0.4.4",
    "t": "Recompilation"
   },
   {
@@ -22054,7 +22221,7 @@
    ],
    "pr": "KSSSNESRecomp",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.9",
    "t": "Recompilation"
   },
   {
@@ -22090,7 +22257,7 @@
    ],
    "pr": "kirby-adventure-recomp",
    "pre": true,
-   "rel": "v0.2.4",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -23409,7 +23576,7 @@
    ],
    "pr": "FSAE-Recomp",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.3",
    "t": "Recompilation"
   },
   {
@@ -25768,7 +25935,7 @@
    ],
    "pr": "manhunt-pc",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -26051,7 +26218,7 @@
    ],
    "pr": "MarioKartDD--QilinRecomp",
    "pre": false,
-   "rel": "v0.8.4",
+   "rel": "v0.8.6",
    "t": "Recompilation"
   },
   {
@@ -26335,7 +26502,7 @@
    ],
    "pr": "Party9Recomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -26353,6 +26520,23 @@
    "pr": "mpsrecomp",
    "pre": false,
    "rel": "v0.2.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Unofficial Windows x64 recompilation of Mario + Rabbids Kingdom Battle (1.9.589692), based on TOTK Recomp/Vulkan. Seeking help investigating a menu camera bug after Versus/DK DLC. No game data included.",
+   "g": "Mario + Rabbids Kingdom Battle",
+   "id": "db:mobiusrj/xrabbids",
+   "k": "mobiusrj/xrabbids",
+   "lc": "2026-12-19T16:50:31Z",
+   "p": "Switch",
+   "po": [
+    "Windows"
+   ],
+   "pr": "XRabbids",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -26401,7 +26585,7 @@
    ],
    "pr": "mario-tennis-fever-recomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.4.0",
    "t": "Recompilation"
   },
   {
@@ -27779,7 +27963,7 @@
    ],
    "pr": "Rickubik-TwinSnakes-PC",
    "pre": false,
-   "rel": "v2.1.6",
+   "rel": "v2.1.7",
    "t": "Recompilation"
   },
   {
@@ -29191,7 +29375,7 @@
    ],
    "pr": "MHGURecomp-iOS",
    "pre": false,
-   "rel": "0.23.1.1",
+   "rel": "0.23.2.1",
    "t": "Recompilation"
   },
   {
@@ -29480,7 +29664,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-16",
    "d": "Native PC port in the making of Mortal Kombat Gold (Dreamcast), on katana-recomp. Bring your own disc; no game data here.",
    "g": "Mortal Kombat Gold",
@@ -29579,7 +29763,7 @@
    ],
    "pr": "wushi-recomp",
    "pre": false,
-   "rel": "v0.1.1",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -29615,6 +29799,29 @@
    "pr": "ShaolinMonks-Android",
    "pre": false,
    "rel": "v1.1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-16",
+   "d": "Native PC port of Mortal Kombat: Special Forces (June 2000 US retail + May 11, 1999 prototype with playable Jax & Sonya), built from your own disc(s) with psyq-recomp. No game data. Apache-2.0.",
+   "g": "Mortal Kombat: Special Forces",
+   "games": [
+    {
+     "platform": "PS1",
+     "title": "Mortal Kombat: Special Forces (1999)"
+    }
+   ],
+   "id": "db:codalilitari/openmksf",
+   "k": "codalilitari/openmksf",
+   "lc": "2026-12-19T08:20:11Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "OpenMKSF",
+   "pre": true,
+   "rel": "v0.1.0-preview.1",
    "t": "Recompilation"
   },
   {
@@ -30631,7 +30838,7 @@
    ],
    "pr": "NSV3-Android",
    "pre": false,
-   "rel": "v0.1.30",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -31050,7 +31257,7 @@
    ],
    "pr": "prostreet-ios",
    "pre": false,
-   "rel": "0.1.0",
+   "rel": "0.1.2",
    "t": "Recompilation"
   },
   {
@@ -31100,6 +31307,23 @@
    "pr": "reUndr-ps5",
    "pre": false,
    "rel": "01.003.000",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Need for Speed: Underground (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+   "g": "Need for Speed: Underground",
+   "id": "db:sanyokkua/nfsu-xbox-port",
+   "k": "sanyokkua/nfsu-xbox-port",
+   "lc": "2026-12-19T09:13:55Z",
+   "p": "Xbox (original)",
+   "po": [
+    "macOS"
+   ],
+   "pr": "nfsu-xbox-port",
+   "pre": false,
+   "rel": "v0.2.2",
    "t": "Recompilation"
   },
   {
@@ -32945,7 +33169,7 @@
    ],
    "pr": "ortarecomp",
    "pre": false,
-   "rel": "v0.1.20",
+   "rel": "v0.1.21",
    "t": "Recompilation"
   },
   {
@@ -33660,7 +33884,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-11-09",
    "d": "A native port of Phantasy Star IV: the game's own code, recompiled. Widescreen, modern text, rewind and more. Bring your own ROM.",
    "g": "Phantasy Star IV: The End of the Millennium",
@@ -34586,7 +34810,7 @@
    ],
    "pr": "LZA-Recomp",
    "pre": true,
-   "rel": "LegendsA-v1.4.0",
+   "rel": "LegendsZA-v1.4.0",
    "t": "Recompilation"
   },
   {
@@ -35764,7 +35988,7 @@
    ],
    "pr": "pes2013-recomp",
    "pre": false,
-   "rel": "v0.1.13",
+   "rel": "v0.1.14",
    "t": "Recompilation"
   },
   {
@@ -36721,7 +36945,7 @@
    ],
    "pr": "r-racing-evolution",
    "pre": false,
-   "rel": "v0.1.13",
+   "rel": "v0.1.15",
    "t": "Recompilation"
   },
   {
@@ -37475,7 +37699,7 @@
    ],
    "pr": "CyborgKitty",
    "pre": false,
-   "rel": "v0.1.7",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -37600,7 +37824,7 @@
    ],
    "pr": "Rust.Recomp.RE4",
    "pre": false,
-   "rel": "v1.2.2",
+   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -39545,7 +39769,7 @@
    ],
    "pr": "sega-rally-2006",
    "pre": false,
-   "rel": "v0.1.14",
+   "rel": "v0.1.16",
    "t": "Recompilation"
   },
   {
@@ -39685,6 +39909,21 @@
    "pre": false,
    "rel": "v1.0.2",
    "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-19",
+   "d": "",
+   "g": "Serial Experiments Lain",
+   "id": "db:0krohska/lain-psx-decompiled",
+   "k": "0krohska/lain-psx-decompiled",
+   "lc": "2026-12-19T16:52:11Z",
+   "p": "PS1",
+   "po": [],
+   "pr": "lain-psx-decompiled",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -40323,7 +40562,7 @@
    ],
    "pr": "p3fes-recompilation",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -40698,7 +40937,7 @@
    ],
    "pr": "SilentHill-BookOfMemories-PC",
    "pre": false,
-   "rel": "v0.3.18",
+   "rel": "v0.3.21",
    "t": "Recompilation"
   },
   {
@@ -40987,7 +41226,7 @@
    ],
    "pr": "TSBNSNESRecomp",
    "pre": false,
-   "rel": "v0.1.9",
+   "rel": "v0.1.10",
    "t": "Recompilation"
   },
   {
@@ -41039,7 +41278,7 @@
    ],
    "pr": "TSGOG-PC",
    "pre": false,
-   "rel": "Beta-1",
+   "rel": "beta-2",
    "t": "Decompilation"
   },
   {
@@ -42910,7 +43149,7 @@
    ],
    "pr": "South-Park-Recomp",
    "pre": false,
-   "rel": "v0.3.2",
+   "rel": "v0.3.3",
    "t": "Recompilation"
   },
   {
@@ -42927,7 +43166,7 @@
    ],
    "pr": "South-Park-Recomp-Brazil",
    "pre": false,
-   "rel": "v0.3.2",
+   "rel": "v0.3.3",
    "t": "Recompilation"
   },
   {
@@ -43757,6 +43996,21 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "SSX On Tour (GameCube) natively on the Nintendo Switch, by static recompilation",
+   "g": "SSX On Tour",
+   "id": "db:sbananz/ssxontournx",
+   "k": "sbananz/ssxontournx",
+   "lc": "2026-12-19T17:32:58Z",
+   "p": "GameCube",
+   "po": [],
+   "pr": "SSXOnTourNX",
+   "pre": false,
+   "rel": "v0.9.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-17",
    "d": "3D edition of SerenityG4K's SpaceAnimalsRecomp: native per-eye stereoscopic 3D (interlaced, SBS, TAB, Leia SR) and all shaders translated.",
@@ -44005,6 +44259,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-19",
+   "d": "Star Trek: Voyager - Elite Force for the original Xbox",
+   "g": "Star Trek: Voyager - Elite Force",
+   "id": "db:gtteancum/star-trek-elite-force-x",
+   "k": "gtteancum/star-trek-elite-force-x",
+   "lc": "2026-11-23T03:22:10Z",
+   "p": "Xbox (original)",
+   "po": [],
+   "pr": "Star-Trek-Elite-Force-X",
+   "pre": false,
+   "rel": "v0.9.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-23",
    "d": "ATARI Star Wars Arcade — Recomp Edition: Atari's Star Wars (1983) and The Empire Strikes Back (1985) recompiled for PC - true 16:9, vector options menu, 120 Hz+, autofire, yoke support. Bring your own MAME ROMs.",
    "g": "Star Wars",
@@ -44113,7 +44382,7 @@
    ],
    "pr": "SWBF3-PC",
    "pre": false,
-   "rel": "v0.7.3",
+   "rel": "v0.7.4",
    "t": "Recompilation"
   },
   {
@@ -44552,7 +44821,7 @@
    ],
    "pr": "SFIITRecomp",
    "pre": false,
-   "rel": "v0.1.9",
+   "rel": "v0.1.10",
    "t": "Recompilation"
   },
   {
@@ -44728,7 +44997,7 @@
    ],
    "pr": "stuntracefx",
    "pre": false,
-   "rel": "v1.1",
+   "rel": "v1.2",
    "t": "Decompilation"
   },
   {
@@ -45667,7 +45936,7 @@
    ],
    "pr": "SMKSNESRecomp",
    "pre": false,
-   "rel": "v0.2.2",
+   "rel": "v0.2.3",
    "t": "Recompilation"
   },
   {
@@ -48039,7 +48308,7 @@
    ],
    "pr": "Time-Crisis-5-recomp",
    "pre": false,
-   "rel": "v1.0.18",
+   "rel": "v1.0.22",
    "t": "Recompilation"
   },
   {
@@ -48501,7 +48770,7 @@
    ],
    "pr": "toca-race-driver-2",
    "pre": false,
-   "rel": "v1.0.13",
+   "rel": "v1.0.15",
    "t": "Recompilation"
   },
   {
@@ -48597,7 +48866,7 @@
    ],
    "pr": "tokyo-xtreme-racer-3",
    "pre": false,
-   "rel": "v0.1.14",
+   "rel": "v0.1.16",
    "t": "Recompilation"
   },
   {
@@ -48634,7 +48903,7 @@
    ],
    "pr": "tokyo-xtreme-racer-drift",
    "pre": false,
-   "rel": "v0.1.11",
+   "rel": "v0.1.13",
    "t": "Recompilation"
   },
   {
@@ -48653,7 +48922,7 @@
    ],
    "pr": "tokyo-xtreme-racer-drift-2",
    "pre": false,
-   "rel": "v0.1.13",
+   "rel": "v0.1.15",
    "t": "Recompilation"
   },
   {
@@ -48672,7 +48941,7 @@
    ],
    "pr": "tokyo-xtreme-racer-zero",
    "pre": false,
-   "rel": "v0.1.12",
+   "rel": "v0.1.14",
    "t": "Recompilation"
   },
   {
@@ -48725,7 +48994,7 @@
    ],
    "pr": "TomJerryRecomp",
    "pre": false,
-   "rel": "v0.2.4",
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -49671,6 +49940,21 @@
     "Windows"
    ],
    "pr": "transformers-dotm",
+   "pre": false,
+   "rel": "v1.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Transformers: The Game (Xbox 360) on the Nintendo Switch (homebrew): a ReXGlue static recompilation with the Renut renderer.",
+   "g": "Transformers: The Game",
+   "id": "db:iqbalriz/transformers-nx",
+   "k": "iqbalriz/transformers-nx",
+   "lc": "2026-12-19T14:10:39Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "transformers-nx",
    "pre": false,
    "rel": "v1.3.0",
    "t": "Recompilation"
@@ -50706,6 +50990,26 @@
    "pr": "vagrant-story-reimagined",
    "pre": false,
    "rel": "v1.0.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-16",
+   "d": "The project took its downloads down. It comes back the moment a new one is posted.",
+   "g": "Vagrant Story",
+   "id": "db:rakuensoftware/vagrant",
+   "k": "rakuensoftware/vagrant",
+   "lc": "2026-12-05T15:36:24Z",
+   "p": "PS1",
+   "po": [
+    "macOS",
+    "Android",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "vagrant",
+   "pre": true,
+   "rel": "v0.1.0-preview.main.47536638403",
    "t": "Recompilation"
   },
   {
@@ -51880,6 +52184,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-19",
+   "d": "Builds your own copy of Wii Music into a native Windows program. Contains no game code or assets.",
+   "g": "Wii Music",
+   "id": "db:hottuck71/musicrecomp",
+   "k": "hottuck71/musicrecomp",
+   "lc": "2026-12-19T07:59:31Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "MusicRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-20",
    "d": "Builds your own copy of Wii Party into a native Windows program. Contains no game code or assets.",
    "g": "Wii Party",
@@ -51892,7 +52213,24 @@
    ],
    "pr": "PartyRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Builds your own copy of Wii Play into a native Windows program. Contains no game code or assets.",
+   "g": "Wii Play",
+   "id": "db:hottuck71/playrecomp",
+   "k": "hottuck71/playrecomp",
+   "lc": "2026-12-19T07:57:12Z",
+   "p": "Wii",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PlayRecomp",
+   "pre": false,
+   "rel": "v0.1.0",
    "t": "Recompilation"
   },
   {
@@ -51984,7 +52322,7 @@
    ],
    "pr": "SportsRecomp",
    "pre": false,
-   "rel": "v0.2.0",
+   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
@@ -52026,7 +52364,7 @@
    ],
    "pr": "ResortRecomp",
    "pre": false,
-   "rel": "v1.2.0",
+   "rel": "v1.2.1",
    "t": "Recompilation"
   },
   {
@@ -52080,7 +52418,7 @@
    ],
    "pr": "SmashingRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -52205,7 +52543,7 @@
    ],
    "pr": "hdfury-recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -52477,7 +52815,7 @@
    ],
    "pr": "wrc-rally-evolved",
    "pre": true,
-   "rel": "v0.2.19",
+   "rel": "v0.2.21",
    "t": "Recompilation"
   },
   {
@@ -52611,7 +52949,7 @@
    ],
    "pr": "HCTP-PS2Recomp",
    "pre": false,
-   "rel": "v0.2.2",
+   "rel": "v0.2.3",
    "t": "Recompilation"
   },
   {
@@ -53583,7 +53921,7 @@
    ],
    "pr": "YoshisSafariRecomp",
    "pre": false,
-   "rel": "v1.0.1",
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {

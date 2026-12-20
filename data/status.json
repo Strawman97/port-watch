@@ -1,6 +1,6 @@
 {
  "format": "port-watch-status",
- "generated": "2026-12-19T21:15:46Z",
+ "generated": "2026-12-19T23:53:47Z",
  "repos": {
   "007hacky007/thats-you-desktop": {
    "assetOs": {},
@@ -256,6 +256,39 @@
     "https://raw.githubusercontent.com/0herculabs/hl360-forza4/HEAD/doc/img/vlcsnap-2026-10-16-10h51m27s363.png"
    ]
   },
+  "0krohska/lain-psx-decompiled": {
+   "assetOs": {
+    "PS Vita": true
+   },
+   "readme": {
+    "features": {
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {},
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T16:52:11Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/0krohska/lain-psx-decompiled/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T16:30:53Z",
+    "desc": "",
+    "firstRelease": "2026-12-19T16:52:11Z",
+    "full": "0krohska/lain-psx-decompiled",
+    "lang": "C",
+    "pushed": "2026-12-19T16:43:33Z",
+    "size": 2593,
+    "stars": 0
+   },
+   "shots": []
+  },
   "0r1as/twilight-princess-hd-recomp": {
    "assetOs": {
     "Linux": true,
@@ -303,6 +336,44 @@
     "https://raw.githubusercontent.com/0r1as/Twilight-Princess-HD-Recomp/HEAD/docs/images/water-cave.png",
     "https://raw.githubusercontent.com/0r1as/Twilight-Princess-HD-Recomp/HEAD/docs/images/sword-raised.png"
    ]
+  },
+  "0xbiel/armgt": {
+   "assetOs": {
+    "macOS": true
+   },
+   "readme": {
+    "features": {
+     "fg": "yes",
+     "gyro": "yes",
+     "hfr": "planned",
+     "kbm": "yes",
+     "res": "yes"
+    },
+    "os": {
+     "macOS": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T21:34:15Z",
+    "pre": false,
+    "tag": "v0.3.2",
+    "url": "https://github.com/0xbiel/armGT/releases/tag/v0.3.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T07:51:16Z",
+    "desc": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+    "firstRelease": "2026-12-19T15:13:20Z",
+    "full": "0xbiel/armGT",
+    "lang": "Objective-C++",
+    "pushed": "2026-12-19T21:34:01Z",
+    "size": 3739,
+    "stars": 15
+   },
+   "shots": []
   },
   "12feihu/bodyharvest-pc-port": {
    "assetOs": {},
@@ -756,9 +827,9 @@
     "firstRelease": "2026-11-30T08:25:14Z",
     "full": "2Jet2Set/Jet2",
     "lang": "C++",
-    "pushed": "2026-12-18T17:34:45Z",
-    "size": 22219,
-    "stars": 67
+    "pushed": "2026-12-19T22:36:03Z",
+    "size": 22346,
+    "stars": 70
    },
    "shots": [
     "https://raw.githubusercontent.com/2Jet2Set/Jet2/HEAD/docs/jet2.jpg"
@@ -808,8 +879,9 @@
    "readme": {
     "features": {
      "dlc": "yes",
-     "dlss": "planned",
+     "dlss": "yes",
      "hfr": "yes",
+     "kbm": "yes",
      "mods": "yes",
      "res": "yes"
     },
@@ -821,10 +893,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-12T14:30:46Z",
+    "date": "2026-12-19T22:01:07Z",
     "pre": false,
-    "tag": "v1.5.0.3",
-    "url": "https://github.com/360recomper/RumbleRosesReX/releases/tag/v1.5.0.3"
+    "tag": "v1.8.0",
+    "url": "https://github.com/360recomper/RumbleRosesReX/releases/tag/v1.8.0"
    },
    "repo": {
     "archived": false,
@@ -832,12 +904,19 @@
     "desc": "ReXGlue recompilation project for Rumble Roses XX",
     "firstRelease": "2026-10-15T00:02:00Z",
     "full": "360recomper/RumbleRosesReX",
-    "lang": "C#",
-    "pushed": "2026-11-12T14:32:57Z",
-    "size": 450,
+    "lang": "C++",
+    "pushed": "2026-12-19T22:01:00Z",
+    "size": 979,
     "stars": 69
    },
-   "shots": []
+   "shots": [
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/54da9b293ccbb25dd02aa8513dda5ebea360d09f/free-camera.webp",
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/1af0854a67541f9efa2ad141d2c16351219ab48d/reiko-2460-4x.jpg",
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/1af0854a67541f9efa2ad141d2c16351219ab48d/reiko-2460-off.jpg",
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/1af0854a67541f9efa2ad141d2c16351219ab48d/reiko-2460-wireframe.jpg",
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/1af0854a67541f9efa2ad141d2c16351219ab48d/reiko-1768-4x.jpg",
+    "https://raw.githubusercontent.com/fjdiazt/RumbleRosesReX/1af0854a67541f9efa2ad141d2c16351219ab48d/reiko-1768-off.jpg"
+   ]
   },
   "360recomper/svr07-recomp": {
    "assetOs": {},
@@ -1714,8 +1793,8 @@
     "firstRelease": "2026-11-10T13:08:04Z",
     "full": "969981/Recompia",
     "lang": "C++",
-    "pushed": "2026-12-19T19:54:55Z",
-    "size": 66457,
+    "pushed": "2026-12-19T21:24:27Z",
+    "size": 65708,
     "stars": 0
    },
    "shots": []
@@ -2464,10 +2543,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T11:20:02Z",
+    "date": "2026-12-19T21:20:25Z",
     "pre": false,
-    "tag": "v0.5.5",
-    "url": "https://github.com/ablindingnight/nice-crash/releases/tag/v0.5.5"
+    "tag": "v0.5.6",
+    "url": "https://github.com/ablindingnight/nice-crash/releases/tag/v0.5.6"
    },
    "repo": {
     "archived": false,
@@ -2476,8 +2555,8 @@
     "firstRelease": "2026-11-22T08:10:23Z",
     "full": "ablindingnight/nice-crash",
     "lang": "C++",
-    "pushed": "2026-12-19T11:19:55Z",
-    "size": 3222,
+    "pushed": "2026-12-19T21:20:20Z",
+    "size": 3582,
     "stars": 7
    },
    "shots": [
@@ -3143,10 +3222,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:12:18Z",
+    "date": "2026-12-19T22:13:04Z",
     "pre": false,
-    "tag": "v0.3.3",
-    "url": "https://github.com/ADHD-TISM/South-Park-Recomp/releases/tag/v0.3.3"
+    "tag": "v0.3.4",
+    "url": "https://github.com/ADHD-TISM/South-Park-Recomp/releases/tag/v0.3.4"
    },
    "repo": {
     "archived": false,
@@ -3155,8 +3234,8 @@
     "firstRelease": "2026-12-01T04:19:15Z",
     "full": "ADHD-TISM/South-Park-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T21:16:00Z",
-    "size": 2001,
+    "pushed": "2026-12-19T22:13:04Z",
+    "size": 2037,
     "stars": 5
    },
    "shots": []
@@ -3228,10 +3307,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T04:17:54Z",
+    "date": "2026-12-19T22:26:54Z",
     "pre": false,
-    "tag": "v0.1.3",
-    "url": "https://github.com/ADHD-TISM/Tenchu-Fatal-Shadows-Recomp/releases/tag/v0.1.3"
+    "tag": "v0.1.4",
+    "url": "https://github.com/ADHD-TISM/Tenchu-Fatal-Shadows-Recomp/releases/tag/v0.1.4"
    },
    "repo": {
     "archived": false,
@@ -3240,8 +3319,8 @@
     "firstRelease": "2026-12-14T05:39:09Z",
     "full": "ADHD-TISM/Tenchu-Fatal-Shadows-Recomp",
     "lang": "C",
-    "pushed": "2026-12-19T04:07:06Z",
-    "size": 1476,
+    "pushed": "2026-12-19T22:17:08Z",
+    "size": 1583,
     "stars": 4
    },
    "shots": []
@@ -5311,7 +5390,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T12:38:48Z",
     "size": 10684,
-    "stars": 2241
+    "stars": 2242
    },
    "shots": [
     "https://raw.githubusercontent.com/AjncSystem/ShadowOfTheColossus-PC/HEAD/docs/images/launcher-play.jpg",
@@ -5951,7 +6030,6 @@
   },
   "albertoha94/rust.recomp.re4": {
    "assetOs": {
-    "Linux": true,
     "Windows": true,
     "macOS": true
    },
@@ -5973,10 +6051,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T19:48:15Z",
-    "pre": false,
-    "tag": "v1.3.0",
-    "url": "https://github.com/albertoha94/Rust.Recomp.RE4/releases/tag/v1.3.0"
+    "date": "2026-12-19T23:48:31Z",
+    "pre": true,
+    "tag": "v1.3.1",
+    "url": "https://github.com/albertoha94/Rust.Recomp.RE4/releases/tag/v1.3.1"
    },
    "repo": {
     "archived": false,
@@ -5985,9 +6063,9 @@
     "firstRelease": "2026-12-05T18:51:59Z",
     "full": "albertoha94/Rust.Recomp.RE4",
     "lang": "Rust",
-    "pushed": "2026-12-19T19:43:50Z",
-    "size": 2415,
-    "stars": 5
+    "pushed": "2026-12-19T23:44:07Z",
+    "size": 2646,
+    "stars": 6
    },
    "shots": [
     "https://github.com/user-attachments/assets/1738ccc5-4349-4f33-9f30-97c9d2e30c14",
@@ -6033,8 +6111,8 @@
     "firstRelease": "2026-12-19T04:59:01Z",
     "full": "albertoha94/Rust.Recomp.RED",
     "lang": "Rust",
-    "pushed": "2026-12-19T20:28:04Z",
-    "size": 1514,
+    "pushed": "2026-12-19T23:43:37Z",
+    "size": 1681,
     "stars": 1
    },
    "shots": []
@@ -6531,7 +6609,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T15:10:45Z",
     "size": 2279,
-    "stars": 1
+    "stars": 2
    },
    "shots": [
     "https://img.youtube.com/vi/90tG1u91QdY/hqdefault.jpg"
@@ -8199,7 +8277,7 @@
     "lang": "Python",
     "pushed": "2026-11-26T12:45:42Z",
     "size": 638,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -8241,7 +8319,7 @@
     "lang": "Python",
     "pushed": "2026-11-26T11:55:37Z",
     "size": 637,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -12353,7 +12431,7 @@
     "lang": "Python",
     "pushed": "2026-11-26T15:29:09Z",
     "size": 639,
-    "stars": 1
+    "stars": 2
    },
    "shots": []
   },
@@ -18484,7 +18562,7 @@
     "lang": "Python",
     "pushed": "2026-11-26T17:10:28Z",
     "size": 636,
-    "stars": 2
+    "stars": 3
    },
    "shots": []
   },
@@ -20869,7 +20947,7 @@
     "lang": "C++",
     "pushed": "2026-10-26T12:14:21Z",
     "size": 52507,
-    "stars": 463
+    "stars": 464
    },
    "shots": []
   },
@@ -21486,8 +21564,8 @@
     "firstRelease": "2026-07-06T13:24:45Z",
     "full": "alondero/automobililamborghini-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T20:56:27Z",
-    "size": 43636,
+    "pushed": "2026-12-19T22:30:28Z",
+    "size": 44589,
     "stars": 57
    },
    "shots": [
@@ -21651,10 +21729,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T16:10:23Z",
+    "date": "2026-12-19T21:19:15Z",
     "pre": false,
-    "tag": "v1.2-mac.5",
-    "url": "https://github.com/Alountk/OpenCrown-MAC/releases/tag/v1.2-mac.5"
+    "tag": "v1.4-mac.1",
+    "url": "https://github.com/Alountk/OpenCrown-MAC/releases/tag/v1.4-mac.1"
    },
    "repo": {
     "archived": false,
@@ -21663,8 +21741,8 @@
     "firstRelease": "2026-11-23T08:47:24Z",
     "full": "Alountk/OpenCrown-MAC",
     "lang": "C++",
-    "pushed": "2026-12-19T21:16:31Z",
-    "size": 6907,
+    "pushed": "2026-12-19T21:16:57Z",
+    "size": 6914,
     "stars": 3
    },
    "shots": [
@@ -21700,7 +21778,7 @@
     "lang": "C",
     "pushed": "2026-11-05T22:45:19Z",
     "size": 4639,
-    "stars": 282
+    "stars": 281
    },
    "shots": []
   },
@@ -22540,10 +22618,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T21:07:21Z",
+    "date": "2026-12-19T22:23:29Z",
     "pre": false,
-    "tag": "v1.62.0",
-    "url": "https://github.com/AndrewAltimit/legend-of-legaia-re/releases/tag/v1.62.0"
+    "tag": "v1.63.0",
+    "url": "https://github.com/AndrewAltimit/legend-of-legaia-re/releases/tag/v1.63.0"
    },
    "repo": {
     "archived": false,
@@ -22552,8 +22630,8 @@
     "firstRelease": "2026-07-16T21:19:07Z",
     "full": "AndrewAltimit/legend-of-legaia-re",
     "lang": "Rust",
-    "pushed": "2026-12-18T18:29:50Z",
-    "size": 236029,
+    "pushed": "2026-12-19T22:23:29Z",
+    "size": 238099,
     "stars": 56
    },
    "shots": [
@@ -23228,8 +23306,8 @@
     "firstRelease": "2026-10-18T12:01:16Z",
     "full": "ankushKun/sh23ds",
     "lang": "C",
-    "pushed": "2026-12-14T11:05:48Z",
-    "size": 10331,
+    "pushed": "2026-12-19T22:14:13Z",
+    "size": 9953,
     "stars": 123
    },
    "shots": [
@@ -23778,7 +23856,11 @@
    "shots": []
   },
   "antpln/restreet2": {
-   "assetOs": {},
+   "assetOs": {
+    "Linux": true,
+    "Windows": true,
+    "macOS": true
+   },
    "readme": {
     "features": {
      "aspect": "yes",
@@ -23797,10 +23879,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T19:58:42Z",
+    "date": "2026-12-19T21:26:33Z",
     "pre": true,
-    "tag": "v0.1.1",
-    "url": "https://github.com/antpln/ReStreet2/releases/tag/v0.1.1"
+    "tag": "launcher-v0.1.1",
+    "url": "https://github.com/antpln/ReStreet2/releases/tag/launcher-v0.1.1"
    },
    "repo": {
     "archived": false,
@@ -23809,9 +23891,9 @@
     "firstRelease": "2026-12-17T14:26:04Z",
     "full": "antpln/ReStreet2",
     "lang": "C++",
-    "pushed": "2026-12-19T21:12:52Z",
-    "size": 4116,
-    "stars": 1
+    "pushed": "2026-12-19T22:42:42Z",
+    "size": 2859,
+    "stars": 2
    },
    "shots": []
   },
@@ -24693,10 +24775,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T19:48:21Z",
+    "date": "2026-12-19T22:54:46Z",
     "pre": false,
-    "tag": "v0.3.21",
-    "url": "https://github.com/aphixe/SilentHill-BookOfMemories-PC/releases/tag/v0.3.21"
+    "tag": "v0.3.22",
+    "url": "https://github.com/aphixe/SilentHill-BookOfMemories-PC/releases/tag/v0.3.22"
    },
    "repo": {
     "archived": false,
@@ -24705,8 +24787,8 @@
     "firstRelease": "2026-11-04T18:46:50Z",
     "full": "aphixe/SilentHill-BookOfMemories-PC",
     "lang": "C",
-    "pushed": "2026-12-19T20:35:10Z",
-    "size": 5603,
+    "pushed": "2026-12-19T22:54:46Z",
+    "size": 5744,
     "stars": 31
    },
    "shots": []
@@ -24916,7 +24998,7 @@
     "lang": "C",
     "pushed": "2026-11-08T05:24:08Z",
     "size": 5423,
-    "stars": 17
+    "stars": 18
    },
    "shots": [
     "https://raw.githubusercontent.com/arcanite24/mksc-neo/HEAD/docs/branding/mksc-neo.png"
@@ -26037,7 +26119,7 @@
     "lang": "C",
     "pushed": "2026-12-19T00:22:51Z",
     "size": 6870,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/AsadSi/wwhd-recomp-mods/HEAD/docs/images/night-sea.png",
@@ -26081,7 +26163,7 @@
     "lang": "C++",
     "pushed": "2026-10-30T10:47:29Z",
     "size": 29038,
-    "stars": 32
+    "stars": 31
    },
    "shots": [
     "https://raw.githubusercontent.com/ASarafanov/fracturerecomp/HEAD/docs/images/game-lava.jpg",
@@ -26631,20 +26713,20 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-05T20:16:26Z",
+    "date": "2026-12-19T22:26:56Z",
     "pre": false,
-    "tag": "v1.0.3",
-    "url": "https://github.com/astralexceed/open-it-up-premiere2/releases/tag/v1.0.3"
+    "tag": "v1.0.4",
+    "url": "https://github.com/astralexceed/open-it-up-premiere2/releases/tag/v1.0.4"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-04T21:32:59Z",
     "desc": "Open-source reimplementation of the Pump It Up The Premiere 2 engine for modern platforms. Bring your own game.",
-    "firstRelease": "2026-12-05T20:16:26Z",
+    "firstRelease": "2026-12-19T22:26:56Z",
     "full": "astralexceed/open-it-up-premiere2",
     "lang": "C++",
-    "pushed": "2026-12-05T20:16:26Z",
-    "size": 798,
+    "pushed": "2026-12-19T22:26:55Z",
+    "size": 819,
     "stars": 2
    },
    "shots": []
@@ -27800,7 +27882,7 @@
     "lang": "C#",
     "pushed": "2026-12-16T09:07:39Z",
     "size": 29961,
-    "stars": 98
+    "stars": 99
    },
    "shots": [
     "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/hero-1.jpg",
@@ -28939,7 +29021,7 @@
     "lang": "C",
     "pushed": "2026-09-25T18:57:08Z",
     "size": 3946,
-    "stars": 2171
+    "stars": 2172
    },
    "shots": []
   },
@@ -28997,7 +29079,7 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T17:52:09Z",
+    "date": "2026-12-19T22:38:11Z",
     "pre": true,
     "tag": "nightly",
     "url": "https://github.com/bar-shemtov/PersonaDancingRecomp/releases/tag/nightly"
@@ -29006,11 +29088,11 @@
     "archived": false,
     "created": "2026-12-18T21:06:14Z",
     "desc": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
-    "firstRelease": "2026-12-19T17:52:09Z",
+    "firstRelease": "2026-12-19T22:38:11Z",
     "full": "bar-shemtov/PersonaDancingRecomp",
     "lang": "C",
-    "pushed": "2026-12-19T17:52:09Z",
-    "size": 1892,
+    "pushed": "2026-12-19T22:38:11Z",
+    "size": 1950,
     "stars": 0
    },
    "shots": []
@@ -29663,7 +29745,7 @@
     "lang": "C",
     "pushed": "2026-12-19T09:56:23Z",
     "size": 11410,
-    "stars": 337
+    "stars": 338
    },
    "shots": []
   },
@@ -29898,8 +29980,8 @@
     "firstRelease": "2026-07-24T13:51:57Z",
     "full": "beatrixzy/PGR4-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-14T17:51:50Z",
-    "size": 271,
+    "pushed": "2026-12-19T22:08:11Z",
+    "size": 273,
     "stars": 299
    },
    "shots": []
@@ -30282,7 +30364,7 @@
     "lang": "Shell",
     "pushed": "2026-12-14T19:45:20Z",
     "size": 62,
-    "stars": 1
+    "stars": 0
    },
    "shots": []
   },
@@ -31847,51 +31929,6 @@
    },
    "shots": []
   },
-  "birchwoodgod/halo-ce-vita": {
-   "noRelease": true,
-   "readme": {
-    "features": {
-     "aspect": "yes",
-     "gyro": "yes",
-     "hfr": "yes",
-     "kbm": "yes",
-     "mods": "yes",
-     "online": "yes",
-     "res": "yes"
-    },
-    "os": {
-     "Android": true,
-     "Browser": true,
-     "Linux": true,
-     "Windows": true
-    },
-    "targets": {
-     "PS Vita": true
-    },
-    "v": 4
-   },
-   "readmeLure": [
-    "password"
-   ],
-   "repo": {
-    "archived": false,
-    "created": "2026-12-19T20:28:45Z",
-    "desc": "Halo: Combat Evolved for the PS Vita (decomp port)",
-    "firstRelease": null,
-    "full": "BirchWoodGod/halo-ce-vita",
-    "lang": "C",
-    "pushed": "2026-12-03T03:26:41Z",
-    "size": 110053,
-    "stars": 0
-   },
-   "shots": [
-    "https://raw.githubusercontent.com/ChupathingyCE/halo-ce-vita/HEAD/docs/screenshots/warthog-beach.png",
-    "https://raw.githubusercontent.com/ChupathingyCE/halo-ce-vita/HEAD/docs/screenshots/pelicans.png",
-    "https://raw.githubusercontent.com/ChupathingyCE/halo-ce-vita/HEAD/docs/screenshots/beach-landing.png",
-    "https://raw.githubusercontent.com/ChupathingyCE/halo-ce-vita/HEAD/docs/screenshots/silent-cartographer-camp.png",
-    "https://img.youtube.com/vi/rMou5dtYy3k/hqdefault.jpg"
-   ]
-  },
   "birdsentinel/turismopc": {
    "assetOs": {
     "Windows": true
@@ -32884,7 +32921,7 @@
     "lang": "C",
     "pushed": "2026-11-30T13:17:25Z",
     "size": 16425,
-    "stars": 13
+    "stars": 14
    },
    "shots": []
   },
@@ -33967,8 +34004,8 @@
     "firstRelease": "2026-11-19T03:24:45Z",
     "full": "boomhower34/NascarThunder2004Recomp",
     "lang": "JavaScript",
-    "pushed": "2026-12-19T21:03:20Z",
-    "size": 2886,
+    "pushed": "2026-12-19T23:48:18Z",
+    "size": 8957,
     "stars": 11
    },
    "shots": []
@@ -34186,8 +34223,8 @@
     "firstRelease": "2026-12-11T19:29:42Z",
     "full": "TheBozos/VP2S_Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T18:20:18Z",
-    "size": 36087,
+    "pushed": "2026-12-19T21:45:01Z",
+    "size": 39053,
     "stars": 61
    },
    "shots": [
@@ -34400,7 +34437,7 @@
     "full": "braaap-stututu/FM3-ReGPU",
     "lang": "C++",
     "pushed": "2026-12-19T21:02:39Z",
-    "size": 6293,
+    "size": 6294,
     "stars": 15
    },
    "shots": []
@@ -35280,8 +35317,8 @@
     "firstRelease": "2026-12-01T07:22:08Z",
     "full": "brunodpoliveira/vr-complete",
     "lang": "Python",
-    "pushed": "2026-12-19T16:40:57Z",
-    "size": 61813,
+    "pushed": "2026-12-19T23:22:48Z",
+    "size": 62085,
     "stars": 6
    },
    "shots": [
@@ -35857,10 +35894,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T19:58:00Z",
+    "date": "2026-12-19T22:23:04Z",
     "pre": true,
-    "tag": "v0.1.0-rc3",
-    "url": "https://github.com/burnermanx/emotionalsense-metro/releases/tag/v0.1.0-rc3"
+    "tag": "v0.1.0-rc4",
+    "url": "https://github.com/burnermanx/emotionalsense-metro/releases/tag/v0.1.0-rc4"
    },
    "repo": {
     "archived": false,
@@ -35869,8 +35906,43 @@
     "firstRelease": "2026-12-16T22:15:02Z",
     "full": "burnermanx/emotionalsense-metro",
     "lang": "C",
-    "pushed": "2026-12-19T21:01:22Z",
-    "size": 4909,
+    "pushed": "2026-12-19T22:09:58Z",
+    "size": 5203,
+    "stars": 0
+   },
+   "shots": []
+  },
+  "burrrrr1s/atv-offroad-fury-2-recomp": {
+   "assetOs": {},
+   "readme": {
+    "features": {
+     "aspect": "yes",
+     "kbm": "yes",
+     "online": "yes",
+     "res": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T15:39:43Z",
+    "pre": false,
+    "tag": "Initial_Release",
+    "url": "https://github.com/Burrrrr1s/ATV-Offroad-Fury-2-recomp/releases/tag/Initial_Release"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T15:23:48Z",
+    "desc": "A native Windows version of the PlayStation 2 game ATV Offroad Fury 2. The game's program has been translated into PC code (a static recompilation), so it runs without an emulator.",
+    "firstRelease": "2026-12-19T15:39:43Z",
+    "full": "Burrrrr1s/ATV-Offroad-Fury-2-recomp",
+    "lang": "C",
+    "pushed": "2026-12-19T15:39:43Z",
+    "size": 1607,
     "stars": 0
    },
    "shots": []
@@ -36324,7 +36396,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T01:08:15Z",
     "size": 55758,
-    "stars": 272
+    "stars": 273
    },
    "shots": []
   },
@@ -37813,7 +37885,7 @@
     "firstRelease": "2026-10-22T08:20:01Z",
     "full": "cassnadra/initialdpsponpc",
     "lang": "Python",
-    "pushed": "2026-12-19T20:16:20Z",
+    "pushed": "2026-12-19T23:03:44Z",
     "size": 760330,
     "stars": 11
    },
@@ -38032,7 +38104,7 @@
     "lang": "C++",
     "pushed": "2026-12-18T01:36:40Z",
     "size": 48053,
-    "stars": 20
+    "stars": 21
    },
    "shots": [
     "https://github.com/user-attachments/assets/3fab7c95-cdb4-4164-a0ec-47f6e7d40f36",
@@ -38691,7 +38763,7 @@
     "lang": "C++",
     "pushed": "2026-11-12T16:12:38Z",
     "size": 19144,
-    "stars": 352
+    "stars": 353
    },
    "shots": []
   },
@@ -40204,7 +40276,7 @@
     "firstRelease": "2026-11-05T01:17:41Z",
     "full": "chasem-dev/orre-launcher",
     "lang": "JavaScript",
-    "pushed": "2026-12-19T14:39:22Z",
+    "pushed": "2026-12-19T23:16:09Z",
     "size": 15682,
     "stars": 257
    },
@@ -40256,7 +40328,7 @@
     "firstRelease": "2026-11-05T01:17:41Z",
     "full": "chasem-dev/orre-launcher",
     "lang": "JavaScript",
-    "pushed": "2026-12-19T14:39:22Z",
+    "pushed": "2026-12-19T23:16:09Z",
     "size": 15682,
     "stars": 257
    },
@@ -40342,7 +40414,7 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T16:53:03Z",
+    "date": "2026-12-19T22:40:15Z",
     "pre": true,
     "tag": "beta",
     "url": "https://github.com/chasem-dev/sms-launcher/releases/tag/beta"
@@ -40354,8 +40426,8 @@
     "firstRelease": "2026-09-27T03:04:15Z",
     "full": "chasem-dev/sms-launcher",
     "lang": "JavaScript",
-    "pushed": "2026-12-19T16:53:03Z",
-    "size": 29145,
+    "pushed": "2026-12-19T22:40:14Z",
+    "size": 29146,
     "stars": 678
    },
    "shots": [
@@ -40797,7 +40869,7 @@
     "lang": "C",
     "pushed": "2026-12-14T21:11:03Z",
     "size": 10066,
-    "stars": 43
+    "stars": 44
    },
    "shots": [
     "https://raw.githubusercontent.com/cheviman/sunset-port/HEAD/docs/screenshots/console_four_riders_wide.png",
@@ -41967,8 +42039,8 @@
     "firstRelease": "2026-10-01T14:58:01Z",
     "full": "ChupathingyCE/chupathingyce",
     "lang": "C",
-    "pushed": "2026-12-19T21:11:42Z",
-    "size": 127042,
+    "pushed": "2026-12-19T23:41:35Z",
+    "size": 129876,
     "stars": 171
    },
    "shots": [
@@ -43101,7 +43173,7 @@
     "firstRelease": "2026-10-15T19:20:43Z",
     "full": "CmdrLucid/Project-Friday",
     "lang": "Python",
-    "pushed": "2026-12-19T19:57:45Z",
+    "pushed": "2026-12-19T23:52:22Z",
     "size": 62687,
     "stars": 31
    },
@@ -43353,7 +43425,7 @@
     "lang": "C++",
     "pushed": "2026-11-12T20:56:17Z",
     "size": 297837,
-    "stars": 796
+    "stars": 797
    },
    "shots": [
     "https://raw.githubusercontent.com/coccofresco/TriAevum/HEAD/docs/images/beta12-kokiri.jpg",
@@ -43436,8 +43508,8 @@
     "firstRelease": "2026-12-17T17:43:31Z",
     "full": "CodaLilitari/OpenMKGold",
     "lang": "C",
-    "pushed": "2026-12-19T21:16:41Z",
-    "size": 26769,
+    "pushed": "2026-12-19T23:32:43Z",
+    "size": 26784,
     "stars": 1
    },
    "shots": [
@@ -43447,6 +43519,52 @@
     "https://raw.githubusercontent.com/CodaLilitari/OpenMKGold/HEAD/docs/screenshots/enhanced/robot-fight.png",
     "https://raw.githubusercontent.com/CodaLilitari/OpenMKGold/HEAD/docs/screenshots/enhanced/ladder-charcoal.png",
     "https://raw.githubusercontent.com/CodaLilitari/OpenMKGold/HEAD/docs/screenshots/enhanced/human-select.png"
+   ]
+  },
+  "codalilitari/openmksf": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "features": {
+     "aspect": "yes",
+     "kbm": "yes",
+     "online": "yes",
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {
+     "Linux": true,
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T23:39:12Z",
+    "pre": true,
+    "tag": "v0.1.0-preview.2",
+    "url": "https://github.com/CodaLilitari/OpenMKSF/releases/tag/v0.1.0-preview.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-16T02:00:39Z",
+    "desc": "Native PC port of Mortal Kombat: Special Forces (June 2000 US retail + May 11, 1999 prototype with playable Jax & Sonya), built from your own disc(s) with psyq-recomp. No game data. Apache-2.0.",
+    "firstRelease": "2026-12-19T08:20:11Z",
+    "full": "CodaLilitari/OpenMKSF",
+    "lang": "C",
+    "pushed": "2026-12-19T23:37:05Z",
+    "size": 7978,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/launcher-us.png",
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/launcher-p1999.png",
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/screenshots/us-title-4x.png",
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/screenshots/us-warehouse-4x-43.png",
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/screenshots/us-warehouse-4x-wide.png",
+    "https://raw.githubusercontent.com/CodaLilitari/OpenMKSF/HEAD/docs/screenshots/us-warehouse-4x-wide-hdpack.png"
    ]
   },
   "codemasterv/policenauts-ps5-ppsa77066": {
@@ -44073,7 +44191,7 @@
     "lang": "C#",
     "pushed": "2026-11-24T04:07:48Z",
     "size": 21846,
-    "stars": 41
+    "stars": 42
    },
    "shots": []
   },
@@ -44183,8 +44301,8 @@
     "firstRelease": "2026-12-11T10:11:49Z",
     "full": "ComfyShorts/Carnage-Heart-EXA-Decomp",
     "lang": "C",
-    "pushed": "2026-12-19T21:04:49Z",
-    "size": 14337,
+    "pushed": "2026-12-19T23:30:09Z",
+    "size": 14921,
     "stars": 3
    },
    "shots": [
@@ -46722,7 +46840,7 @@
     "lang": "C",
     "pushed": "2026-12-19T20:31:48Z",
     "size": 86718,
-    "stars": 2107
+    "stars": 2106
    },
    "shots": []
   },
@@ -46760,7 +46878,7 @@
     "full": "cybervisi0n/pokeplatinum",
     "lang": "C",
     "pushed": "2026-12-19T20:23:59Z",
-    "size": 181864,
+    "size": 181892,
     "stars": 174
    },
    "shots": [
@@ -47161,8 +47279,8 @@
     "firstRelease": "2026-12-12T16:57:50Z",
     "full": "DahSidiAbdallah/dorgenark",
     "lang": "C++",
-    "pushed": "2026-12-19T21:13:38Z",
-    "size": 16479,
+    "pushed": "2026-12-19T23:48:19Z",
+    "size": 16883,
     "stars": 45
    },
    "shots": []
@@ -48561,7 +48679,7 @@
     "lang": "C",
     "pushed": "2026-12-19T14:16:03Z",
     "size": 10268,
-    "stars": 3
+    "stars": 4
    },
    "shots": [
     "https://raw.githubusercontent.com/DanimanX/ProjectRedDoor/HEAD/assets/projectreddoor-demo.gif"
@@ -48572,6 +48690,14 @@
     "Linux": true,
     "Windows": true,
     "macOS": true
+   },
+   "manifest": {
+    "approach": "Static C recompilation via Taitof3Decomp with Musashi 68000 fallback",
+    "game": "Darius Gaiden",
+    "notes": "Native Windows/Linux/macOS (x86_64 + arm64) and PortMaster GLES/Vulkan builds. Requires user-supplied dariusg.zip.",
+    "system": "Arcade",
+    "targets": [],
+    "type": "Recompilation"
    },
    "readme": {
     "features": {
@@ -48603,8 +48729,8 @@
     "firstRelease": "2026-11-28T16:56:03Z",
     "full": "DanimanX/ReplicantGaiden",
     "lang": "C",
-    "pushed": "2026-12-02T14:00:25Z",
-    "size": 34129,
+    "pushed": "2026-12-19T22:41:17Z",
+    "size": 33890,
     "stars": 3
    },
    "shots": [
@@ -48627,10 +48753,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-14T15:23:09Z",
+    "date": "2026-12-19T22:55:53Z",
     "pre": false,
-    "tag": "0.3.1",
-    "url": "https://github.com/DanimanX/ReplicantLayerZero/releases/tag/0.3.1"
+    "tag": "0.3.2",
+    "url": "https://github.com/DanimanX/ReplicantLayerZero/releases/tag/0.3.2"
    },
    "repo": {
     "archived": false,
@@ -48639,8 +48765,8 @@
     "firstRelease": "2026-12-14T00:32:03Z",
     "full": "DanimanX/ReplicantLayerZero",
     "lang": "C",
-    "pushed": "2026-12-14T15:54:50Z",
-    "size": 59333,
+    "pushed": "2026-12-19T23:06:40Z",
+    "size": 65596,
     "stars": 7
    },
    "shots": [
@@ -48667,10 +48793,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-10T19:46:25Z",
+    "date": "2026-12-19T23:43:33Z",
     "pre": false,
-    "tag": "v0.0.3",
-    "url": "https://github.com/DanimanX/Symphony68k/releases/tag/v0.0.3"
+    "tag": "v0.0.4",
+    "url": "https://github.com/DanimanX/Symphony68k/releases/tag/v0.0.4"
    },
    "repo": {
     "archived": false,
@@ -48679,7 +48805,7 @@
     "firstRelease": "2026-12-10T13:18:13Z",
     "full": "DanimanX/Symphony68k",
     "lang": "C",
-    "pushed": "2026-12-10T19:18:33Z",
+    "pushed": "2026-12-19T23:37:54Z",
     "size": 12763,
     "stars": 1
    },
@@ -48763,7 +48889,7 @@
     "lang": "C++",
     "pushed": "2026-12-18T21:53:04Z",
     "size": 1117,
-    "stars": 38
+    "stars": 39
    },
    "shots": []
   },
@@ -48976,10 +49102,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-14T04:00:42Z",
+    "date": "2026-12-19T23:30:04Z",
     "pre": false,
-    "tag": "v0.8.12",
-    "url": "https://github.com/Dantxxzz/Tag-Force-3-Recomp/releases/tag/v0.8.12"
+    "tag": "v0.8.13",
+    "url": "https://github.com/Dantxxzz/Tag-Force-3-Recomp/releases/tag/v0.8.13"
    },
    "repo": {
     "archived": false,
@@ -48988,7 +49114,7 @@
     "firstRelease": "2026-11-26T18:15:37Z",
     "full": "Dantxxzz/Tag-Force-3-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-14T04:00:41Z",
+    "pushed": "2026-12-19T23:30:03Z",
     "size": 8398,
     "stars": 2
    },
@@ -51444,7 +51570,7 @@
     "lang": "C++",
     "pushed": "2026-12-18T08:58:18Z",
     "size": 47274,
-    "stars": 57
+    "stars": 58
    },
    "shots": []
   },
@@ -51468,10 +51594,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T16:38:26Z",
+    "date": "2026-12-19T22:51:38Z",
     "pre": false,
-    "tag": "v1.0.22",
-    "url": "https://github.com/davidptrssvea/Time-Crisis-5-Launcher/releases/tag/v1.0.22"
+    "tag": "v1.0.23",
+    "url": "https://github.com/davidptrssvea/Time-Crisis-5-Launcher/releases/tag/v1.0.23"
    },
    "repo": {
     "archived": false,
@@ -51480,8 +51606,8 @@
     "firstRelease": "2026-12-01T22:08:01Z",
     "full": "davidptrssvea/Time-Crisis-5-Launcher",
     "lang": "PowerShell",
-    "pushed": "2026-12-19T16:38:13Z",
-    "size": 728,
+    "pushed": "2026-12-19T22:51:32Z",
+    "size": 744,
     "stars": 30
    },
    "shots": []
@@ -51505,10 +51631,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T14:54:58Z",
+    "date": "2026-12-19T23:12:22Z",
     "pre": false,
-    "tag": "v0.1.9",
-    "url": "https://github.com/davidptrssvea/Vampire-Night-Recomp/releases/tag/v0.1.9"
+    "tag": "v0.1.10",
+    "url": "https://github.com/davidptrssvea/Vampire-Night-Recomp/releases/tag/v0.1.10"
    },
    "repo": {
     "archived": false,
@@ -51517,7 +51643,7 @@
     "firstRelease": "2026-12-04T19:17:39Z",
     "full": "davidptrssvea/Vampire-Night-Recomp",
     "lang": "Python",
-    "pushed": "2026-12-19T14:54:57Z",
+    "pushed": "2026-12-19T23:12:05Z",
     "size": 1093,
     "stars": 25
    },
@@ -52916,7 +53042,7 @@
     "firstRelease": "2026-11-29T21:30:40Z",
     "full": "demerest/boogerman-pc",
     "lang": "C",
-    "pushed": "2026-12-19T15:06:56Z",
+    "pushed": "2026-12-19T23:43:10Z",
     "size": 8439,
     "stars": 0
    },
@@ -52995,7 +53121,7 @@
     "lang": "C",
     "pushed": "2026-12-15T09:13:24Z",
     "size": 7287,
-    "stars": 657
+    "stars": 656
    },
    "shots": [
     "https://raw.githubusercontent.com/OpenSmash-Ultimate/ssbu-recomp/HEAD/media/og-image.png"
@@ -53446,7 +53572,7 @@
     "full": "desmou/MM8Recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:23:40Z",
-    "size": 2400,
+    "size": 2418,
     "stars": 16
    },
    "shots": []
@@ -53833,8 +53959,8 @@
     "firstRelease": null,
     "full": "dev-camo/shadow-decomp",
     "lang": "C++",
-    "pushed": "2026-12-19T21:01:52Z",
-    "size": 587637,
+    "pushed": "2026-12-19T23:56:06Z",
+    "size": 594009,
     "stars": 6
    },
    "shots": [
@@ -54705,10 +54831,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T15:34:07Z",
+    "date": "2026-12-19T21:31:58Z",
     "pre": false,
-    "tag": "suite-v0.1.1",
-    "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.1.1"
+    "tag": "suite-v0.1.2",
+    "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.1.2"
    },
    "repo": {
     "archived": false,
@@ -54717,8 +54843,8 @@
     "firstRelease": "2026-11-25T20:18:28Z",
     "full": "dguillot-gh/phantom-tracks",
     "lang": "C++",
-    "pushed": "2026-12-19T20:53:26Z",
-    "size": 22670,
+    "pushed": "2026-12-19T21:24:24Z",
+    "size": 22734,
     "stars": 196
    },
    "shots": []
@@ -55691,9 +55817,9 @@
     "firstRelease": "2026-11-03T19:03:40Z",
     "full": "Dittobyte/Recompia",
     "lang": "C++",
-    "pushed": "2026-12-19T19:22:49Z",
-    "size": 59583,
-    "stars": 1334
+    "pushed": "2026-12-19T21:17:46Z",
+    "size": 56892,
+    "stars": 1335
    },
    "shots": []
   },
@@ -55775,9 +55901,9 @@
     "firstRelease": "2026-11-07T03:54:28Z",
     "full": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
     "lang": "Python",
-    "pushed": "2026-12-19T12:11:55Z",
-    "size": 90078,
-    "stars": 158
+    "pushed": "2026-12-19T22:11:35Z",
+    "size": 94449,
+    "stars": 160
    },
    "shots": [
     "https://raw.githubusercontent.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive/HEAD/docs/images/split-screen-independent-cameras.png",
@@ -55905,10 +56031,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T17:13:50Z",
+    "date": "2026-12-19T23:51:02Z",
     "pre": false,
-    "tag": "v0.5.63",
-    "url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/tag/v0.5.63"
+    "tag": "v0.5.65",
+    "url": "https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp/releases/tag/v0.5.65"
    },
    "repo": {
     "archived": false,
@@ -55917,8 +56043,8 @@
     "firstRelease": "2026-11-13T06:05:41Z",
     "full": "djanice1980/VF4-Final-Tuned-Rev-B-Recomp",
     "lang": "C",
-    "pushed": "2026-12-19T17:13:52Z",
-    "size": 14910,
+    "pushed": "2026-12-19T23:51:25Z",
+    "size": 15596,
     "stars": 66
    },
    "shots": [
@@ -58425,10 +58551,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T12:30:11Z",
+    "date": "2026-12-19T23:38:51Z",
     "pre": false,
-    "tag": "v0.2.38",
-    "url": "https://github.com/droogie/bbhost/releases/tag/v0.2.38"
+    "tag": "v0.2.39",
+    "url": "https://github.com/droogie/bbhost/releases/tag/v0.2.39"
    },
    "repo": {
     "archived": false,
@@ -58437,7 +58563,7 @@
     "firstRelease": "2026-10-07T15:39:44Z",
     "full": "droogie/bbhost",
     "lang": "C++",
-    "pushed": "2026-12-19T17:38:14Z",
+    "pushed": "2026-12-19T23:25:52Z",
     "size": 29991,
     "stars": 971
    },
@@ -58523,7 +58649,7 @@
     "firstRelease": "2026-10-17T14:27:25Z",
     "full": "DrummingBird1/gow-psp-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T16:09:25Z",
+    "pushed": "2026-12-19T23:22:17Z",
     "size": 21949,
     "stars": 248
    },
@@ -58704,7 +58830,7 @@
     "firstRelease": "2026-09-20T22:53:26Z",
     "full": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
     "lang": "C++",
-    "pushed": "2026-12-19T17:48:18Z",
+    "pushed": "2026-12-19T23:22:49Z",
     "size": 47182,
     "stars": 256
    },
@@ -59059,7 +59185,7 @@
     "lang": "C++",
     "pushed": "2026-12-15T05:58:04Z",
     "size": 10099,
-    "stars": 468
+    "stars": 469
    },
    "shots": [
     "https://raw.githubusercontent.com/ducvd89/Bloodborne-Android/HEAD/docs/images/ayn-thor-atlas.jpg",
@@ -59280,8 +59406,8 @@
     "firstRelease": "2026-10-18T14:49:54Z",
     "full": "DuIslingr/CR2-U",
     "lang": "C++",
-    "pushed": "2026-12-19T19:38:16Z",
-    "size": 7225,
+    "pushed": "2026-12-19T22:38:20Z",
+    "size": 7378,
     "stars": 7
    },
    "shots": []
@@ -59580,10 +59706,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T02:40:19Z",
+    "date": "2026-12-19T23:15:46Z",
     "pre": true,
-    "tag": "alpha-v0.4.39",
-    "url": "https://github.com/dwreckgg/doa4-online/releases/tag/alpha-v0.4.39"
+    "tag": "alpha-v0.4.40",
+    "url": "https://github.com/dwreckgg/doa4-online/releases/tag/alpha-v0.4.40"
    },
    "repo": {
     "archived": false,
@@ -59592,7 +59718,7 @@
     "firstRelease": "2026-12-11T08:49:29Z",
     "full": "dwreckgg/doa4-online",
     "lang": "C++",
-    "pushed": "2026-12-19T09:04:50Z",
+    "pushed": "2026-12-19T23:15:45Z",
     "size": 113625,
     "stars": 160
    },
@@ -61041,8 +61167,8 @@
     "firstRelease": "2026-10-30T02:55:17Z",
     "full": "Eladerino/jsrf-encore-nx",
     "lang": "C",
-    "pushed": "2026-12-19T08:31:35Z",
-    "size": 26385,
+    "pushed": "2026-12-19T23:30:37Z",
+    "size": 26284,
     "stars": 20
    },
    "shots": [
@@ -61553,9 +61679,9 @@
     "firstRelease": "2026-11-09T09:01:44Z",
     "full": "ElGuslml/GHWoR-Ultimate-Edition",
     "lang": "C++",
-    "pushed": "2026-12-18T21:30:56Z",
+    "pushed": "2026-12-19T23:55:31Z",
     "size": 16027,
-    "stars": 90
+    "stars": 91
    },
    "shots": [
     "https://raw.githubusercontent.com/ElGuslml/GHWoR-Ultimate-Edition/HEAD/docs/images/gameplay.jpg",
@@ -61850,7 +61976,7 @@
     "firstRelease": "2026-11-13T21:48:26Z",
     "full": "eliasm4r/WondersBeyondRecomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:23:12Z",
+    "pushed": "2026-12-19T23:48:51Z",
     "size": 4607,
     "stars": 35
    },
@@ -62003,7 +62129,7 @@
     "lang": "C",
     "pushed": "2026-11-02T02:36:37Z",
     "size": 568,
-    "stars": 60
+    "stars": 59
    },
    "shots": []
   },
@@ -63443,7 +63569,7 @@
     "firstRelease": "2026-10-01T22:17:24Z",
     "full": "endercodezz/P3P3DS",
     "lang": "C++",
-    "pushed": "2026-12-19T21:13:39Z",
+    "pushed": "2026-12-19T22:30:47Z",
     "size": 145905,
     "stars": 83
    },
@@ -63990,7 +64116,7 @@
     "lang": "Rust",
     "pushed": "2026-12-19T15:06:42Z",
     "size": 6495,
-    "stars": 4
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/erikomis/pes2013-recomp/HEAD/docs/screenshots/01-gameplay-camera.jpg",
@@ -64455,7 +64581,7 @@
     "lang": "C",
     "pushed": "2026-12-01T21:56:46Z",
     "size": 290168,
-    "stars": 829
+    "stars": 830
    },
    "shots": [
     "https://raw.githubusercontent.com/EstebanPdN/zelda-alttp-3ds/HEAD/docs/images/showcase-rounded.webp"
@@ -64494,7 +64620,7 @@
     "lang": "C",
     "pushed": "2026-11-25T05:01:08Z",
     "size": 15589,
-    "stars": 872
+    "stars": 873
    },
    "shots": [
     "https://raw.githubusercontent.com/EstebanPdN/zelda-tmc-3ds/HEAD/docs/images/showcase-rounded.webp"
@@ -65844,7 +65970,7 @@
     "lang": null,
     "pushed": "2026-12-18T10:22:35Z",
     "size": 48446,
-    "stars": 328
+    "stars": 329
    },
    "shots": [
     "https://raw.githubusercontent.com/faligame/Parasite-Eve-2-HD-Remaster/HEAD/media/video_thumbnail.jpg",
@@ -65893,7 +66019,7 @@
     "lang": null,
     "pushed": "2026-10-16T13:55:06Z",
     "size": 5388,
-    "stars": 272
+    "stars": 273
    },
    "shots": [
     "https://raw.githubusercontent.com/faligame/Parasite-Eve-HD-Remaster/HEAD/media/comparisons/01_patio_butacas.webp",
@@ -66429,8 +66555,8 @@
     "firstRelease": "2026-10-10T22:37:56Z",
     "full": "FelipePrado0/SpartanPort",
     "lang": "C++",
-    "pushed": "2026-12-15T03:07:42Z",
-    "size": 184046,
+    "pushed": "2026-12-19T22:49:33Z",
+    "size": 183379,
     "stars": 5186
    },
    "shots": [
@@ -66479,8 +66605,8 @@
     "firstRelease": "2026-10-10T22:37:56Z",
     "full": "FelipePrado0/SpartanPort",
     "lang": "C++",
-    "pushed": "2026-12-15T03:07:42Z",
-    "size": 184046,
+    "pushed": "2026-12-19T22:49:33Z",
+    "size": 183379,
     "stars": 5186
    },
    "shots": [
@@ -67088,8 +67214,8 @@
     "firstRelease": "2026-10-17T00:38:09Z",
     "full": "FIZL0/opentennis",
     "lang": "Rust",
-    "pushed": "2026-12-19T21:14:48Z",
-    "size": 57355,
+    "pushed": "2026-12-19T21:45:15Z",
+    "size": 59735,
     "stars": 30
    },
    "shots": [
@@ -67567,7 +67693,7 @@
     "lang": "C",
     "pushed": "2026-07-07T15:11:50Z",
     "size": 27448,
-    "stars": 53
+    "stars": 54
    },
    "shots": []
   },
@@ -67891,7 +68017,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T07:37:21Z",
     "size": 4237,
-    "stars": 492
+    "stars": 493
    },
    "shots": [
     "https://raw.githubusercontent.com/FoxWorkshop/ShadowRecomp/HEAD/docs/assets/controls-xbox.webp"
@@ -68473,7 +68599,7 @@
     "lang": "C++",
     "pushed": "2026-11-21T19:21:10Z",
     "size": 185114,
-    "stars": 4549
+    "stars": 4547
    },
    "shots": []
   },
@@ -69289,8 +69415,8 @@
     "firstRelease": "2026-11-13T09:07:16Z",
     "full": "gabbycat4/DD2Recomp",
     "lang": "C",
-    "pushed": "2026-12-03T12:03:51Z",
-    "size": 89,
+    "pushed": "2026-12-19T22:47:05Z",
+    "size": 92,
     "stars": 6
    },
    "shots": []
@@ -71448,8 +71574,8 @@
     "firstRelease": "2026-10-21T21:51:10Z",
     "full": "GenissonEmilio/ShadowOfTheColossusPC",
     "lang": "C++",
-    "pushed": "2026-12-19T02:43:19Z",
-    "size": 24245,
+    "pushed": "2026-12-19T22:46:20Z",
+    "size": 23952,
     "stars": 118
    },
    "shots": [
@@ -71969,7 +72095,7 @@
     "lang": "C++",
     "pushed": "2026-10-19T04:57:14Z",
     "size": 4048,
-    "stars": 786
+    "stars": 787
    },
    "shots": []
   },
@@ -72336,8 +72462,8 @@
     "firstRelease": "2026-11-16T12:41:34Z",
     "full": "gibletto/mvc2-naomi-dc",
     "lang": "C",
-    "pushed": "2026-12-19T17:10:43Z",
-    "size": 14240,
+    "pushed": "2026-12-19T21:57:07Z",
+    "size": 14241,
     "stars": 122
    },
    "shots": []
@@ -72883,7 +73009,7 @@
     "archived": false,
     "desc": "Tom Clancy's Splinter Cell: Double Agent (Xbox 360) static recomp for native Windows x64. No game files included.",
     "full": "octagram-labs-group/SCDA360pcport",
-    "pushed": "2026-12-17T20:32:39.609Z",
+    "pushed": "2026-12-19T23:55:54.510Z",
     "stars": 7
    }
   },
@@ -73555,8 +73681,8 @@
     "full": "gminustwo/3DNewLand",
     "lang": "C++",
     "pushed": "2026-12-19T20:59:17Z",
-    "size": 13837,
-    "stars": 178
+    "size": 9476,
+    "stars": 179
    },
    "shots": []
   },
@@ -73608,8 +73734,8 @@
     "full": "gminustwo/albs",
     "lang": "C++",
     "pushed": "2026-12-19T21:04:09Z",
-    "size": 7952,
-    "stars": 203
+    "size": 8349,
+    "stars": 208
    },
    "shots": []
   },
@@ -73718,9 +73844,9 @@
     "firstRelease": "2026-11-29T08:22:00Z",
     "full": "gminustwo/mgs-snakes",
     "lang": "C++",
-    "pushed": "2026-12-19T20:30:37Z",
-    "size": 3480,
-    "stars": 390
+    "pushed": "2026-12-19T22:29:08Z",
+    "size": 3704,
+    "stars": 391
    },
    "shots": []
   },
@@ -73816,8 +73942,8 @@
     "full": "gminustwo/msr2ds",
     "lang": "C++",
     "pushed": "2026-12-19T21:01:39Z",
-    "size": 16189,
-    "stars": 354
+    "size": 16579,
+    "stars": 356
    },
    "shots": [
     "https://raw.githubusercontent.com/gminustwo/msr2ds/HEAD/images/title.jpg",
@@ -73880,6 +74006,7 @@
    "assetOs": {
     "Android": true,
     "Linux": true,
+    "Switch": true,
     "Windows": true,
     "macOS": true
    },
@@ -73920,8 +74047,8 @@
     "firstRelease": "2026-11-25T16:59:50Z",
     "full": "gminustwo/otherm-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:19:41Z",
-    "size": 8695,
+    "pushed": "2026-12-19T23:31:22Z",
+    "size": 8696,
     "stars": 143
    },
    "shots": []
@@ -74024,7 +74151,7 @@
     "full": "gminustwo/recomp-force",
     "lang": "C++",
     "pushed": "2026-12-19T20:32:16Z",
-    "size": 3313,
+    "size": 3469,
     "stars": 25
    },
    "shots": []
@@ -74117,7 +74244,7 @@
     "lang": "C",
     "pushed": "2026-12-19T08:14:18Z",
     "size": 7360,
-    "stars": 13
+    "stars": 14
    },
    "shots": []
   },
@@ -74286,7 +74413,7 @@
     "lang": "C",
     "pushed": "2026-12-19T01:08:34Z",
     "size": 3718,
-    "stars": 23
+    "stars": 25
    },
    "shots": []
   },
@@ -74330,7 +74457,7 @@
     "lang": "C",
     "pushed": "2026-12-19T01:08:34Z",
     "size": 3741,
-    "stars": 23
+    "stars": 25
    },
    "shots": []
   },
@@ -74757,7 +74884,7 @@
     "firstRelease": "2026-11-19T09:51:44Z",
     "full": "God-Hand-Rearmed/God-Hand-Rearmed",
     "lang": "C++",
-    "pushed": "2026-12-19T08:31:15Z",
+    "pushed": "2026-12-19T23:18:58Z",
     "size": 132159,
     "stars": 315
    },
@@ -74797,10 +74924,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-12T12:21:13Z",
+    "date": "2026-12-19T23:36:01Z",
     "pre": false,
-    "tag": "v0.2.7-beta",
-    "url": "https://github.com/godofknife/TMSRecomp/releases/tag/v0.2.7-beta"
+    "tag": "v0.2.8-beta",
+    "url": "https://github.com/godofknife/TMSRecomp/releases/tag/v0.2.8-beta"
    },
    "repo": {
     "archived": false,
@@ -74809,7 +74936,7 @@
     "firstRelease": "2026-11-23T17:51:27Z",
     "full": "godofknife/TMSRecomp",
     "lang": "C++",
-    "pushed": "2026-12-14T19:41:18Z",
+    "pushed": "2026-12-19T23:34:31Z",
     "size": 8005,
     "stars": 50
    },
@@ -75682,7 +75809,7 @@
     "lang": "C",
     "pushed": "2026-07-23T00:22:35Z",
     "size": 25835,
-    "stars": 28
+    "stars": 29
    },
    "shots": []
   },
@@ -76177,6 +76304,49 @@
     "https://raw.githubusercontent.com/GreenNaugahyde/ZeldaWWHDRecompAndroid/HEAD/docs/screenshots/postbox.jpg"
    ]
   },
+  "greenstrangerjr/aljibaxc-recomp": {
+   "assetOs": {
+    "Android": true,
+    "Linux": true,
+    "Windows": true
+   },
+   "readme": {
+    "features": {
+     "aa": "yes",
+     "hfr": "yes",
+     "kbm": "yes",
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {
+     "Android": true,
+     "Linux": true,
+     "Steam Deck": true,
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T22:54:30Z",
+    "pre": false,
+    "tag": "v1.01",
+    "url": "https://github.com/GreenStrangerJr/AljibaXC-Recomp/releases/tag/v1.01"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T13:38:29Z",
+    "desc": "Castlevania: The Dracula X Chronicles on Windows, Linux and Android. Recompiled from the PSP original, with true 60 fps.",
+    "firstRelease": "2026-12-19T18:07:42Z",
+    "full": "GreenStrangerJr/AljibaXC-Recomp",
+    "lang": "C++",
+    "pushed": "2026-12-19T22:51:40Z",
+    "size": 2543,
+    "stars": 12
+   },
+   "shots": []
+  },
   "gregorioruiz98/fefw-recomp": {
    "assetOs": {
     "Windows": true
@@ -76662,8 +76832,8 @@
     "firstRelease": null,
     "full": "gta-reversed/gta-reversed",
     "lang": "C++",
-    "pushed": "2026-12-04T18:09:32Z",
-    "size": 21806,
+    "pushed": "2026-12-19T21:40:05Z",
+    "size": 21687,
     "stars": 1504
    },
    "shots": []
@@ -76740,7 +76910,7 @@
     "firstRelease": "2026-08-17T01:43:47Z",
     "full": "GTTeancum/OpenH3M",
     "lang": "Python",
-    "pushed": "2026-12-13T04:47:00Z",
+    "pushed": "2026-12-19T23:22:13Z",
     "size": 13309,
     "stars": 33
    },
@@ -76944,6 +77114,41 @@
     "https://raw.githubusercontent.com/GTTeancum/SpideyPS1recomp/HEAD/docs/screenshots/gallery/sm1-miles-gameplay.png",
     "https://raw.githubusercontent.com/GTTeancum/SpideyPS1recomp/HEAD/docs/screenshots/gallery/sm1-miles-menu.png",
     "https://raw.githubusercontent.com/GTTeancum/SpideyPS1recomp/HEAD/docs/screenshots/gallery/sm1-last-stand-gameplay.png"
+   ]
+  },
+  "gtteancum/star-trek-elite-force-x": {
+   "assetOs": {},
+   "readme": {
+    "features": {
+     "online": "yes"
+    },
+    "os": {},
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-11-23T03:22:10Z",
+    "pre": false,
+    "tag": "v0.9.4",
+    "url": "https://github.com/GTTeancum/Star-Trek-Elite-Force-X/releases/tag/v0.9.4"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-08-31T16:02:18Z",
+    "desc": "Star Trek: Voyager - Elite Force for the original Xbox",
+    "firstRelease": "2026-09-24T13:45:08Z",
+    "full": "GTTeancum/Star-Trek-Elite-Force-X",
+    "lang": "C++",
+    "pushed": "2026-12-11T17:05:17Z",
+    "size": 151498,
+    "stars": 8
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/GTTeancum/Star-Trek-Elite-Force-X/HEAD/docs/screenshots/box_art.png",
+    "https://raw.githubusercontent.com/GTTeancum/Star-Trek-Elite-Force-X/HEAD/docs/screenshots/single-player-borg1.png",
+    "https://raw.githubusercontent.com/GTTeancum/Star-Trek-Elite-Force-X/HEAD/docs/screenshots/holomatch-four-player.png",
+    "https://raw.githubusercontent.com/GTTeancum/Star-Trek-Elite-Force-X/HEAD/docs/screenshots/holomatch-bot-setup.png"
    ]
   },
   "gtteancum/starwars-clonewars-pc": {
@@ -77921,8 +78126,8 @@
     "firstRelease": "2026-10-31T05:35:44Z",
     "full": "gustavomorinaga/project-vekta",
     "lang": "C++",
-    "pushed": "2026-12-19T13:43:28Z",
-    "size": 40327,
+    "pushed": "2026-12-19T22:26:40Z",
+    "size": 40335,
     "stars": 179
    },
    "shots": [
@@ -78363,7 +78568,7 @@
     "lang": "C",
     "pushed": "2026-12-15T21:29:54Z",
     "size": 5825,
-    "stars": 340
+    "stars": 341
    },
    "shots": []
   },
@@ -78438,7 +78643,7 @@
     "lang": "C++",
     "pushed": "2026-11-25T16:15:30Z",
     "size": 208482,
-    "stars": 152
+    "stars": 153
    },
    "shots": []
   },
@@ -78815,7 +79020,7 @@
     "lang": "C",
     "pushed": "2026-12-18T18:45:43Z",
     "size": 28807,
-    "stars": 991
+    "stars": 992
    },
    "shots": []
   },
@@ -78921,10 +79126,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-07T04:34:05Z",
+    "date": "2026-12-19T22:06:39Z",
     "pre": false,
-    "tag": "9.3.2",
-    "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.2"
+    "tag": "9.3.3",
+    "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3"
    },
    "repo": {
     "archived": false,
@@ -78933,9 +79138,9 @@
     "firstRelease": "2024-03-30T20:51:40Z",
     "full": "HarbourMasters/Shipwright",
     "lang": "C",
-    "pushed": "2026-12-19T21:03:04Z",
-    "size": 128205,
-    "stars": 6265
+    "pushed": "2026-12-19T22:08:03Z",
+    "size": 128371,
+    "stars": 6266
    },
    "shots": [
     "https://raw.githubusercontent.com/HarbourMasters/Shipwright/HEAD/docs/shiptitle.darkmode.png",
@@ -79508,7 +79713,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T23:51:57Z",
     "size": 37686,
-    "stars": 1364
+    "stars": 1366
    },
    "shots": [
     "https://raw.githubusercontent.com/HayatoG/iss_pc/HEAD/docs/screenshots/video-tutorial.jpg",
@@ -79732,7 +79937,7 @@
     "lang": "C",
     "pushed": "2026-12-19T18:33:52Z",
     "size": 37411,
-    "stars": 19
+    "stars": 20
    },
    "shots": [
     "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/images/v020-ultrawide.jpg",
@@ -80274,7 +80479,7 @@
     "firstRelease": "2026-09-12T01:54:33Z",
     "full": "Hero88go/melee-unlocked",
     "lang": "C++",
-    "pushed": "2026-12-19T11:40:42Z",
+    "pushed": "2026-12-19T23:35:21Z",
     "size": 169263,
     "stars": 242
    },
@@ -82267,6 +82472,55 @@
     "https://github.com/user-attachments/assets/416c4381-1563-47bc-a1b3-d5dd63544605"
    ]
   },
+  "hottuck71/musicrecomp": {
+   "assetOs": {
+    "Windows": true
+   },
+   "manifest": {
+    "approach": "Static recompilation built on the player's own PC from their own disc, with the aurora graphics layer",
+    "game": "Wii Music",
+    "notes": "Includes a setup launcher, Wii Remote and Nunchuk, Joy-Con and gamepad support, online play with friends, save import from a Wii or Dolphin, and texture and file mods. The lessons on all four kinds of instrument tried.",
+    "system": "Wii",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "gyro": "yes",
+     "kbm": "yes",
+     "mods": "yes",
+     "online": "yes",
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T07:59:31Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/Hottuck71/MusicRecomp/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T07:57:22Z",
+    "desc": "Builds your own copy of Wii Music into a native Windows program. Contains no game code or assets.",
+    "firstRelease": "2026-12-19T07:59:31Z",
+    "full": "Hottuck71/MusicRecomp",
+    "lang": "C++",
+    "pushed": "2026-12-19T07:59:31Z",
+    "size": 2048,
+    "stars": 0
+   },
+   "shots": []
+  },
   "hottuck71/party9recomp": {
    "assetOs": {
     "Windows": true
@@ -82366,6 +82620,55 @@
    },
    "shots": []
   },
+  "hottuck71/playrecomp": {
+   "assetOs": {
+    "Windows": true
+   },
+   "manifest": {
+    "approach": "Static recompilation built on the player's own PC from their own disc, with the aurora graphics layer",
+    "game": "Wii Play",
+    "notes": "Includes a setup launcher, Wii Remote, Joy-Con and gamepad support, online play with friends, save import from a Wii or Dolphin, and texture and file mods. Title, menus and all nine games tried.",
+    "system": "Wii",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "gyro": "yes",
+     "kbm": "yes",
+     "mods": "yes",
+     "online": "yes",
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T07:57:12Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/Hottuck71/PlayRecomp/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T07:55:00Z",
+    "desc": "Builds your own copy of Wii Play into a native Windows program. Contains no game code or assets.",
+    "firstRelease": "2026-12-19T07:57:12Z",
+    "full": "Hottuck71/PlayRecomp",
+    "lang": "C++",
+    "pushed": "2026-12-19T07:57:11Z",
+    "size": 2050,
+    "stars": 0
+   },
+   "shots": []
+  },
   "hottuck71/resortrecomp": {
    "assetOs": {},
    "manifest": {
@@ -82458,6 +82761,55 @@
     "pushed": "2026-12-19T18:31:40Z",
     "size": 2165,
     "stars": 1
+   },
+   "shots": []
+  },
+  "hottuck71/vacationrecomp": {
+   "assetOs": {
+    "Windows": true
+   },
+   "manifest": {
+    "approach": "Static recompilation built on the player's own PC from their own disc, with the aurora graphics layer",
+    "game": "Go Vacation",
+    "notes": "Includes a setup launcher, Wii Remote and Nunchuk, Joy-Con and gamepad support, online play with friends, save import from a Wii or Dolphin, and texture and file mods. Title, menus and the Marine Resort tried; other resorts and most activities not played through yet.",
+    "system": "Wii",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "gyro": "yes",
+     "kbm": "yes",
+     "mods": "yes",
+     "online": "yes",
+     "res": "yes",
+     "tex": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T08:06:50Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/Hottuck71/VacationRecomp/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T08:04:47Z",
+    "desc": "Builds your own copy of Go Vacation into a native Windows program. Contains no game code or assets.",
+    "firstRelease": "2026-12-19T08:06:50Z",
+    "full": "Hottuck71/VacationRecomp",
+    "lang": "C++",
+    "pushed": "2026-12-19T08:06:50Z",
+    "size": 2051,
+    "stars": 0
    },
    "shots": []
   },
@@ -84177,7 +84529,7 @@
     "lang": "C++",
     "pushed": "2026-12-02T06:30:38Z",
     "size": 13322,
-    "stars": 329
+    "stars": 330
    },
    "shots": [
     "https://img.youtube.com/vi/p8O36HFa1lY/maxresdefault.jpg",
@@ -84753,8 +85105,8 @@
     "firstRelease": "2026-12-18T05:39:19Z",
     "full": "iKadmium/hdfury-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T09:53:38Z",
-    "size": 1614,
+    "pushed": "2026-12-19T21:37:16Z",
+    "size": 1645,
     "stars": 0
    },
    "shots": []
@@ -85283,7 +85635,7 @@
     "lang": "C#",
     "pushed": "2026-12-10T00:10:57Z",
     "size": 24440,
-    "stars": 1533
+    "stars": 1534
    },
    "shots": [
     "https://raw.githubusercontent.com/imnotsharingmyname/pcportastrobot/HEAD/docs/screenshots/gameplay-skygarden.png",
@@ -86071,7 +86423,7 @@
     "lang": "C#",
     "pushed": "2026-12-14T02:20:05Z",
     "size": 898501,
-    "stars": 1118
+    "stars": 1119
    },
    "shots": []
   },
@@ -86145,6 +86497,43 @@
     "pushed": "2026-12-11T09:35:17Z",
     "size": 92059,
     "stars": 6
+   },
+   "shots": []
+  },
+  "iqbalriz/transformers-nx": {
+   "assetOs": {
+    "Switch": true
+   },
+   "readme": {
+    "features": {
+     "aa": "yes",
+     "dlc": "yes",
+     "fg": "yes"
+    },
+    "os": {
+     "Browser": true,
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T14:10:39Z",
+    "pre": false,
+    "tag": "v1.3.0",
+    "url": "https://github.com/iqbalriz/transformers-nx/releases/tag/v1.3.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T13:45:58Z",
+    "desc": "Transformers: The Game (Xbox 360) on the Nintendo Switch (homebrew): a ReXGlue static recompilation with the Renut renderer.",
+    "firstRelease": "2026-12-19T14:10:39Z",
+    "full": "iqbalriz/transformers-nx",
+    "lang": "C++",
+    "pushed": "2026-12-19T14:10:39Z",
+    "size": 101930,
+    "stars": 1
    },
    "shots": []
   },
@@ -87090,7 +87479,7 @@
     "lang": "C",
     "pushed": "2026-12-18T17:03:29Z",
     "size": 753,
-    "stars": 24
+    "stars": 25
    },
    "shots": []
   },
@@ -87550,10 +87939,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:43:56Z",
+    "date": "2026-12-17T23:55:04Z",
     "pre": false,
-    "tag": "v1.0.2",
-    "url": "https://github.com/Ivanprestef2/VRallyR3comp/releases/tag/v1.0.2"
+    "tag": "v1.0.1",
+    "url": "https://github.com/Ivanprestef2/VRallyR3comp/releases/tag/v1.0.1"
    },
    "repo": {
     "archived": false,
@@ -87563,7 +87952,7 @@
     "full": "Ivanprestef2/VRallyR3comp",
     "lang": "C++",
     "pushed": "2026-12-19T20:43:55Z",
-    "size": 130,
+    "size": 253,
     "stars": 1
    },
    "shots": []
@@ -87916,8 +88305,8 @@
     "firstRelease": "2026-12-01T08:55:47Z",
     "full": "JaBoyAlex/two-snakes-one-box",
     "lang": "Python",
-    "pushed": "2026-12-19T17:16:15Z",
-    "size": 17342,
+    "pushed": "2026-12-19T23:50:09Z",
+    "size": 17714,
     "stars": 30
    },
    "shots": []
@@ -90309,10 +90698,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T16:45:13Z",
+    "date": "2026-12-19T21:43:44Z",
     "pre": false,
-    "tag": "v1.03",
-    "url": "https://github.com/jeff-strutb/brally/releases/tag/v1.03"
+    "tag": "v1.04",
+    "url": "https://github.com/jeff-strutb/brally/releases/tag/v1.04"
    },
    "repo": {
     "archived": false,
@@ -90321,8 +90710,8 @@
     "firstRelease": "2026-10-06T20:44:07Z",
     "full": "jeff-strutb/brally",
     "lang": "C",
-    "pushed": "2026-12-17T16:45:12Z",
-    "size": 54300,
+    "pushed": "2026-12-19T21:43:43Z",
+    "size": 54350,
     "stars": 28
    },
    "shots": [
@@ -90685,10 +91074,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T00:16:51Z",
+    "date": "2026-12-19T23:01:46Z",
     "pre": false,
-    "tag": "v0.7.0",
-    "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.7.0"
+    "tag": "v0.7.1",
+    "url": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled/releases/tag/v0.7.1"
    },
    "repo": {
     "archived": false,
@@ -90697,7 +91086,7 @@
     "firstRelease": "2026-12-10T01:00:53Z",
     "full": "jeremybris/PrinceOfPersia-SoT-Recompiled",
     "lang": "C++",
-    "pushed": "2026-12-17T00:16:50Z",
+    "pushed": "2026-12-19T23:01:45Z",
     "size": 15422,
     "stars": 4
    },
@@ -90990,8 +91379,8 @@
     "firstRelease": "2026-10-31T01:00:52Z",
     "full": "JEschete/VS-NativePort",
     "lang": "C++",
-    "pushed": "2026-12-19T20:36:51Z",
-    "size": 71041,
+    "pushed": "2026-12-19T23:10:34Z",
+    "size": 71097,
     "stars": 116
    },
    "shots": []
@@ -91562,7 +91951,7 @@
     "lang": "GDScript",
     "pushed": "2026-11-14T14:45:10Z",
     "size": 69384,
-    "stars": 3378
+    "stars": 3377
    },
    "shots": []
   },
@@ -92388,8 +92777,8 @@
     "firstRelease": "2026-12-11T17:05:42Z",
     "full": "joaodvalexandre/wushi-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:40:06Z",
-    "size": 28774,
+    "pushed": "2026-12-19T21:51:27Z",
+    "size": 30494,
     "stars": 1
    },
    "shots": []
@@ -94540,8 +94929,8 @@
     "firstRelease": "2026-10-28T03:35:44Z",
     "full": "Jstar269/Nakagawa-Recomp",
     "lang": "C",
-    "pushed": "2026-12-19T20:45:47Z",
-    "size": 105687,
+    "pushed": "2026-12-19T23:57:11Z",
+    "size": 107200,
     "stars": 54
    },
    "shots": [
@@ -94814,7 +95203,7 @@
     "lang": "C++",
     "pushed": "2026-11-18T22:42:19Z",
     "size": 29983,
-    "stars": 255
+    "stars": 256
    },
    "shots": [
     "https://raw.githubusercontent.com/JulioCacko/The-Order-1886_pc/HEAD/docs/images/v0.2.5/hero.jpg",
@@ -95576,10 +95965,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:06:00Z",
+    "date": "2026-12-19T23:20:59Z",
     "pre": true,
-    "tag": "Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487",
-    "url": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487"
+    "tag": "Pre-release-GR2port-2026-12-19-ea59ad43e52aba51242af804304561a610c01cf6",
+    "url": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-ea59ad43e52aba51242af804304561a610c01cf6"
    },
    "repo": {
     "archived": false,
@@ -95588,8 +95977,8 @@
     "firstRelease": "2026-11-11T21:38:04Z",
     "full": "junminlee2004/GR2port",
     "lang": "C++",
-    "pushed": "2026-12-19T20:06:02Z",
-    "size": 191113,
+    "pushed": "2026-12-19T23:21:01Z",
+    "size": 191131,
     "stars": 448
    },
    "shots": [
@@ -96290,7 +96679,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T01:30:31Z",
     "size": 8462,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/KaikoClanworth1/wwe-crush-hour-pc/HEAD/docs/images/title.jpg",
@@ -98142,6 +98531,7 @@
     },
     "os": {
      "Linux": true,
+     "Steam Deck": true,
      "Windows": true
     },
     "targets": {},
@@ -98149,10 +98539,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-10-18T11:32:25Z",
+    "date": "2026-12-19T21:50:02Z",
     "pre": false,
-    "tag": "v0.2.0",
-    "url": "https://github.com/Ken5998/saints-reborn-arm64/releases/tag/v0.2.0"
+    "tag": "v0.3.0",
+    "url": "https://github.com/Ken5998/saints-reborn-arm64/releases/tag/v0.3.0"
    },
    "repo": {
     "archived": false,
@@ -98160,9 +98550,9 @@
     "desc": "Saints Reborn (Saints Row, Xbox 360 recompiled with ReXGlue) running natively on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS: patches, launcher and Steam integration",
     "firstRelease": "2026-10-15T09:14:14Z",
     "full": "Ken5998/saints-reborn-arm64",
-    "lang": "Rust",
-    "pushed": "2026-11-03T11:45:04Z",
-    "size": 367,
+    "lang": "Python",
+    "pushed": "2026-12-19T21:50:01Z",
+    "size": 427,
     "stars": 1
    },
    "shots": [
@@ -98208,8 +98598,8 @@
     "full": "Kendoismebutmaybenot/wondershot",
     "lang": "Python",
     "pushed": "2026-12-19T20:55:41Z",
-    "size": 41352,
-    "stars": 196
+    "size": 41400,
+    "stars": 197
    },
    "shots": []
   },
@@ -98665,7 +99055,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T03:38:17Z",
     "size": 1089,
-    "stars": 7
+    "stars": 10
    },
    "shots": []
   },
@@ -99714,6 +100104,58 @@
     "https://raw.githubusercontent.com/kinduff/TLKRecomp/HEAD/docs/img/practice.png",
     "https://raw.githubusercontent.com/kinduff/TLKRecomp/HEAD/docs/img/crt.png",
     "https://raw.githubusercontent.com/kinduff/TLKRecomp/HEAD/docs/img/widescreen.png"
+   ]
+  },
+  "kingpinzero/gekido-collection": {
+   "assetOs": {
+    "Windows": true
+   },
+   "manifest": {
+    "approach": "Static recompilation to C, built on the player's PC from their own disc by the collection setup",
+    "game": "Gekido: Urban Fighters",
+    "notes": "Part of the Gekido Collection with Gekido Advance. Up to four players, experimental online play, preset language and skip intro, cheats, 90s TV frame, collection launcher with history, gallery and jukebox. English and Italian interface.",
+    "system": "PS1",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "kbm": "yes",
+     "mods": "yes",
+     "online": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T18:07:15Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/kingpinzero/Gekido-Collection/releases/tag/v1.0.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T21:41:15Z",
+    "desc": "A static recompilation of the original PS1 and GBA Fighting Game, with tons of features, omake gallery and history, a true homage to the NAPS team games!",
+    "firstRelease": "2026-12-19T17:04:16Z",
+    "full": "kingpinzero/Gekido-Collection",
+    "lang": "C",
+    "pushed": "2026-12-19T18:07:14Z",
+    "size": 4742,
+    "stars": 2
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/kingpinzero/Gekido-Collection/HEAD/docs/screens/launcher.jpg",
+    "https://raw.githubusercontent.com/kingpinzero/Gekido-Collection/HEAD/docs/screens/ps1.jpg",
+    "https://raw.githubusercontent.com/kingpinzero/Gekido-Collection/HEAD/docs/screens/ps1_title.jpg",
+    "https://raw.githubusercontent.com/kingpinzero/Gekido-Collection/HEAD/docs/screens/gba.jpg",
+    "https://raw.githubusercontent.com/kingpinzero/Gekido-Collection/HEAD/docs/screens/history.jpg"
    ]
   },
   "kingtaven/treasureplanetrecomp": {
@@ -101086,8 +101528,8 @@
     "firstRelease": null,
     "full": "koaque/Metropolismania-PC",
     "lang": "C++",
-    "pushed": "2026-12-19T18:36:42Z",
-    "size": 6149,
+    "pushed": "2026-12-19T23:49:19Z",
+    "size": 7501,
     "stars": 11
    },
    "shots": []
@@ -101931,8 +102373,8 @@
     "firstRelease": "2026-09-26T17:29:57Z",
     "full": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
     "lang": "C",
-    "pushed": "2026-12-19T21:02:12Z",
-    "size": 283647,
+    "pushed": "2026-12-19T23:36:13Z",
+    "size": 283938,
     "stars": 370
    },
    "shots": [
@@ -102232,7 +102674,7 @@
     "full": "kxrxh/lollipop-chainsaw-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:23:38Z",
-    "size": 20052,
+    "size": 20059,
     "stars": 11
    },
    "shots": []
@@ -102255,8 +102697,8 @@
     "firstRelease": null,
     "full": "kyleckroeger/moh-frontline-decomp",
     "lang": "C++",
-    "pushed": "2026-12-17T02:11:49Z",
-    "size": 23448,
+    "pushed": "2026-12-19T22:15:01Z",
+    "size": 23536,
     "stars": 10
    },
    "shots": []
@@ -102591,7 +103033,7 @@
     "lang": "Python",
     "pushed": "2026-12-08T17:35:37Z",
     "size": 11525,
-    "stars": 127
+    "stars": 128
    },
    "shots": []
   },
@@ -102826,7 +103268,7 @@
     "full": "lapothecary/bloodborne-pc-vulkan",
     "lang": "C++",
     "pushed": "2026-12-19T20:59:55Z",
-    "size": 616053,
+    "size": 632361,
     "stars": 52
    },
    "shots": []
@@ -103997,7 +104439,7 @@
     "lang": "C++",
     "pushed": "2023-01-27T20:41:19Z",
     "size": 589,
-    "stars": 825
+    "stars": 826
    },
    "shots": []
   },
@@ -104371,10 +104813,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T12:14:07Z",
+    "date": "2026-12-19T23:35:27Z",
     "pre": false,
-    "tag": "v0.9.26",
-    "url": "https://github.com/LetramChi/kofxi-port/releases/tag/v0.9.26"
+    "tag": "v0.9.26.1",
+    "url": "https://github.com/LetramChi/kofxi-port/releases/tag/v0.9.26.1"
    },
    "repo": {
     "archived": false,
@@ -104383,8 +104825,8 @@
     "firstRelease": "2026-11-29T15:45:13Z",
     "full": "LetramChi/kofxi-port",
     "lang": "C++",
-    "pushed": "2026-12-19T20:15:53Z",
-    "size": 66878,
+    "pushed": "2026-12-19T23:35:26Z",
+    "size": 66883,
     "stars": 9
    },
    "shots": []
@@ -104560,10 +105002,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-03T13:26:58Z",
+    "date": "2026-12-19T22:22:58Z",
     "pre": false,
-    "tag": "v0.9.1",
-    "url": "https://github.com/lfarroco/ogre-battle-64-recomp/releases/tag/v0.9.1"
+    "tag": "v0.10.0",
+    "url": "https://github.com/lfarroco/ogre-battle-64-recomp/releases/tag/v0.10.0"
    },
    "repo": {
     "archived": false,
@@ -104572,8 +105014,8 @@
     "firstRelease": "2026-09-20T03:25:06Z",
     "full": "lfarroco/ogre-battle-64-recomp",
     "lang": "Assembly",
-    "pushed": "2026-12-19T21:15:12Z",
-    "size": 42549,
+    "pushed": "2026-12-19T22:22:57Z",
+    "size": 42551,
     "stars": 104
    },
    "shots": []
@@ -104713,8 +105155,8 @@
     "firstRelease": null,
     "full": "lifewillbeokay/moh-rising-sun",
     "lang": "C++",
-    "pushed": "2026-12-19T20:57:41Z",
-    "size": 7116,
+    "pushed": "2026-12-19T21:40:13Z",
+    "size": 7553,
     "stars": 12
    },
    "shots": []
@@ -104961,6 +105403,7 @@
   },
   "linkfarore/albw-pc-recomp": {
    "assetOs": {
+    "Linux": true,
     "Windows": true
    },
    "readme": {
@@ -104971,6 +105414,7 @@
      "tex": "yes"
     },
     "os": {
+     "Linux": true,
      "Windows": true
     },
     "targets": {},
@@ -104978,10 +105422,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T11:09:48Z",
+    "date": "2026-12-19T22:45:55Z",
     "pre": false,
-    "tag": "v0.9.5",
-    "url": "https://github.com/LinkFarore/ALBW-PC-Recomp/releases/tag/v0.9.5"
+    "tag": "v0.9.6",
+    "url": "https://github.com/LinkFarore/ALBW-PC-Recomp/releases/tag/v0.9.6"
    },
    "repo": {
     "archived": false,
@@ -104990,8 +105434,8 @@
     "firstRelease": "2026-12-06T12:17:05Z",
     "full": "LinkFarore/ALBW-PC-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T11:09:47Z",
-    "size": 6757,
+    "pushed": "2026-12-19T22:45:55Z",
+    "size": 6997,
     "stars": 9
    },
    "shots": [
@@ -105033,10 +105477,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T12:00:00Z",
+    "date": "2026-12-19T22:30:22Z",
     "pre": false,
-    "tag": "v0.9.9",
-    "url": "https://github.com/LinkFarore/PH-PC-Recomp/releases/tag/v0.9.9"
+    "tag": "v0.9.10",
+    "url": "https://github.com/LinkFarore/PH-PC-Recomp/releases/tag/v0.9.10"
    },
    "repo": {
     "archived": false,
@@ -105045,8 +105489,8 @@
     "firstRelease": "2026-12-07T07:37:39Z",
     "full": "LinkFarore/PH-PC-Recomp",
     "lang": "C",
-    "pushed": "2026-12-18T12:00:00Z",
-    "size": 4314,
+    "pushed": "2026-12-19T22:30:22Z",
+    "size": 4636,
     "stars": 8
    },
    "shots": [
@@ -105078,10 +105522,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T11:13:39Z",
+    "date": "2026-12-19T21:53:13Z",
     "pre": false,
-    "tag": "v0.9.4",
-    "url": "https://github.com/LinkFarore/ST-PC-Recomp/releases/tag/v0.9.4"
+    "tag": "v0.9.5",
+    "url": "https://github.com/LinkFarore/ST-PC-Recomp/releases/tag/v0.9.5"
    },
    "repo": {
     "archived": false,
@@ -105090,8 +105534,8 @@
     "firstRelease": "2026-12-12T22:54:57Z",
     "full": "LinkFarore/ST-PC-Recomp",
     "lang": "C",
-    "pushed": "2026-12-18T11:13:38Z",
-    "size": 5730,
+    "pushed": "2026-12-19T21:53:12Z",
+    "size": 6071,
     "stars": 3
    },
    "shots": [
@@ -105421,7 +105865,7 @@
     "lang": "C",
     "pushed": "2026-12-17T02:53:53Z",
     "size": 144143,
-    "stars": 119
+    "stars": 120
    },
    "shots": []
   },
@@ -105457,7 +105901,7 @@
     "lang": "C",
     "pushed": "2026-12-17T02:53:53Z",
     "size": 144143,
-    "stars": 119
+    "stars": 120
    },
    "shots": []
   },
@@ -105491,9 +105935,9 @@
     "firstRelease": "2026-07-27T22:05:28Z",
     "full": "linkzenic/Shipwright-Ports",
     "lang": "C",
-    "pushed": "2026-12-13T06:14:51Z",
+    "pushed": "2026-12-19T23:43:35Z",
     "size": 206046,
-    "stars": 157
+    "stars": 158
    },
    "shots": []
   },
@@ -105527,9 +105971,9 @@
     "firstRelease": "2026-07-27T22:05:28Z",
     "full": "linkzenic/Shipwright-Ports",
     "lang": "C",
-    "pushed": "2026-12-13T06:14:51Z",
+    "pushed": "2026-12-19T23:43:35Z",
     "size": 206046,
-    "stars": 157
+    "stars": 158
    },
    "shots": []
   },
@@ -105568,7 +106012,7 @@
     "lang": "C++",
     "pushed": "2026-11-24T05:18:34Z",
     "size": 34727,
-    "stars": 58
+    "stars": 59
    },
    "shots": []
   },
@@ -106402,7 +106846,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T07:56:47Z",
     "size": 107713,
-    "stars": 111
+    "stars": 112
    },
    "shots": []
   },
@@ -106829,10 +107273,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T07:11:21Z",
+    "date": "2026-12-19T22:50:32Z",
     "pre": false,
-    "tag": "v0.4.72",
-    "url": "https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.72"
+    "tag": "v0.4.73",
+    "url": "https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.73"
    },
    "repo": {
     "archived": false,
@@ -106841,8 +107285,8 @@
     "firstRelease": "2026-12-03T01:07:12Z",
     "full": "loremipsum1077/NSD3Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T18:53:36Z",
-    "size": 52524,
+    "pushed": "2026-12-19T22:40:22Z",
+    "size": 52596,
     "stars": 123
    },
    "shots": [
@@ -107992,7 +108436,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T20:57:21Z",
     "size": 16047,
-    "stars": 62
+    "stars": 64
    },
    "shots": [
     "https://raw.githubusercontent.com/lucdubois/KnightOfLodisRecomp/HEAD/docs/screenshots/ruins-original.png",
@@ -109610,10 +110054,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T08:57:40Z",
+    "date": "2026-12-19T23:20:55Z",
     "pre": false,
-    "tag": "v0.5.3.1",
-    "url": "https://github.com/MachinaAeon/RESPeCt/releases/tag/v0.5.3.1"
+    "tag": "v0.6.0",
+    "url": "https://github.com/MachinaAeon/RESPeCt/releases/tag/v0.6.0"
    },
    "repo": {
     "archived": false,
@@ -109622,7 +110066,7 @@
     "firstRelease": "2026-10-24T22:10:20Z",
     "full": "MachinaAeon/RESPeCt",
     "lang": "C",
-    "pushed": "2026-12-19T19:11:37Z",
+    "pushed": "2026-12-19T23:27:50Z",
     "size": 7843,
     "stars": 67
    },
@@ -109664,7 +110108,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T13:12:32Z",
     "size": 39941,
-    "stars": 128
+    "stars": 129
    },
    "shots": [
     "https://raw.githubusercontent.com/machinebreak/mk9-lauta/HEAD/docs/assets/pelea-online.jpg",
@@ -109792,7 +110236,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T10:42:17Z",
     "size": 6626,
-    "stars": 74
+    "stars": 75
    },
    "shots": [
     "https://raw.githubusercontent.com/macielrecomp/triunit-recomp/HEAD/docs/assets/brand/triunit-cabinets.webp"
@@ -109989,10 +110433,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T23:09:34Z",
+    "date": "2026-12-19T22:41:21Z",
     "pre": true,
-    "tag": "v1.0.0-beta.11",
-    "url": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v1.0.0-beta.11"
+    "tag": "v1.0.0-beta.12",
+    "url": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v1.0.0-beta.12"
    },
    "repo": {
     "archived": false,
@@ -110001,8 +110445,8 @@
     "firstRelease": "2026-12-04T00:23:56Z",
     "full": "madebyjordan/halo-3-reloaded",
     "lang": "C++",
-    "pushed": "2026-12-18T23:17:59Z",
-    "size": 24820,
+    "pushed": "2026-12-19T22:42:35Z",
+    "size": 26442,
     "stars": 47
    },
    "shots": []
@@ -110031,10 +110475,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T23:09:34Z",
+    "date": "2026-12-19T22:41:21Z",
     "pre": true,
-    "tag": "v1.0.0-beta.11",
-    "url": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v1.0.0-beta.11"
+    "tag": "v1.0.0-beta.12",
+    "url": "https://github.com/madebyjordan/halo-3-reloaded/releases/tag/v1.0.0-beta.12"
    },
    "repo": {
     "archived": false,
@@ -110043,8 +110487,8 @@
     "firstRelease": "2026-12-04T00:23:56Z",
     "full": "madebyjordan/halo-3-reloaded",
     "lang": "C++",
-    "pushed": "2026-12-18T23:17:59Z",
-    "size": 24820,
+    "pushed": "2026-12-19T22:42:35Z",
+    "size": 26442,
     "stars": 47
    },
    "shots": []
@@ -110373,8 +110817,8 @@
     "full": "majbal87/silent-hill-rust-remaster",
     "lang": "Rust",
     "pushed": "2026-12-19T21:17:28Z",
-    "size": 29885,
-    "stars": 57
+    "size": 29886,
+    "stars": 58
    },
    "shots": [
     "https://img.youtube.com/vi/xMH4Nec44WY/maxresdefault.jpg",
@@ -110756,7 +111200,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T17:13:46Z",
     "size": 111331,
-    "stars": 1751
+    "stars": 1752
    },
    "shots": [
     "https://raw.githubusercontent.com/mamesj/fulldex/HEAD/docs/screenshots/hero-1-8.gif",
@@ -111243,9 +111687,9 @@
     "firstRelease": "2026-11-15T18:13:19Z",
     "full": "marcoscodas/bravely-emerald",
     "lang": "C",
-    "pushed": "2026-11-29T19:12:25Z",
-    "size": 56356,
-    "stars": 188
+    "pushed": "2026-12-19T23:00:50Z",
+    "size": 58130,
+    "stars": 189
    },
    "shots": [
     "https://raw.githubusercontent.com/marcoscodas/bravely-emerald/HEAD/docs/screens/title_hd2d.jpg",
@@ -111444,10 +111888,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T23:45:56Z",
+    "date": "2026-12-19T21:55:47Z",
     "pre": false,
-    "tag": "v0.9.0",
-    "url": "https://github.com/mario-ttide/Inhale/releases/tag/v0.9.0"
+    "tag": "v0.9.1",
+    "url": "https://github.com/mario-ttide/Inhale/releases/tag/v0.9.1"
    },
    "repo": {
     "archived": false,
@@ -111456,8 +111900,8 @@
     "firstRelease": "2026-11-18T21:19:14Z",
     "full": "mario-ttide/Inhale",
     "lang": "Rust",
-    "pushed": "2026-12-19T20:57:50Z",
-    "size": 34247,
+    "pushed": "2026-12-19T21:28:03Z",
+    "size": 34253,
     "stars": 157
    },
    "shots": []
@@ -111689,7 +112133,7 @@
     "full": "marlonmikami/eppc",
     "lang": "Slang",
     "pushed": "2026-12-19T20:21:28Z",
-    "size": 7778,
+    "size": 7779,
     "stars": 20
    },
    "shots": []
@@ -111792,8 +112236,8 @@
     "firstRelease": null,
     "full": "Mars7x/echora",
     "lang": "Rust",
-    "pushed": "2026-12-14T07:32:04Z",
-    "size": 10283,
+    "pushed": "2026-12-19T23:37:30Z",
+    "size": 10577,
     "stars": 39
    },
    "shots": []
@@ -112549,6 +112993,16 @@
    "assetOs": {
     "Windows": true
    },
+   "manifest": {
+    "approach": "Static recompilation of the PowerPC and SPU code to native x64, with a Direct3D 12 renderer",
+    "game": "Gran Turismo 5",
+    "notes": "Needs your own US disc copy, extracted to a folder. Setup installs game update 01.04 from that disc; update 02.11 is also supported if you supply it. Solo races and menus run at about 60 FPS on the reference PC. Full 16-car grids still drop some frames. PSN online features are not part of the port.",
+    "system": "PS3",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
    "readme": {
     "features": {
      "aa": "yes",
@@ -112582,8 +113036,8 @@
     "firstRelease": "2026-11-10T23:41:21Z",
     "full": "mathewdouglas/Project-Tourline-5",
     "lang": "Python",
-    "pushed": "2026-12-19T08:13:56Z",
-    "size": 28236,
+    "pushed": "2026-12-19T23:23:35Z",
+    "size": 28677,
     "stars": 94
    },
    "shots": []
@@ -112942,7 +113396,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T02:39:29Z",
     "size": 16612,
-    "stars": 2
+    "stars": 3
    },
    "shots": [
     "https://raw.githubusercontent.com/matrixblad77/mtg-dreamcast-recomp/HEAD/assets/screenshots/training-fsr1-16x9.png",
@@ -113130,7 +113584,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T15:02:07Z",
     "size": 14315,
-    "stars": 367
+    "stars": 368
    },
    "shots": []
   },
@@ -113845,7 +114299,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T18:14:54Z",
     "size": 9721,
-    "stars": 124
+    "stars": 123
    },
    "shots": []
   },
@@ -114663,7 +115117,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T22:02:12Z",
     "size": 22159,
-    "stars": 1885
+    "stars": 1886
    },
    "shots": [
     "https://img.youtube.com/vi/ETXCOsip1Uo/maxresdefault.jpg"
@@ -114708,7 +115162,7 @@
     "lang": "C",
     "pushed": "2026-12-18T06:45:42Z",
     "size": 22728,
-    "stars": 32
+    "stars": 33
    },
    "shots": [
     "https://raw.githubusercontent.com/Mcm190/FZFr/HEAD/docs/images/gameplay.png",
@@ -114933,7 +115387,7 @@
     "lang": "Rust",
     "pushed": "2026-12-19T14:01:13Z",
     "size": 471,
-    "stars": 10
+    "stars": 11
    },
    "shots": []
   },
@@ -114979,7 +115433,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T14:01:24Z",
     "size": 42,
-    "stars": 15
+    "stars": 16
    },
    "shots": []
   },
@@ -115010,10 +115464,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T10:35:11Z",
+    "date": "2026-12-19T23:48:05Z",
     "pre": false,
-    "tag": "v0.1.8",
-    "url": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc/releases/tag/v0.1.8"
+    "tag": "v0.1.9",
+    "url": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc/releases/tag/v0.1.9"
    },
    "repo": {
     "archived": false,
@@ -115022,9 +115476,9 @@
     "firstRelease": "2026-12-17T04:33:06Z",
     "full": "meandmydawgcoco-collab/sonic-generations-pc",
     "lang": "Rust",
-    "pushed": "2026-12-19T14:01:04Z",
+    "pushed": "2026-12-19T23:42:23Z",
     "size": 174,
-    "stars": 6
+    "stars": 7
    },
    "shots": []
   },
@@ -115877,7 +116331,7 @@
     "lang": "C++",
     "pushed": "2026-12-13T05:03:45Z",
     "size": 19330,
-    "stars": 728
+    "stars": 729
    },
    "shots": [
     "https://raw.githubusercontent.com/metrist38/fefw-recomp/HEAD/docs/screenshots/launcher-play.png",
@@ -116894,8 +117348,8 @@
     "firstRelease": "2026-10-06T20:55:23Z",
     "full": "Mikompilation/MioPan",
     "lang": "C",
-    "pushed": "2026-12-19T17:38:44Z",
-    "size": 83812,
+    "pushed": "2026-12-19T22:31:24Z",
+    "size": 84358,
     "stars": 24
    },
    "shots": []
@@ -117566,7 +118020,7 @@
     "lang": "C",
     "pushed": "2026-12-17T10:37:42Z",
     "size": 80877,
-    "stars": 113
+    "stars": 114
    },
    "shots": []
   },
@@ -118097,6 +118551,42 @@
    },
    "shots": []
   },
+  "mobiusrj/xrabbids": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "features": {
+     "dlc": "planned",
+     "hfr": "yes",
+     "mods": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T16:50:31Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/MobiusRJ/XRabbids/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T16:35:07Z",
+    "desc": "Unofficial Windows x64 recompilation of Mario + Rabbids Kingdom Battle (1.9.589692), based on TOTK Recomp/Vulkan. Seeking help investigating a menu camera bug after Versus/DK DLC. No game data included.",
+    "firstRelease": "2026-12-19T16:50:31Z",
+    "full": "MobiusRJ/XRabbids",
+    "lang": "C",
+    "pushed": "2026-12-19T16:50:30Z",
+    "size": 5633,
+    "stars": 0
+   },
+   "shots": []
+  },
   "moddedlonewolf/gta-vice-city-stories-reloaded-ps5": {
    "assetOs": {},
    "readme": {
@@ -118243,7 +118733,7 @@
     "lang": "C++",
     "pushed": "2026-11-17T23:55:39Z",
     "size": 40988,
-    "stars": 740
+    "stars": 739
    },
    "shots": [
     "https://raw.githubusercontent.com/moesuito/gt4-staticrecomp/HEAD/docs/images/night-race-hires.webp"
@@ -118974,10 +119464,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T18:31:48Z",
+    "date": "2026-12-19T21:27:18Z",
     "pre": false,
-    "tag": "v0.1.265",
-    "url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.265"
+    "tag": "v0.1.266",
+    "url": "https://github.com/MormonFTP-hub/gt5-recomp/releases/tag/v0.1.266"
    },
    "repo": {
     "archived": false,
@@ -118986,8 +119476,8 @@
     "firstRelease": "2026-11-10T16:29:22Z",
     "full": "MormonFTP-hub/gt5-recomp",
     "lang": "C#",
-    "pushed": "2026-12-19T18:31:43Z",
-    "size": 22468,
+    "pushed": "2026-12-19T21:27:11Z",
+    "size": 23189,
     "stars": 192
    },
    "shots": [
@@ -120725,10 +121215,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:29:45Z",
+    "date": "2026-12-19T22:14:46Z",
     "pre": true,
-    "tag": "v2.1.0-unstable.18",
-    "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.1.0-unstable.18"
+    "tag": "v2.1.0-unstable.19",
+    "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.1.0-unstable.19"
    },
    "repo": {
     "archived": false,
@@ -120737,9 +121227,9 @@
     "firstRelease": "2026-12-18T05:55:21Z",
     "full": "MrJackSpade/SuperMetroidDecomp",
     "lang": "C#",
-    "pushed": "2026-12-19T20:53:03Z",
-    "size": 44267,
-    "stars": 33
+    "pushed": "2026-12-19T21:59:21Z",
+    "size": 44283,
+    "stars": 34
    },
    "shots": [
     "https://raw.githubusercontent.com/MrJackSpade/SuperMetroidDecomp/HEAD/docs/images/rebirth-landing-site.png",
@@ -121874,7 +122364,7 @@
     "lang": "C++",
     "pushed": "2026-12-07T07:11:16Z",
     "size": 2258,
-    "stars": 71
+    "stars": 72
    },
    "shots": [
     "https://raw.githubusercontent.com/mstan/EmeraldRecomp/HEAD/docs/screenshots/emerald-normal.png",
@@ -122950,7 +123440,7 @@
     "lang": "C++",
     "pushed": "2026-12-07T07:11:38Z",
     "size": 2226,
-    "stars": 49
+    "stars": 50
    },
    "shots": []
   },
@@ -124630,8 +125120,8 @@
     "firstRelease": null,
     "full": "MusicMonsterMod/duke-nukem-time-to-kill-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T12:01:32Z",
-    "size": 48422,
+    "pushed": "2026-12-19T22:19:59Z",
+    "size": 49525,
     "stars": 15
    },
    "shots": [
@@ -125040,7 +125530,7 @@
     "full": "mzzvxm/LARecomp",
     "lang": "C++",
     "pushed": "2026-12-19T21:16:39Z",
-    "size": 64127,
+    "size": 65135,
     "stars": 423
    },
    "shots": []
@@ -125478,7 +125968,7 @@
     "full": "n64hub/mario-party-2-recomp",
     "lang": "C",
     "pushed": "2026-12-19T21:12:47Z",
-    "size": 8065,
+    "size": 8083,
     "stars": 40
    },
    "shots": []
@@ -125516,10 +126006,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T06:33:09Z",
+    "date": "2026-12-19T23:40:06Z",
     "pre": false,
-    "tag": "v0.2.109",
-    "url": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.109"
+    "tag": "v0.2.110",
+    "url": "https://github.com/n64hub/mario-party-3-recomp/releases/tag/v0.2.110"
    },
    "repo": {
     "archived": false,
@@ -125528,8 +126018,8 @@
     "firstRelease": "2026-10-29T21:55:23Z",
     "full": "n64hub/mario-party-3-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T15:06:22Z",
-    "size": 8702,
+    "pushed": "2026-12-19T23:55:58Z",
+    "size": 8591,
     "stars": 39
    },
    "shots": []
@@ -126648,8 +127138,8 @@
     "firstRelease": "2026-12-06T18:16:54Z",
     "full": "NassCT/ie-recomp",
     "lang": "Rust",
-    "pushed": "2026-12-19T14:57:14Z",
-    "size": 15471,
+    "pushed": "2026-12-19T21:43:49Z",
+    "size": 15340,
     "stars": 14
    },
    "shots": [
@@ -126774,7 +127264,7 @@
     "lang": "C",
     "pushed": "2026-12-19T07:50:38Z",
     "size": 91538,
-    "stars": 651
+    "stars": 652
    },
    "shots": []
   },
@@ -127540,6 +128030,40 @@
     "https://raw.githubusercontent.com/Neguchads/cdos-nintendods-recomp/HEAD/assets/screenshots/imgui-menu-f1.png"
    ]
   },
+  "neguchads/cpor-nds-recomp": {
+   "assetOs": {
+    "Windows": true
+   },
+   "readme": {
+    "features": {},
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T06:16:34Z",
+    "pre": true,
+    "tag": "v0.1.0-alpha.1",
+    "url": "https://github.com/Neguchads/cpor-nds-recomp/releases/tag/v0.1.0-alpha.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T06:09:00Z",
+    "desc": "Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
+    "firstRelease": "2026-12-19T06:16:34Z",
+    "full": "Neguchads/cpor-nds-recomp",
+    "lang": "PowerShell",
+    "pushed": "2026-12-19T23:32:36Z",
+    "size": 59,
+    "stars": 2
+   },
+   "shots": [
+    "https://cdn2.steamgriddb.com/hero/38a05157b309e18c4fc4350271cf1efa.png"
+   ]
+  },
   "neguchads/csotn-saturn-recomp": {
    "assetOs": {
     "Windows": true
@@ -127678,7 +128202,7 @@
     "firstRelease": "2026-12-13T00:28:25Z",
     "full": "nelynes/Z2E-Plus",
     "lang": "Python",
-    "pushed": "2026-12-18T17:14:01Z",
+    "pushed": "2026-12-19T23:24:40Z",
     "size": 3666,
     "stars": 3
    },
@@ -127796,8 +128320,8 @@
     "firstRelease": "2026-12-14T19:27:55Z",
     "full": "NeonLightning/AC1Recomp",
     "lang": "C",
-    "pushed": "2026-12-19T20:43:42Z",
-    "size": 37578,
+    "pushed": "2026-12-19T23:31:56Z",
+    "size": 38100,
     "stars": 14
    },
    "shots": []
@@ -127905,8 +128429,8 @@
     "firstRelease": "2026-10-26T10:08:05Z",
     "full": "neonoxd/MOHRS-XBERecomp",
     "lang": "C++",
-    "pushed": "2026-12-19T17:05:37Z",
-    "size": 2066,
+    "pushed": "2026-12-19T21:27:20Z",
+    "size": 2088,
     "stars": 40
    },
    "shots": []
@@ -128149,12 +128673,12 @@
     "archived": false,
     "created": "2026-12-17T09:35:31Z",
     "desc": "Resident Evil Revelations 2 — jogo completo (todos os episódios e DLCs) recompilado estaticamente do Xbox 360 para Android ARM64 com ReXGlue e Vulkan.",
-    "firstRelease": "2026-12-17T09:54:01Z",
+    "firstRelease": "2026-12-19T19:35:04Z",
     "full": "netherfiles/revelations2android",
     "lang": "Python",
     "pushed": "2026-12-19T19:35:04Z",
     "size": 362,
-    "stars": 0
+    "stars": 2
    },
    "shots": []
   },
@@ -128184,12 +128708,12 @@
     "archived": false,
     "created": "2026-12-17T09:35:31Z",
     "desc": "Resident Evil Revelations 2 — jogo completo (todos os episódios e DLCs) recompilado estaticamente do Xbox 360 para Android ARM64 com ReXGlue e Vulkan.",
-    "firstRelease": "2026-12-17T09:54:01Z",
+    "firstRelease": "2026-12-19T19:35:04Z",
     "full": "netherfiles/revelations2android",
     "lang": "Python",
     "pushed": "2026-12-19T19:35:04Z",
     "size": 362,
-    "stars": 0
+    "stars": 2
    },
    "shots": []
   },
@@ -129473,8 +129997,8 @@
     "firstRelease": "2026-10-21T10:38:47Z",
     "full": "Ninjacornix/reo",
     "lang": "C++",
-    "pushed": "2026-12-19T21:18:12Z",
-    "size": 29828,
+    "pushed": "2026-12-19T21:34:52Z",
+    "size": 29906,
     "stars": 167
    },
    "shots": [
@@ -130007,7 +130531,7 @@
     "lang": "C++",
     "pushed": "2026-12-12T07:58:25Z",
     "size": 30026,
-    "stars": 67
+    "stars": 68
    },
    "shots": [
     "https://raw.githubusercontent.com/noahbaxter/GHClassic/HEAD/assets/gameplay.gif"
@@ -130285,8 +130809,8 @@
     "firstRelease": "2026-10-02T15:57:42Z",
     "full": "noradninja/Lagi",
     "lang": "C++",
-    "pushed": "2026-12-19T21:06:10Z",
-    "size": 113236,
+    "pushed": "2026-12-19T22:31:49Z",
+    "size": 116336,
     "stars": 10
    },
    "shots": [
@@ -130997,7 +131521,7 @@
     "firstRelease": "2026-10-09T01:33:07Z",
     "full": "nsmbu-recomp/nsmbu-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:42:03Z",
+    "pushed": "2026-12-19T23:56:50Z",
     "size": 14267,
     "stars": 230
    },
@@ -132151,7 +132675,7 @@
     "lang": "Python",
     "pushed": "2026-12-19T19:00:57Z",
     "size": 24688,
-    "stars": 26
+    "stars": 27
    },
    "shots": []
   },
@@ -136422,7 +136946,7 @@
     "lang": "PowerShell",
     "pushed": "2026-11-01T00:18:33Z",
     "size": 36,
-    "stars": 55
+    "stars": 56
    },
    "shots": []
   },
@@ -137929,7 +138453,7 @@
     "firstRelease": "2026-11-27T11:12:00Z",
     "full": "One-Piece-Unlimited-Cruise/opuc1-recomp",
     "lang": "C++",
-    "pushed": "2026-12-17T19:57:09Z",
+    "pushed": "2026-12-19T21:42:16Z",
     "size": 9287,
     "stars": 0
    },
@@ -138559,8 +139083,8 @@
     "firstRelease": "2022-04-03T23:24:19Z",
     "full": "open-goal/jak-project",
     "lang": "Common Lisp",
-    "pushed": "2026-12-19T20:00:28Z",
-    "size": 430995,
+    "pushed": "2026-12-19T23:10:54Z",
+    "size": 430999,
     "stars": 3700
    },
    "shots": [
@@ -138650,7 +139174,7 @@
     "lang": "C",
     "pushed": "2026-12-19T20:31:48Z",
     "size": 86718,
-    "stars": 2107
+    "stars": 2106
    },
    "shots": []
   },
@@ -138785,8 +139309,8 @@
     "firstRelease": "2026-10-24T17:57:03Z",
     "full": "openkumite/openkumite",
     "lang": "Rust",
-    "pushed": "2026-12-19T20:00:26Z",
-    "size": 15979,
+    "pushed": "2026-12-19T21:49:49Z",
+    "size": 15986,
     "stars": 61
    },
    "shots": []
@@ -138910,8 +139434,8 @@
     "firstRelease": "2026-10-13T23:05:34Z",
     "full": "OpenRAC/OpenRAC",
     "lang": "C++",
-    "pushed": "2026-12-19T21:11:21Z",
-    "size": 237837,
+    "pushed": "2026-12-19T22:51:22Z",
+    "size": 238142,
     "stars": 306
    },
    "shots": [
@@ -138956,7 +139480,7 @@
     "lang": "C",
     "pushed": "2026-12-18T10:25:51Z",
     "size": 26973,
-    "stars": 555
+    "stars": 557
    },
    "shots": []
   },
@@ -139003,7 +139527,7 @@
     "lang": "C",
     "pushed": "2026-12-15T09:13:24Z",
     "size": 7287,
-    "stars": 657
+    "stars": 656
    },
    "shots": [
     "https://raw.githubusercontent.com/OpenSmash-Ultimate/ssbu-recomp/HEAD/media/og-image.png"
@@ -139354,7 +139878,7 @@
     "lang": null,
     "pushed": "2026-12-17T09:12:04Z",
     "size": 150836,
-    "stars": 67
+    "stars": 68
    },
    "shots": [
     "https://raw.githubusercontent.com/OriginalSwayze/ninja-blade-enhanced-edition-recomp/HEAD/pictures/play.png",
@@ -139663,8 +140187,8 @@
     "firstRelease": "2026-12-13T06:24:33Z",
     "full": "Otakinho-Radiscal/Nacho-recomp",
     "lang": "C++",
-    "pushed": "2026-12-14T17:45:09Z",
-    "size": 1743,
+    "pushed": "2026-12-19T23:32:43Z",
+    "size": 1864,
     "stars": 3
    },
    "shots": []
@@ -139844,7 +140368,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T04:41:54Z",
     "size": 8483,
-    "stars": 317
+    "stars": 318
    },
    "shots": [
     "https://raw.githubusercontent.com/Oussama268/ShadowOfTheColossus-PC/HEAD/docs/images/launcher-play.jpg",
@@ -140166,10 +140690,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-26T02:17:03Z",
+    "date": "2026-12-19T22:26:05Z",
     "pre": true,
-    "tag": "v0.1.0-rc.4",
-    "url": "https://github.com/owallzz/moonsprout/releases/tag/v0.1.0-rc.4"
+    "tag": "v0.1.0-rc.5",
+    "url": "https://github.com/owallzz/moonsprout/releases/tag/v0.1.0-rc.5"
    },
    "repo": {
     "archived": false,
@@ -140178,8 +140702,8 @@
     "firstRelease": "2026-11-25T21:31:15Z",
     "full": "owallzz/moonsprout",
     "lang": "C++",
-    "pushed": "2026-12-19T16:29:43Z",
-    "size": 10413,
+    "pushed": "2026-12-19T22:05:46Z",
+    "size": 10430,
     "stars": 2
    },
    "shots": [
@@ -140551,10 +141075,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T10:37:56Z",
+    "date": "2026-12-19T23:20:43Z",
     "pre": false,
-    "tag": "v0.10.0",
-    "url": "https://github.com/PabloVSouza/typex2-recomp/releases/tag/v0.10.0"
+    "tag": "v0.10.1",
+    "url": "https://github.com/PabloVSouza/typex2-recomp/releases/tag/v0.10.1"
    },
    "repo": {
     "archived": false,
@@ -140563,9 +141087,9 @@
     "firstRelease": "2026-11-14T03:30:03Z",
     "full": "PabloVSouza/typex2-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T11:21:13Z",
+    "pushed": "2026-12-19T23:37:04Z",
     "size": 10404,
-    "stars": 35
+    "stars": 36
    },
    "shots": [
     "https://raw.githubusercontent.com/PabloVSouza/typex2-recomp/HEAD/docs/images/kof12.jpg",
@@ -140935,9 +141459,9 @@
     "firstRelease": "2026-11-30T23:03:44Z",
     "full": "PanosK92/sega_gt_online_recompilation",
     "lang": "C++",
-    "pushed": "2026-12-19T21:11:13Z",
-    "size": 87081,
-    "stars": 18
+    "pushed": "2026-12-19T21:46:54Z",
+    "size": 87111,
+    "stars": 19
    },
    "shots": [
     "https://raw.githubusercontent.com/PanosK92/sega_gt_online_recompilation/HEAD/docs/media/compare-dof-on.png",
@@ -141507,7 +142031,7 @@
     "lang": "C++",
     "pushed": "2026-12-04T04:16:48Z",
     "size": 197240,
-    "stars": 86
+    "stars": 87
    },
    "shots": [
     "https://raw.githubusercontent.com/PateeerQ/FreedomUniteRecomp/HEAD/MHFU_RecompTitle.png"
@@ -141990,10 +142514,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T16:26:45Z",
-    "pre": true,
-    "tag": "v2.0.1b",
-    "url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/tag/v2.0.1b"
+    "date": "2026-12-19T22:23:23Z",
+    "pre": false,
+    "tag": "v2.0.1",
+    "url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port/releases/tag/v2.0.1"
    },
    "repo": {
     "archived": false,
@@ -142002,7 +142526,7 @@
     "firstRelease": "2026-10-30T18:25:40Z",
     "full": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
     "lang": "C++",
-    "pushed": "2026-12-19T14:34:43Z",
+    "pushed": "2026-12-19T22:23:22Z",
     "size": 5298,
     "stars": 176
    },
@@ -142055,7 +142579,7 @@
     "lang": "C++",
     "pushed": "2026-12-05T10:22:02Z",
     "size": 11906,
-    "stars": 107
+    "stars": 108
    },
    "shots": []
   },
@@ -142538,7 +143062,7 @@
     "lang": "C",
     "pushed": "2026-11-10T11:23:10Z",
     "size": 9022,
-    "stars": 12
+    "stars": 13
    },
    "shots": [
     "https://raw.githubusercontent.com/PeriBluGaming/BugsBunnyLostinTimeRecomp/HEAD/docs/screenshots/title-16x9.png",
@@ -142688,7 +143212,7 @@
     "lang": "C",
     "pushed": "2026-11-20T14:44:10Z",
     "size": 27384,
-    "stars": 31
+    "stars": 32
    },
    "shots": [
     "https://raw.githubusercontent.com/PeriBluGaming/ToyStory2Recomp/HEAD/docs/ToyStory2Recomp.png"
@@ -143409,8 +143933,8 @@
     "firstRelease": "2026-09-30T21:01:01Z",
     "full": "phobos665/split2-recomp",
     "lang": "Python",
-    "pushed": "2026-11-02T20:55:06Z",
-    "size": 1235,
+    "pushed": "2026-12-19T22:50:29Z",
+    "size": 1228,
     "stars": 87
    },
    "shots": [
@@ -144266,7 +144790,7 @@
     "lang": "Python",
     "pushed": "2026-12-19T14:57:45Z",
     "size": 820,
-    "stars": 11
+    "stars": 12
    },
    "shots": []
   },
@@ -145207,7 +145731,7 @@
     "firstRelease": "2026-11-23T10:05:43Z",
     "full": "PocketLucho/House-of-the-Dead-2---recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T23:59:41Z",
+    "pushed": "2026-12-19T23:00:27Z",
     "size": 18898,
     "stars": 16
    },
@@ -145415,7 +145939,7 @@
     "firstRelease": "2026-11-07T20:45:00Z",
     "full": "PocketLucho/Virtua-NBA---Recompilation",
     "lang": "C++",
-    "pushed": "2026-12-18T23:59:12Z",
+    "pushed": "2026-12-19T23:00:16Z",
     "size": 19702,
     "stars": 6
    },
@@ -145901,8 +146425,8 @@
     "firstRelease": "2026-12-04T21:17:49Z",
     "full": "portemon-nitro/portemon",
     "lang": "Lua",
-    "pushed": "2026-12-19T18:12:39Z",
-    "size": 53673,
+    "pushed": "2026-12-19T22:49:47Z",
+    "size": 54058,
     "stars": 15
    },
    "shots": []
@@ -146592,10 +147116,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-07T23:22:28Z",
+    "date": "2026-12-19T21:27:50Z",
     "pre": false,
-    "tag": "v1.2.2",
-    "url": "https://github.com/PoultryTumor/Evertopia/releases/tag/v1.2.2"
+    "tag": "v1.2.3",
+    "url": "https://github.com/PoultryTumor/Evertopia/releases/tag/v1.2.3"
    },
    "repo": {
     "archived": false,
@@ -146604,8 +147128,8 @@
     "firstRelease": "2026-11-18T08:37:01Z",
     "full": "PoultryTumor/Evertopia",
     "lang": "C",
-    "pushed": "2026-12-12T22:17:55Z",
-    "size": 30853,
+    "pushed": "2026-12-19T21:27:50Z",
+    "size": 31077,
     "stars": 21
    },
    "shots": [
@@ -146660,7 +147184,7 @@
     "lang": "C",
     "pushed": "2026-12-18T06:55:06Z",
     "size": 6167,
-    "stars": 170
+    "stars": 171
    },
    "shots": []
   },
@@ -146692,10 +147216,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T13:37:06Z",
+    "date": "2026-12-19T23:20:34Z",
     "pre": false,
-    "tag": "v2.2.0",
-    "url": "https://github.com/PowerBeef/d2r-metal/releases/tag/v2.2.0"
+    "tag": "v2.2.1",
+    "url": "https://github.com/PowerBeef/d2r-metal/releases/tag/v2.2.1"
    },
    "repo": {
     "archived": false,
@@ -146704,7 +147228,7 @@
     "firstRelease": "2026-10-31T09:58:13Z",
     "full": "PowerBeef/d2r-metal",
     "lang": "C",
-    "pushed": "2026-12-19T17:24:37Z",
+    "pushed": "2026-12-19T23:20:33Z",
     "size": 95043,
     "stars": 44
    },
@@ -146871,10 +147395,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T06:54:48Z",
+    "date": "2026-12-19T23:53:18Z",
     "pre": false,
-    "tag": "v0.2.0",
-    "url": "https://github.com/PrdnID/NSV3-Android/releases/tag/v0.2.0"
+    "tag": "v0.2.4",
+    "url": "https://github.com/PrdnID/NSV3-Android/releases/tag/v0.2.4"
    },
    "repo": {
     "archived": false,
@@ -146883,7 +147407,7 @@
     "firstRelease": "2026-12-19T03:08:45Z",
     "full": "PrdnID/NSV3-Android",
     "lang": null,
-    "pushed": "2026-12-19T06:54:48Z",
+    "pushed": "2026-12-19T23:53:17Z",
     "size": 37,
     "stars": 1
    },
@@ -146954,10 +147478,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T19:50:03Z",
+    "date": "2026-12-19T23:55:11Z",
     "pre": true,
-    "tag": "test-pr265-a2149766c54e",
-    "url": "https://github.com/previouslevelgames/recharged/releases/tag/test-pr265-a2149766c54e"
+    "tag": "test-pr265-244dfcf88673",
+    "url": "https://github.com/previouslevelgames/recharged/releases/tag/test-pr265-244dfcf88673"
    },
    "repo": {
     "archived": false,
@@ -146966,9 +147490,9 @@
     "firstRelease": "2026-10-10T19:10:23Z",
     "full": "previouslevelgames/recharged",
     "lang": "C++",
-    "pushed": "2026-12-19T21:15:13Z",
-    "size": 38587,
-    "stars": 263
+    "pushed": "2026-12-19T23:55:13Z",
+    "size": 39021,
+    "stars": 264
    },
    "shots": [
     "https://raw.githubusercontent.com/previouslevelgames/recharged/HEAD/docs/images/match.jpg",
@@ -147097,7 +147621,7 @@
     "lang": "C",
     "pushed": "2026-12-18T06:59:37Z",
     "size": 4716,
-    "stars": 123
+    "stars": 124
    },
    "shots": []
   },
@@ -147303,7 +147827,7 @@
     "lang": "C",
     "pushed": "2026-12-19T15:30:53Z",
     "size": 17544,
-    "stars": 186
+    "stars": 187
    },
    "shots": []
   },
@@ -147342,7 +147866,7 @@
     "full": "projectarchangelrecomped/RecompHeroes",
     "lang": "C++",
     "pushed": "2026-12-19T20:34:54Z",
-    "size": 23033,
+    "size": 35336,
     "stars": 88
    },
    "shots": []
@@ -149074,7 +149598,9 @@
    "assetOs": {},
    "readme": {
     "features": {
+     "dlc": "yes",
      "kbm": "yes",
+     "mods": "yes",
      "online": "yes"
     },
     "os": {
@@ -149087,10 +149613,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T04:44:36Z",
+    "date": "2026-12-19T22:49:31Z",
     "pre": false,
-    "tag": "v2026.12.18.2344",
-    "url": "https://github.com/quackmeansquack/mnr-pc-public/releases/tag/v2026.12.18.2344"
+    "tag": "v2026.12.19.1749",
+    "url": "https://github.com/quackmeansquack/mnr-pc-public/releases/tag/v2026.12.19.1749"
    },
    "repo": {
     "archived": false,
@@ -149099,8 +149625,8 @@
     "firstRelease": "2026-11-02T07:44:28Z",
     "full": "quackmeansquack/mnr-pc-public",
     "lang": "C",
-    "pushed": "2026-12-19T04:44:35Z",
-    "size": 5241,
+    "pushed": "2026-12-19T22:49:30Z",
+    "size": 6911,
     "stars": 39
    },
    "shots": []
@@ -149357,6 +149883,58 @@
     "https://raw.githubusercontent.com/QuietClubGames/ReLayer/HEAD/docs/images/hints_keyboard.png",
     "https://raw.githubusercontent.com/QuietClubGames/ReLayer/HEAD/docs/images/menu_filter_card.png",
     "https://raw.githubusercontent.com/QuietClubGames/ReLayer/HEAD/docs/images/menu_peek.png"
+   ]
+  },
+  "quietclubgames/renight": {
+   "assetOs": {},
+   "manifest": {
+    "approach": "Static recompilation of the arcade's PowerPC 602 code into C++, with the Konami M2 hardware (Triangle Engine, sound, disc drive, guns) ported from MAME and a Direct3D 11 renderer",
+    "game": "Evil Night",
+    "notes": "Released and maintained. The download does not include the game: Setup builds it from the player's own MAME files 810uba02.chd and evilngt.zip.",
+    "system": "Arcade",
+    "targets": [
+     "Windows"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "kbm": "yes",
+     "online": "yes"
+    },
+    "os": {
+     "Linux": true,
+     "Steam Deck": true,
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T17:13:46Z",
+    "pre": false,
+    "tag": "v0.1.1",
+    "url": "https://github.com/QuietClubGames/ReNight/releases/tag/v0.1.1"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T11:38:55Z",
+    "desc": "Evil Night (Konami M2 arcade) recompiled for Windows. Bring your own MAME files.",
+    "firstRelease": "2026-12-19T11:39:23Z",
+    "full": "QuietClubGames/ReNight",
+    "lang": "C++",
+    "pushed": "2026-12-19T17:16:00Z",
+    "size": 9812,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/hero.png",
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/skeletons.png",
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/brute.png",
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/jaws.png",
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/gargoyle.png",
+    "https://raw.githubusercontent.com/QuietClubGames/ReNight/HEAD/docs/images/play1.png"
    ]
   },
   "quietclubgames/resho64": {
@@ -149704,7 +150282,7 @@
     "firstRelease": "2026-10-12T14:33:45Z",
     "full": "RAC-Native/rac1-native-game",
     "lang": "C++",
-    "pushed": "2026-12-19T19:19:43Z",
+    "pushed": "2026-12-19T23:40:23Z",
     "size": 42419,
     "stars": 109
    },
@@ -150538,6 +151116,49 @@
     "https://raw.githubusercontent.com/rages4calm/babel-recomp-companion/HEAD/docs/images/world-map.png"
    ]
   },
+  "rages4calm/breathoffiresnesrecomp": {
+   "assetOs": {
+    "Windows": true
+   },
+   "manifest": {
+    "approach": "",
+    "game": "Breath of Fire",
+    "notes": "",
+    "system": "SNES",
+    "targets": [],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "aspect": "yes",
+     "online": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T17:33:31Z",
+    "pre": false,
+    "tag": "v0.1.2",
+    "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/tag/v0.1.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-15T17:18:34Z",
+    "desc": "Static recompilation of Breath of Fire (SNES) with snesrecomp. No ROM or game data included.",
+    "firstRelease": "2026-12-19T16:58:40Z",
+    "full": "rages4calm/BreathOfFireSNESRecomp",
+    "lang": "C",
+    "pushed": "2026-12-19T17:33:31Z",
+    "size": 1129,
+    "stars": 0
+   },
+   "shots": []
+  },
   "rages4calm/earthbound-companion": {
    "assetOs": {
     "Android": true,
@@ -151177,6 +151798,40 @@
     "https://raw.githubusercontent.com/Raizhald/falloutbos-recomp-port/HEAD/docs/images/silhouette.jpg"
    ]
   },
+  "rakuensoftware/vagrant": {
+   "assetOs": {
+    "Android": true,
+    "Linux": true,
+    "Windows": true,
+    "iOS": true,
+    "macOS": true
+   },
+   "readme": {
+    "features": {},
+    "os": {},
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-05T15:36:24Z",
+    "pre": true,
+    "tag": "v0.1.0-preview.main.47536638403",
+    "url": "https://github.com/RakuenSoftware/vagrant/releases/tag/v0.1.0-preview.main.47536638403"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-03T08:28:33Z",
+    "desc": "",
+    "firstRelease": "2026-11-14T20:27:46Z",
+    "full": "RakuenSoftware/vagrant",
+    "lang": null,
+    "pushed": "2026-12-05T15:45:48Z",
+    "size": 0,
+    "stars": 32
+   },
+   "shots": []
+  },
   "ral1009/nsmbwiicompiled": {
    "assetOs": {},
    "readme": {
@@ -151693,7 +152348,7 @@
     "lang": "C++",
     "pushed": "2026-11-09T08:34:28Z",
     "size": 6383,
-    "stars": 523
+    "stars": 524
    },
    "shots": [
     "https://img.youtube.com/vi/0ILO1_gulrg/maxresdefault.jpg"
@@ -151767,8 +152422,8 @@
     "firstRelease": "2017-07-25T22:54:17Z",
     "full": "Rangi42/polishedcrystal",
     "lang": "Assembly",
-    "pushed": "2026-12-19T11:44:52Z",
-    "size": 92783,
+    "pushed": "2026-12-19T22:19:55Z",
+    "size": 92785,
     "stars": 1712
    },
    "shots": [
@@ -152117,7 +152772,7 @@
     "firstRelease": "2026-11-26T19:31:13Z",
     "full": "rashevskyv/sotn-decomp",
     "lang": "C",
-    "pushed": "2026-12-17T20:28:53Z",
+    "pushed": "2026-12-19T23:19:08Z",
     "size": 181174,
     "stars": 16
    },
@@ -152264,8 +152919,8 @@
     "firstRelease": "2026-12-14T19:58:53Z",
     "full": "rauwman/geometry-wars-retro-evolved-2-online",
     "lang": "C++",
-    "pushed": "2026-12-19T12:21:48Z",
-    "size": 4981,
+    "pushed": "2026-12-19T21:56:04Z",
+    "size": 4983,
     "stars": 2
    },
    "shots": [
@@ -153378,10 +154033,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-11-20T12:43:01Z",
+    "date": "2026-12-19T21:49:54Z",
     "pre": false,
-    "tag": "0.2.0",
-    "url": "https://github.com/recomp-nx/tw2de_nx/releases/tag/0.2.0"
+    "tag": "0.3.0",
+    "url": "https://github.com/recomp-nx/tw2de_nx/releases/tag/0.3.0"
    },
    "repo": {
     "archived": false,
@@ -153390,8 +154045,8 @@
     "firstRelease": "2026-11-15T01:59:21Z",
     "full": "recomp-nx/tw2de_nx",
     "lang": "C++",
-    "pushed": "2026-12-19T20:52:06Z",
-    "size": 21149,
+    "pushed": "2026-12-19T22:00:14Z",
+    "size": 21165,
     "stars": 24
    },
    "shots": []
@@ -153704,7 +154359,7 @@
     "lang": "C++",
     "pushed": "2026-12-03T17:37:42Z",
     "size": 133489,
-    "stars": 84
+    "stars": 85
    },
    "shots": []
   },
@@ -154488,20 +155143,20 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T21:14:26Z",
+    "date": "2026-12-19T22:46:05Z",
     "pre": false,
-    "tag": "v1.10.0",
-    "url": "https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.10.0"
+    "tag": "v1.10.1",
+    "url": "https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.10.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-17T07:14:33Z",
     "desc": "",
-    "firstRelease": "2026-12-13T16:48:43Z",
+    "firstRelease": "2026-12-13T18:42:55Z",
     "full": "retrogameworld/Diablo3Recomp",
     "lang": "C",
-    "pushed": "2026-12-17T21:14:26Z",
-    "size": 13504,
+    "pushed": "2026-12-19T22:46:05Z",
+    "size": 13625,
     "stars": 123
    },
    "shots": [
@@ -154535,20 +155190,20 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T21:14:26Z",
+    "date": "2026-12-19T22:46:05Z",
     "pre": false,
-    "tag": "v1.10.0",
-    "url": "https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.10.0"
+    "tag": "v1.10.1",
+    "url": "https://github.com/retrogameworld/Diablo3Recomp/releases/tag/v1.10.1"
    },
    "repo": {
     "archived": false,
     "created": "2026-11-17T07:14:33Z",
     "desc": "",
-    "firstRelease": "2026-12-13T16:48:43Z",
+    "firstRelease": "2026-12-13T18:42:55Z",
     "full": "retrogameworld/Diablo3Recomp",
     "lang": "C",
-    "pushed": "2026-12-17T21:14:26Z",
-    "size": 13504,
+    "pushed": "2026-12-19T22:46:05Z",
+    "size": 13625,
     "stars": 123
    },
    "shots": [
@@ -155142,7 +155797,7 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:57:03Z",
+    "date": "2026-12-19T23:18:53Z",
     "pre": true,
     "tag": "nightly",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly"
@@ -155154,9 +155809,9 @@
     "firstRelease": "2026-10-17T05:45:49Z",
     "full": "Revivedx/SavageWindRecomp",
     "lang": "C",
-    "pushed": "2026-12-19T20:57:02Z",
-    "size": 22195,
-    "stars": 6108
+    "pushed": "2026-12-19T23:18:53Z",
+    "size": 22301,
+    "stars": 6110
    },
    "shots": [
     "https://i.imgur.com/BaTJyr9.jpg",
@@ -155528,8 +156183,8 @@
     "firstRelease": "2026-12-01T05:24:50Z",
     "full": "RichardJames571/fuseport",
     "lang": "Python",
-    "pushed": "2026-12-19T12:59:39Z",
-    "size": 14904,
+    "pushed": "2026-12-19T22:07:40Z",
+    "size": 14918,
     "stars": 8
    },
    "shots": []
@@ -155703,7 +156358,7 @@
     "firstRelease": "2026-11-10T08:05:19Z",
     "full": "rigaz29/Ascension-R",
     "lang": "C++",
-    "pushed": "2026-12-19T20:31:38Z",
+    "pushed": "2026-12-19T23:32:15Z",
     "size": 3131,
     "stars": 257
    },
@@ -155861,10 +156516,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T19:09:34Z",
+    "date": "2026-12-19T21:54:07Z",
     "pre": false,
-    "tag": "v0.33.11",
-    "url": "https://github.com/rinkside15/Rinkside/releases/tag/v0.33.11"
+    "tag": "v0.33.12",
+    "url": "https://github.com/rinkside15/Rinkside/releases/tag/v0.33.12"
    },
    "repo": {
     "archived": false,
@@ -155873,9 +156528,9 @@
     "firstRelease": "2026-10-24T01:53:05Z",
     "full": "rinkside15/Rinkside",
     "lang": "C++",
-    "pushed": "2026-12-19T18:59:03Z",
+    "pushed": "2026-12-19T23:38:21Z",
     "size": 37335,
-    "stars": 4
+    "stars": 5
    },
    "shots": [
     "https://raw.githubusercontent.com/rinkside15/Rinkside/HEAD/shared/assets/branding/rinkside-mark.png",
@@ -156525,8 +157180,8 @@
     "firstRelease": null,
     "full": "robbe1912/motorstorm-mv-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T21:04:06Z",
-    "size": 10668,
+    "pushed": "2026-12-19T23:48:31Z",
+    "size": 10970,
     "stars": 12
    },
    "shots": [
@@ -156802,10 +157457,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T14:32:19Z",
+    "date": "2026-12-19T22:25:07Z",
     "pre": false,
-    "tag": "v0.1.13",
-    "url": "https://github.com/robotdevl1/Cab603/releases/tag/v0.1.13"
+    "tag": "v0.1.14",
+    "url": "https://github.com/robotdevl1/Cab603/releases/tag/v0.1.14"
    },
    "repo": {
     "archived": false,
@@ -156814,8 +157469,8 @@
     "firstRelease": "2026-12-10T11:32:03Z",
     "full": "robotdevl1/Cab603",
     "lang": "C++",
-    "pushed": "2026-12-19T14:29:02Z",
-    "size": 36509,
+    "pushed": "2026-12-19T22:21:43Z",
+    "size": 36517,
     "stars": 3
    },
    "shots": [
@@ -156898,8 +157553,8 @@
     "firstRelease": "2026-12-18T13:23:12Z",
     "full": "rockenrooster/Smash64DS_Port",
     "lang": "C",
-    "pushed": "2026-12-19T06:00:35Z",
-    "size": 665018,
+    "pushed": "2026-12-19T22:08:47Z",
+    "size": 665144,
     "stars": 38
    },
    "shots": [
@@ -157310,8 +157965,8 @@
     "firstRelease": "2026-12-18T00:22:20Z",
     "full": "rogerzinho9/gow-collection-x360",
     "lang": "C",
-    "pushed": "2026-12-19T19:23:45Z",
-    "size": 10749,
+    "pushed": "2026-12-19T22:32:11Z",
+    "size": 10754,
     "stars": 26
    },
    "shots": [
@@ -157678,7 +158333,7 @@
     "full": "roz1077/true-crime-new-york-city-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:46:13Z",
-    "size": 6785,
+    "size": 7352,
     "stars": 109
    },
    "shots": []
@@ -158349,8 +159004,8 @@
     "firstRelease": "2026-10-23T23:27:13Z",
     "full": "sabishii-bit/Gauntlet-Dark-Legacy-PC-Port",
     "lang": "C++",
-    "pushed": "2026-12-19T09:26:44Z",
-    "size": 24419,
+    "pushed": "2026-12-19T22:58:38Z",
+    "size": 24510,
     "stars": 45
    },
    "shots": []
@@ -159233,7 +159888,7 @@
     "lang": "C",
     "pushed": "2026-12-16T17:54:49Z",
     "size": 43172,
-    "stars": 420
+    "stars": 421
    },
    "shots": [
     "https://raw.githubusercontent.com/SamiEnazi/infamous2-port/HEAD/docs/social-preview.png",
@@ -160392,6 +161047,64 @@
     "https://raw.githubusercontent.com/Santolege/ThousandArmsAndroid/HEAD/docs/images/cutscene_sprite.png"
    ]
   },
+  "sanyokkua/flatout-xbox-port": {
+   "assetOs": {
+    "macOS": true
+   },
+   "manifest": {
+    "approach": "Static recompilation of the Xbox x86 code to C (xboxrecomp), Metal renderer and Mac host, Xbox step lock for the game's speed. One repo for FlatOut and FlatOut 2",
+    "game": "FlatOut",
+    "notes": "0.1.0 (2026-12-19). macOS 15+ on Apple Silicon, USA disc; built on the player's Mac from their own disc image (the ISO's SHA-1 is of a trimmed xiso dump; the installer checks default.xbe). Intro movies, menus, Career races, bonus events and saves; races at the Xbox's own 30 fps and speed (step lock), seeded races replay identically at every setting; settings menu with the game's pause, Picture 16:9 / Screen with the race HUD at the edges, a 60 fps tweak (changes the race, off by default). Five owner play tests (2026-12-17 to 2026-12-19); known issue: the engine sound may be too loud or crackle",
+    "system": "Xbox (original)",
+    "targets": [
+     "macOS"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "aa": "yes",
+     "aspect": "yes",
+     "hfr": "yes",
+     "kbm": "yes",
+     "online": "yes",
+     "res": "yes"
+    },
+    "os": {
+     "Android": true,
+     "iOS": true,
+     "macOS": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T09:11:34Z",
+    "pre": false,
+    "tag": "v0.1.0",
+    "url": "https://github.com/sanyokkua/flatout-xbox-port/releases/tag/v0.1.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T08:56:35Z",
+    "desc": "FlatOut and FlatOut 2 (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+    "firstRelease": "2026-12-19T09:11:34Z",
+    "full": "sanyokkua/flatout-xbox-port",
+    "lang": "C",
+    "pushed": "2026-12-19T09:11:27Z",
+    "size": 7004,
+    "stars": 0
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/race-forest.jpg",
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/title.jpg",
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/car-dealer.jpg",
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/race-start.jpg",
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/crash.jpg",
+    "https://raw.githubusercontent.com/sanyokkua/flatout-xbox-port/HEAD/docs/screenshots/flatout/ragdoll.jpg"
+   ]
+  },
   "sanyokkua/hp1-xbox-port": {
    "assetOs": {
     "macOS": true
@@ -160904,6 +161617,63 @@
     "https://raw.githubusercontent.com/sanyokkua/nfs-classics-ps1-recompile/HEAD/docs/screenshots/nfs2-settings.webp"
    ]
   },
+  "sanyokkua/nfsu-xbox-port": {
+   "assetOs": {
+    "macOS": true
+   },
+   "manifest": {
+    "approach": "Static recompilation of the Xbox x86 code to C (xboxrecomp), own Metal renderer and Mac host, Xbox step lock for the game's speed",
+    "game": "Need for Speed: Underground",
+    "notes": "0.2.2. macOS 15+ on Apple Silicon, USA disc only; built on the player's Mac from their own disc image. Menus, Quick Race (several modes) and Career played by a person on an M1 Pro with a PS4 pad, vibration included; Career not finished, keyboard play not verified by a person. Races run at the Xbox's own 30 fps and speed (step lock); 60 fps is an experimental tweak that changes physics by about 1-3 %. Renderer, effects, Mac host, kernel, pushbuffer executor and USB are the project's own code; some nfsu1-sw and nfsu2-ios engine parts remain without an upstream license, and xemu's audio is LGPL (",
+    "system": "Xbox (original)",
+    "targets": [
+     "macOS"
+    ],
+    "type": "Recompilation"
+   },
+   "readme": {
+    "features": {
+     "aa": "yes",
+     "aspect": "yes",
+     "hfr": "yes",
+     "kbm": "yes",
+     "res": "yes"
+    },
+    "os": {
+     "Android": true,
+     "iOS": true,
+     "macOS": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T09:13:55Z",
+    "pre": false,
+    "tag": "v0.2.2",
+    "url": "https://github.com/sanyokkua/nfsu-xbox-port/releases/tag/v0.2.2"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-11-19T12:25:08Z",
+    "desc": "Need for Speed: Underground (Xbox) on Apple Silicon Macs: a static recompilation built on your Mac from your own disc image. No game code or data included.",
+    "firstRelease": "2026-11-19T13:14:03Z",
+    "full": "sanyokkua/nfsu-xbox-port",
+    "lang": "C",
+    "pushed": "2026-12-19T09:13:49Z",
+    "size": 6909,
+    "stars": 1
+   },
+   "shots": [
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/race-city.webp",
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/race-tunnel.webp",
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/drift.webp",
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/drag-start.webp",
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/drag-speed.webp",
+    "https://raw.githubusercontent.com/sanyokkua/nfsu-xbox-port/HEAD/docs/screenshots/car-select.webp"
+   ]
+  },
   "sanyokkua/nfsu2-xbox-port": {
    "assetOs": {
     "macOS": true
@@ -161242,6 +162012,7 @@
      "fsr": "yes",
      "hfr": "yes",
      "kbm": "yes",
+     "mods": "planned",
      "res": "yes"
     },
     "os": {
@@ -161253,10 +162024,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T20:05:10Z",
-    "pre": false,
-    "tag": "mac-v0.3.7",
-    "url": "https://github.com/satperm/iss_mac_port/releases/tag/mac-v0.3.7"
+    "date": "2026-12-19T23:07:41Z",
+    "pre": true,
+    "tag": "mac-v0.3.7.1",
+    "url": "https://github.com/satperm/iss_mac_port/releases/tag/mac-v0.3.7.1"
    },
    "repo": {
     "archived": false,
@@ -161265,8 +162036,8 @@
     "firstRelease": "2026-11-04T21:25:33Z",
     "full": "satperm/iss_mac_port",
     "lang": "C++",
-    "pushed": "2026-12-17T19:03:36Z",
-    "size": 21257,
+    "pushed": "2026-12-19T22:16:07Z",
+    "size": 21284,
     "stars": 32
    },
    "shots": []
@@ -161347,7 +162118,7 @@
     "lang": "C++",
     "pushed": "2026-11-09T01:29:41Z",
     "size": 12073,
-    "stars": 181
+    "stars": 182
    },
    "shots": [
     "https://github.com/user-attachments/assets/8925d899-5758-47c0-89a2-402e7531b96c",
@@ -161468,7 +162239,7 @@
     "lang": "C++",
     "pushed": "2026-12-10T02:59:33Z",
     "size": 12076,
-    "stars": 58
+    "stars": 59
    },
    "shots": [
     "https://github.com/user-attachments/assets/3b5e3568-3d7d-4384-ac40-e046b15dd1b0",
@@ -162285,6 +163056,44 @@
    },
    "shots": []
   },
+  "sbananz/ssxontournx": {
+   "assetOs": {
+    "Switch": true
+   },
+   "readme": {
+    "features": {
+     "aspect": "yes"
+    },
+    "os": {
+     "Browser": true
+    },
+    "targets": {
+     "Switch": true
+    },
+    "v": 4
+   },
+   "readmeLure": [
+    "offsite"
+   ],
+   "release": {
+    "date": "2026-12-19T17:32:58Z",
+    "pre": false,
+    "tag": "v0.9.0",
+    "url": "https://github.com/sBananz/SSXOnTourNX/releases/tag/v0.9.0"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-19T17:32:02Z",
+    "desc": "SSX On Tour (GameCube) natively on the Nintendo Switch, by static recompilation",
+    "firstRelease": "2026-12-19T17:32:58Z",
+    "full": "sBananz/SSXOnTourNX",
+    "lang": "Python",
+    "pushed": "2026-12-19T19:05:13Z",
+    "size": 1240,
+    "stars": 1
+   },
+   "shots": []
+  },
   "scandro1d/contraforce-pc-recomp": {
    "assetOs": {},
    "readme": {
@@ -162525,7 +163334,7 @@
     "lang": "C++",
     "pushed": "2026-10-17T21:39:58Z",
     "size": 3817,
-    "stars": 37
+    "stars": 38
    },
    "shots": []
   },
@@ -164148,7 +164957,7 @@
     "lang": "C++",
     "pushed": "2026-11-26T04:33:34Z",
     "size": 21311,
-    "stars": 234
+    "stars": 235
    },
    "shots": []
   },
@@ -164186,8 +164995,8 @@
     "firstRelease": "2026-11-13T08:18:55Z",
     "full": "SgtBilko76/gt4-vr",
     "lang": "C++",
-    "pushed": "2026-12-19T18:22:46Z",
-    "size": 59298,
+    "pushed": "2026-12-19T21:36:23Z",
+    "size": 59299,
     "stars": 3
    },
    "shots": []
@@ -165003,7 +165812,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T08:21:16Z",
     "size": 3894,
-    "stars": 404
+    "stars": 405
    },
    "shots": []
   },
@@ -165043,7 +165852,7 @@
     "lang": "C++",
     "pushed": "2026-12-18T18:10:31Z",
     "size": 12022,
-    "stars": 204
+    "stars": 205
    },
    "shots": []
   },
@@ -165076,9 +165885,9 @@
     "firstRelease": "2026-10-19T19:17:33Z",
     "full": "SHOEGAZEssb/ooa-godot",
     "lang": "C#",
-    "pushed": "2026-12-19T20:32:22Z",
-    "size": 30144,
-    "stars": 21
+    "pushed": "2026-12-19T22:30:11Z",
+    "size": 30411,
+    "stars": 22
    },
    "shots": []
   },
@@ -165154,7 +165963,7 @@
     "lang": "C",
     "pushed": "2026-12-04T15:21:44Z",
     "size": 20334,
-    "stars": 54
+    "stars": 55
    },
    "shots": [
     "https://raw.githubusercontent.com/SickSartori/abyssport/HEAD/docs/screenshots/prologue.jpg",
@@ -165562,7 +166371,7 @@
     "lang": "C++",
     "pushed": "2026-12-13T16:47:46Z",
     "size": 19116,
-    "stars": 315
+    "stars": 316
    },
    "shots": [
     "https://raw.githubusercontent.com/Silentwarior112/GT3-PC-ENHANCED/main/ss1.PNG",
@@ -165822,7 +166631,7 @@
     "lang": "C",
     "pushed": "2026-12-18T08:59:00Z",
     "size": 49974,
-    "stars": 60
+    "stars": 61
    },
    "shots": []
   },
@@ -165918,6 +166727,7 @@
      "fg": "yes",
      "fsr": "yes",
      "gyro": "yes",
+     "hdr": "yes",
      "hfr": "yes",
      "kbm": "yes",
      "mods": "yes",
@@ -165926,19 +166736,21 @@
      "xess": "yes"
     },
     "os": {
+     "Browser": true,
      "Linux": true,
      "Steam Deck": true,
-     "Windows": true
+     "Windows": true,
+     "macOS": true
     },
     "targets": {},
     "v": 4
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T03:56:39Z",
+    "date": "2026-12-19T23:22:25Z",
     "pre": false,
-    "tag": "v1.4.11",
-    "url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.11"
+    "tag": "v1.4.12",
+    "url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.4.12"
    },
    "repo": {
     "archived": false,
@@ -165947,17 +166759,16 @@
     "firstRelease": "2026-11-12T01:50:27Z",
     "full": "Simon3Sarkis/super-odyssey-pc-recomp",
     "lang": "C",
-    "pushed": "2026-12-18T03:58:49Z",
+    "pushed": "2026-12-19T23:37:25Z",
     "size": 32396,
-    "stars": 973
+    "stars": 974
    },
    "shots": [
     "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-1-metro-street.jpg",
     "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-2-cap-moon.jpg",
-    "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-3-cascade-falls.jpg",
     "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-4-sand-town.jpg",
     "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-5-wooded-forest.jpg",
-    "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/media/shot-6-sand-odyssey.jpg"
+    "https://raw.githubusercontent.com/Simon3Sarkis/super-odyssey-pc-recomp/HEAD/docs/installer.png"
    ]
   },
   "simonizer2409/everybodystennis-recomp": {
@@ -167920,7 +168731,7 @@
     "lang": "Rust",
     "pushed": "2026-12-13T03:01:35Z",
     "size": 34065,
-    "stars": 76
+    "stars": 77
    },
    "shots": [
     "https://raw.githubusercontent.com/sneid1/ratchet3-pc-remaster/HEAD/docs/trailer.jpg",
@@ -168076,7 +168887,7 @@
     "full": "snicolast/SegaRally2Native",
     "lang": "C++",
     "pushed": "2026-12-19T21:07:26Z",
-    "size": 114992,
+    "size": 115193,
     "stars": 236
    },
    "shots": [
@@ -169762,8 +170573,8 @@
     "firstRelease": "2026-11-18T20:15:10Z",
     "full": "sorin-c/PirateRecomp",
     "lang": "C",
-    "pushed": "2026-12-19T18:28:51Z",
-    "size": 6929,
+    "pushed": "2026-12-19T22:22:45Z",
+    "size": 6931,
     "stars": 2
    },
    "shots": [
@@ -169856,7 +170667,7 @@
     "lang": "C",
     "pushed": "2026-11-11T19:20:58Z",
     "size": 6188,
-    "stars": 1260
+    "stars": 1261
    },
    "shots": []
   },
@@ -171365,7 +172176,7 @@
     "lang": "C++",
     "pushed": "2026-11-14T12:51:59Z",
     "size": 818,
-    "stars": 414
+    "stars": 415
    },
    "shots": []
   },
@@ -171403,7 +172214,7 @@
     "full": "spartaque12/c12-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T21:09:25Z",
-    "size": 7802,
+    "size": 7861,
     "stars": 25
    },
    "shots": [
@@ -171782,8 +172593,8 @@
     "firstRelease": "2026-10-10T23:22:59Z",
     "full": "Spooky098529/ITC-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:30:53Z",
-    "size": 102016,
+    "pushed": "2026-12-19T23:07:42Z",
+    "size": 102773,
     "stars": 30
    },
    "shots": []
@@ -171867,8 +172678,8 @@
     "firstRelease": "2026-08-08T01:55:50Z",
     "full": "springah/futari_recomp",
     "lang": "C++",
-    "pushed": "2026-12-16T20:09:47Z",
-    "size": 21617,
+    "pushed": "2026-12-19T22:24:03Z",
+    "size": 21635,
     "stars": 16
    },
    "shots": [
@@ -172451,7 +173262,10 @@
   },
   "starboard-nx/sm3dl-switch": {
    "assetOs": {
-    "Switch": true
+    "Linux": true,
+    "Switch": true,
+    "Windows": true,
+    "macOS": true
    },
    "readme": {
     "features": {
@@ -172474,10 +173288,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T03:26:15Z",
-    "pre": true,
-    "tag": "prerelease",
-    "url": "https://github.com/starboard-nx/sm3dl-switch/releases/tag/prerelease"
+    "date": "2026-12-19T23:41:19Z",
+    "pre": false,
+    "tag": "v0.3.1",
+    "url": "https://github.com/starboard-nx/sm3dl-switch/releases/tag/v0.3.1"
    },
    "repo": {
     "archived": false,
@@ -172486,8 +173300,8 @@
     "firstRelease": "2026-12-14T11:36:28Z",
     "full": "starboard-nx/sm3dl-switch",
     "lang": "C++",
-    "pushed": "2026-12-19T19:42:52Z",
-    "size": 334,
+    "pushed": "2026-12-19T23:41:18Z",
+    "size": 337,
     "stars": 13
    },
    "shots": []
@@ -173855,7 +174669,7 @@
     "full": "STS78721/YATMB",
     "lang": "C",
     "pushed": "2026-12-19T21:02:16Z",
-    "size": 8619,
+    "size": 8627,
     "stars": 98
    },
    "shots": []
@@ -174507,7 +175321,7 @@
     "lang": "C++",
     "pushed": "2026-12-08T11:03:43Z",
     "size": 15629,
-    "stars": 6009
+    "stars": 6011
    },
    "shots": []
   },
@@ -174599,7 +175413,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T22:59:18Z",
     "size": 6904,
-    "stars": 2492
+    "stars": 2493
    },
    "shots": []
   },
@@ -174774,8 +175588,8 @@
     "firstRelease": "2026-07-23T12:18:23Z",
     "full": "sushi-shi/homm3-decomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:25:21Z",
-    "size": 100796,
+    "pushed": "2026-12-19T23:47:02Z",
+    "size": 101034,
     "stars": 41
    },
    "shots": []
@@ -175251,20 +176065,20 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T04:52:02Z",
+    "date": "2026-12-19T21:26:33Z",
     "pre": false,
-    "tag": "v0.1.22",
-    "url": "https://github.com/Syenar/fight-night-champion-venom/releases/tag/v0.1.22"
+    "tag": "v0.1.23",
+    "url": "https://github.com/Syenar/fight-night-champion-venom/releases/tag/v0.1.23"
    },
    "repo": {
     "archived": false,
     "created": "2026-10-15T22:13:28Z",
     "desc": "Fight Night Champion Venom: Xbox recompilation research and native-to-browser SBS tooling. No proprietary game data.",
-    "firstRelease": "2026-12-17T04:52:02Z",
+    "firstRelease": "2026-12-19T21:26:33Z",
     "full": "Syenar/fight-night-champion-venom",
     "lang": "C++",
-    "pushed": "2026-12-17T04:51:53Z",
-    "size": 36942,
+    "pushed": "2026-12-19T21:27:24Z",
+    "size": 40036,
     "stars": 2
    },
    "shots": []
@@ -175654,9 +176468,9 @@
     "firstRelease": "2026-12-16T21:08:01Z",
     "full": "tangerineturtle1/Faceship",
     "lang": "Rust",
-    "pushed": "2026-12-19T03:28:54Z",
-    "size": 7879,
-    "stars": 446
+    "pushed": "2026-12-19T22:39:13Z",
+    "size": 8581,
+    "stars": 451
    },
    "shots": []
   },
@@ -175698,7 +176512,7 @@
     "lang": "C",
     "pushed": "2026-11-16T02:02:29Z",
     "size": 13223,
-    "stars": 4333
+    "stars": 4332
    },
    "shots": [
     "https://git.triforceproject.com/triforce/source/raw/branch/main/assets/triforce.png"
@@ -176482,8 +177296,8 @@
     "firstRelease": "2026-12-15T05:24:41Z",
     "full": "team-hippodrome/diaulos",
     "lang": "C",
-    "pushed": "2026-12-19T17:40:24Z",
-    "size": 39402,
+    "pushed": "2026-12-19T23:22:51Z",
+    "size": 39160,
     "stars": 3
    },
    "shots": []
@@ -177597,8 +178411,8 @@
     "firstRelease": "2026-11-12T22:38:06Z",
     "full": "teclilla18/sonic-riders-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T21:09:34Z",
-    "size": 30650,
+    "pushed": "2026-12-19T23:21:19Z",
+    "size": 28453,
     "stars": 126
    },
    "shots": [
@@ -178655,9 +179469,9 @@
     "firstRelease": "2026-11-18T16:46:32Z",
     "full": "TemplarServant/BelthasarProject",
     "lang": "C",
-    "pushed": "2026-12-19T21:10:31Z",
-    "size": 68656,
-    "stars": 76
+    "pushed": "2026-12-19T23:58:48Z",
+    "size": 61232,
+    "stars": 77
    },
    "shots": [
     "https://raw.githubusercontent.com/TemplarServant/BelthasarProject/HEAD/docs/media/widescreen-battle.gif",
@@ -178782,8 +179596,8 @@
     "firstRelease": "2026-12-15T01:03:36Z",
     "full": "TerpToke/SmashingRecomp",
     "lang": "C++",
-    "pushed": "2026-12-19T21:18:08Z",
-    "size": 36579,
+    "pushed": "2026-12-19T23:55:21Z",
+    "size": 36619,
     "stars": 0
    },
    "shots": [
@@ -179298,7 +180112,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T20:51:56Z",
     "size": 2880,
-    "stars": 155
+    "stars": 156
    },
    "shots": [
     "https://github.com/user-attachments/assets/46256f12-25a6-4801-929a-a5bd617e430f"
@@ -180135,8 +180949,8 @@
     "firstRelease": "2026-11-08T18:07:41Z",
     "full": "TheBozos/DC_Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:57:45Z",
-    "size": 24000,
+    "pushed": "2026-12-19T23:42:19Z",
+    "size": 29538,
     "stars": 27
    },
    "shots": [
@@ -180439,7 +181253,7 @@
     "firstRelease": "2026-11-25T03:42:23Z",
     "full": "TheBozos/SoulCaliburIII_Recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T22:17:08Z",
+    "pushed": "2026-12-19T23:51:33Z",
     "size": 7642,
     "stars": 49
    },
@@ -180579,8 +181393,8 @@
     "firstRelease": "2026-11-01T22:15:45Z",
     "full": "TheBozos/TMB_Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T21:05:00Z",
-    "size": 30706,
+    "pushed": "2026-12-19T23:55:37Z",
+    "size": 17848,
     "stars": 58
    },
    "shots": [
@@ -180629,8 +181443,8 @@
     "firstRelease": "2026-12-11T19:29:42Z",
     "full": "TheBozos/VP2S_Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T18:20:18Z",
-    "size": 36087,
+    "pushed": "2026-12-19T21:45:01Z",
+    "size": 39053,
     "stars": 61
    },
    "shots": [
@@ -181475,7 +182289,7 @@
     "lang": null,
     "pushed": "2026-12-18T06:57:43Z",
     "size": 15,
-    "stars": 12
+    "stars": 13
    },
    "shots": []
   },
@@ -181928,8 +182742,8 @@
     "firstRelease": "2026-12-05T08:11:31Z",
     "full": "thegh0sts/wwof-x360-port",
     "lang": "Python",
-    "pushed": "2026-12-19T21:06:09Z",
-    "size": 6515,
+    "pushed": "2026-12-19T21:56:00Z",
+    "size": 6543,
     "stars": 17
    },
    "shots": [
@@ -182762,7 +183576,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T11:39:44Z",
     "size": 3989,
-    "stars": 55
+    "stars": 59
    },
    "shots": [
     "https://raw.githubusercontent.com/TheRealAfsan/Enter-the-Matrix-Remastered/HEAD/docs/images/01_hero_chateau.jpg",
@@ -183312,8 +184126,8 @@
     "firstRelease": "2026-11-05T20:03:27Z",
     "full": "theurbanninja1993-sketch/vcs-recomp",
     "lang": "C++",
-    "pushed": "2026-12-05T15:14:49Z",
-    "size": 13962,
+    "pushed": "2026-12-19T22:19:46Z",
+    "size": 14455,
     "stars": 15
    },
    "shots": []
@@ -183698,8 +184512,8 @@
     "firstRelease": null,
     "full": "thierbig/iwd2r",
     "lang": "C++",
-    "pushed": "2026-12-19T21:13:15Z",
-    "size": 33666,
+    "pushed": "2026-12-19T23:11:14Z",
+    "size": 33053,
     "stars": 59
    },
    "shots": []
@@ -184313,10 +185127,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-17T13:48:57Z",
+    "date": "2026-12-19T22:09:34Z",
     "pre": false,
-    "tag": "v0.1.1",
-    "url": "https://github.com/thypirate/syphon-filter-1-recomp/releases/tag/v0.1.1"
+    "tag": "v0.1.2",
+    "url": "https://github.com/thypirate/syphon-filter-1-recomp/releases/tag/v0.1.2"
    },
    "repo": {
     "archived": false,
@@ -184325,8 +185139,8 @@
     "firstRelease": "2026-12-15T21:16:12Z",
     "full": "thypirate/syphon-filter-1-recomp",
     "lang": "C",
-    "pushed": "2026-12-17T13:48:57Z",
-    "size": 1585,
+    "pushed": "2026-12-19T23:58:33Z",
+    "size": 1606,
     "stars": 4
    },
    "shots": [
@@ -184365,10 +185179,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-15T17:31:02Z",
+    "date": "2026-12-19T21:57:57Z",
     "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/thypirate/syphon-filter-3-recomp/releases/tag/v1.0.1"
+    "tag": "v1.0.2",
+    "url": "https://github.com/thypirate/syphon-filter-3-recomp/releases/tag/v1.0.2"
    },
    "repo": {
     "archived": false,
@@ -184377,8 +185191,8 @@
     "firstRelease": "2026-12-08T20:15:06Z",
     "full": "thypirate/syphon-filter-3-recomp",
     "lang": "C",
-    "pushed": "2026-12-19T18:02:32Z",
-    "size": 3478,
+    "pushed": "2026-12-19T23:58:40Z",
+    "size": 3495,
     "stars": 5
    },
    "shots": [
@@ -184625,7 +185439,7 @@
     "lang": "C",
     "pushed": "2026-12-19T02:22:40Z",
     "size": 12932,
-    "stars": 9
+    "stars": 10
    },
    "shots": [
     "https://raw.githubusercontent.com/timbo722/ZLAA/HEAD/docs/start_screen.jpg",
@@ -184664,8 +185478,8 @@
     "firstRelease": "2026-12-01T18:43:11Z",
     "full": "timboat/dark-souls-ps3-recomp",
     "lang": "Python",
-    "pushed": "2026-12-19T20:56:30Z",
-    "size": 2474,
+    "pushed": "2026-12-19T22:25:03Z",
+    "size": 2498,
     "stars": 12
    },
    "shots": []
@@ -184730,7 +185544,7 @@
     "lang": "Python",
     "pushed": "2026-12-17T20:34:06Z",
     "size": 9779,
-    "stars": 316
+    "stars": 317
    },
    "shots": []
   },
@@ -185209,9 +186023,7 @@
     "features": {
      "mods": "planned"
     },
-    "os": {
-     "macOS": true
-    },
+    "os": {},
     "targets": {},
     "v": 4
    },
@@ -185222,16 +186034,16 @@
     "date": "2026-12-19T12:22:39Z",
     "pre": false,
     "tag": "v1.0",
-    "url": "https://github.com/tmagri/TopGear3000_Recomp/releases/tag/v1.0"
+    "url": "https://github.com/tmagri/TopGear3000_Decomp/releases/tag/v1.0"
    },
    "repo": {
     "archived": false,
     "created": "2026-12-19T12:15:04Z",
-    "desc": "Top Gear 3000 SNES Recomp with Password Generator",
+    "desc": "Top Gear 3000 SNES Decomp with Password Generator",
     "firstRelease": "2026-12-19T12:22:39Z",
-    "full": "tmagri/TopGear3000_Recomp",
+    "full": "tmagri/TopGear3000_Decomp",
     "lang": "Python",
-    "pushed": "2026-12-19T12:22:39Z",
+    "pushed": "2026-12-19T23:35:07Z",
     "size": 2919,
     "stars": 0
    },
@@ -185272,9 +186084,9 @@
     "firstRelease": "2026-10-13T17:42:26Z",
     "full": "tmcleroy/cps2recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:30:17Z",
-    "size": 177637,
-    "stars": 367
+    "pushed": "2026-12-19T21:24:25Z",
+    "size": 178164,
+    "stars": 368
    },
    "shots": [
     "https://raw.githubusercontent.com/tmcleroy/cps2recomp/HEAD/docs/screenshots/msh/model-viewer-psylocke.gif",
@@ -185324,7 +186136,7 @@
     "full": "tmcleroy/fighters-megamix-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:37:42Z",
-    "size": 4855,
+    "size": 4875,
     "stars": 64
    },
    "shots": [
@@ -185372,7 +186184,7 @@
     "full": "tmcleroy/fighting-vipers-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:39:14Z",
-    "size": 8632,
+    "size": 8652,
     "stars": 10
    },
    "shots": [
@@ -185624,8 +186436,8 @@
     "firstRelease": "2026-11-23T23:02:26Z",
     "full": "tmcleroy/spelunkomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:32:10Z",
-    "size": 48171,
+    "pushed": "2026-12-19T23:17:11Z",
+    "size": 48178,
     "stars": 135
    },
    "shots": [
@@ -186262,7 +187074,7 @@
     "firstRelease": "2026-10-07T19:13:58Z",
     "full": "topaxi/OpenAntiGrav",
     "lang": "Rust",
-    "pushed": "2026-12-19T01:28:41Z",
+    "pushed": "2026-12-19T23:22:50Z",
     "size": 102004,
     "stars": 54
    },
@@ -186322,10 +187134,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T20:33:25Z",
+    "date": "2026-12-19T21:24:05Z",
     "pre": false,
-    "tag": "v0.5-alpha",
-    "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/releases/tag/v0.5-alpha"
+    "tag": "v0.5.2-alpha",
+    "url": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp/releases/tag/v0.5.2-alpha"
    },
    "repo": {
     "archived": false,
@@ -186334,9 +187146,9 @@
     "firstRelease": "2026-12-14T23:37:39Z",
     "full": "toxicUnicorn/roadrash-jailbreak-decomp",
     "lang": "C",
-    "pushed": "2026-12-19T20:33:25Z",
-    "size": 7013,
-    "stars": 8
+    "pushed": "2026-12-19T21:24:05Z",
+    "size": 7032,
+    "stars": 9
    },
    "shots": []
   },
@@ -186375,8 +187187,8 @@
     "firstRelease": "2026-11-28T20:15:25Z",
     "full": "Toyz/piney_apples",
     "lang": "Rust",
-    "pushed": "2026-12-19T19:58:03Z",
-    "size": 27490,
+    "pushed": "2026-12-19T23:26:16Z",
+    "size": 22095,
     "stars": 48
    },
    "shots": [
@@ -187700,7 +188512,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T00:17:11Z",
     "size": 307230,
-    "stars": 6700
+    "stars": 6701
    },
    "shots": [
     "https://raw.githubusercontent.com/TwilitRealm/dusklight/HEAD/assets/aurora-powered.png"
@@ -187964,7 +188776,7 @@
     "lang": "C",
     "pushed": "2026-12-18T17:06:41Z",
     "size": 177552,
-    "stars": 98
+    "stars": 99
    },
    "shots": []
   },
@@ -188485,10 +189297,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T21:20:41Z",
+    "date": "2026-12-19T22:23:33Z",
     "pre": false,
-    "tag": "v0.86.065",
-    "url": "https://github.com/UC-Resurrected/UCMR/releases/tag/v0.86.065"
+    "tag": "v0.86.067",
+    "url": "https://github.com/UC-Resurrected/UCMR/releases/tag/v0.86.067"
    },
    "repo": {
     "archived": false,
@@ -188497,8 +189309,8 @@
     "firstRelease": "2026-11-24T03:05:41Z",
     "full": "UC-Resurrected/UCMR",
     "lang": "C++",
-    "pushed": "2026-12-19T21:19:46Z",
-    "size": 25936,
+    "pushed": "2026-12-19T23:10:01Z",
+    "size": 26025,
     "stars": 43
    },
    "shots": [
@@ -189027,8 +189839,8 @@
     "firstRelease": "2026-09-26T17:29:57Z",
     "full": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
     "lang": "C",
-    "pushed": "2026-12-19T21:02:12Z",
-    "size": 283647,
+    "pushed": "2026-12-19T23:59:21Z",
+    "size": 283938,
     "stars": 370
    },
    "shots": [
@@ -189926,7 +190738,7 @@
     "lang": "C",
     "pushed": "2026-12-19T10:01:08Z",
     "size": 12537,
-    "stars": 9296
+    "stars": 9297
    },
    "shots": []
   },
@@ -190017,7 +190829,7 @@
     "lang": "C",
     "pushed": "2026-11-06T13:09:31Z",
     "size": 5396,
-    "stars": 25
+    "stars": 26
    },
    "shots": []
   },
@@ -190598,8 +191410,8 @@
     "firstRelease": "2026-11-05T22:37:05Z",
     "full": "verdite-project/verdite1",
     "lang": "C++",
-    "pushed": "2026-12-19T21:20:52Z",
-    "size": 11571,
+    "pushed": "2026-12-19T22:20:14Z",
+    "size": 11803,
     "stars": 87
    },
    "shots": []
@@ -190791,8 +191603,8 @@
     "firstRelease": "2026-11-27T01:28:25Z",
     "full": "vfjoo888/Super3D",
     "lang": "C++",
-    "pushed": "2026-12-19T20:48:54Z",
-    "size": 7285,
+    "pushed": "2026-12-19T23:11:22Z",
+    "size": 3702,
     "stars": 274
    },
    "shots": []
@@ -190889,7 +191701,7 @@
     "lang": "C++",
     "pushed": "2026-12-17T17:46:09Z",
     "size": 8598,
-    "stars": 381
+    "stars": 382
    },
    "shots": []
   },
@@ -191317,7 +192129,7 @@
     "full": "victor-takai/rogue-galaxy-recomp",
     "lang": "C++",
     "pushed": "2026-12-19T20:50:38Z",
-    "size": 12900,
+    "size": 12936,
     "stars": 114
    },
    "shots": [
@@ -192693,8 +193505,8 @@
     "firstRelease": "2026-11-05T22:37:05Z",
     "full": "verdite-project/verdite1",
     "lang": "C++",
-    "pushed": "2026-12-19T21:20:52Z",
-    "size": 11571,
+    "pushed": "2026-12-19T22:20:14Z",
+    "size": 11803,
     "stars": 87
    },
    "shots": []
@@ -193002,10 +193814,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-12T07:48:15Z",
+    "date": "2026-12-19T22:06:35Z",
     "pre": false,
-    "tag": "v0.9.0",
-    "url": "https://github.com/VR-WakerHD/VR-WakerHD/releases/tag/v0.9.0"
+    "tag": "v1.0.0",
+    "url": "https://github.com/VR-WakerHD/VR-WakerHD/releases/tag/v1.0.0"
    },
    "repo": {
     "archived": false,
@@ -193014,8 +193826,8 @@
     "firstRelease": "2026-11-11T08:34:41Z",
     "full": "VR-WakerHD/VR-WakerHD",
     "lang": "C++",
-    "pushed": "2026-12-12T07:54:47Z",
-    "size": 28032,
+    "pushed": "2026-12-19T22:06:34Z",
+    "size": 29437,
     "stars": 15
    },
    "shots": [
@@ -193734,7 +194546,7 @@
     "lang": "Python",
     "pushed": "2026-12-18T22:49:38Z",
     "size": 77922,
-    "stars": 316
+    "stars": 317
    },
    "shots": [
     "https://raw.githubusercontent.com/vyanhursky/DefJamFFNY-recomp/HEAD/branding/fan/github/social-preview-1280x640.jpg",
@@ -194395,7 +195207,7 @@
     "full": "warshack4874/fmx64",
     "lang": "HTML",
     "pushed": "2026-12-19T20:55:56Z",
-    "size": 1350,
+    "size": 1351,
     "stars": 1
    },
    "shots": []
@@ -194914,8 +195726,8 @@
     "firstRelease": "2026-11-16T16:00:11Z",
     "full": "weile10000/xc2-ns2-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:37:40Z",
-    "size": 33335,
+    "pushed": "2026-12-19T23:52:17Z",
+    "size": 33859,
     "stars": 403
    },
    "shots": [
@@ -195446,7 +196258,7 @@
     "lang": "C",
     "pushed": "2026-11-17T20:51:05Z",
     "size": 16035,
-    "stars": 574
+    "stars": 575
    },
    "shots": []
   },
@@ -195644,7 +196456,7 @@
     "full": "wigwoo1/Mario-Party-4-PC-Download-Play-Edition",
     "lang": "C",
     "pushed": "2026-12-19T21:19:35Z",
-    "size": 24531,
+    "size": 24695,
     "stars": 2
    },
    "shots": []
@@ -195791,7 +196603,7 @@
     "lang": "C",
     "pushed": "2026-12-06T21:52:44Z",
     "size": 19610,
-    "stars": 122
+    "stars": 123
    },
    "shots": []
   },
@@ -196221,7 +197033,7 @@
     "full": "wize-logic/melee-wii",
     "lang": "C",
     "pushed": "2026-12-19T21:03:14Z",
-    "size": 180171,
+    "size": 180240,
     "stars": 14
    },
    "shots": []
@@ -197038,7 +197850,7 @@
     "full": "wootbeer/maddashrecomp",
     "lang": "C",
     "pushed": "2026-12-19T20:32:59Z",
-    "size": 1923,
+    "size": 2009,
     "stars": 8
    },
    "shots": []
@@ -197812,7 +198624,7 @@
     "lang": "C++",
     "pushed": "2026-12-05T01:23:36Z",
     "size": 2858,
-    "stars": 346
+    "stars": 348
    },
    "shots": [
     "https://github.com/XAndromedaXR.png?size=300"
@@ -198210,7 +199022,7 @@
     "lang": "C",
     "pushed": "2026-11-15T10:08:34Z",
     "size": 3417,
-    "stars": 195
+    "stars": 196
    },
    "shots": []
   },
@@ -198304,7 +199116,7 @@
     "lang": "C",
     "pushed": "2026-11-06T06:16:32Z",
     "size": 20744,
-    "stars": 715
+    "stars": 716
    },
    "shots": [
     "https://raw.githubusercontent.com/xenophobentx/takedawn/HEAD/docs/screenshots/takedawn-030-race-island-paradise-beach.jpg",
@@ -198381,7 +199193,7 @@
     "lang": "C++",
     "pushed": "2026-11-07T04:53:33Z",
     "size": 305002,
-    "stars": 38
+    "stars": 39
    },
    "shots": [
     "https://raw.githubusercontent.com/xenosworks/dusklight-xenon/HEAD/assets/aurora-powered.png"
@@ -198506,8 +199318,8 @@
     "firstRelease": "2026-11-14T18:51:30Z",
     "full": "xinthefreefallxai/ObeliskChamber",
     "lang": "C++",
-    "pushed": "2026-12-19T19:31:34Z",
-    "size": 17778,
+    "pushed": "2026-12-19T23:40:07Z",
+    "size": 17897,
     "stars": 227
    },
    "shots": []
@@ -198545,8 +199357,8 @@
     "firstRelease": "2026-11-11T02:15:10Z",
     "full": "XiONDiGiTaL/EmblemWeave",
     "lang": "C++",
-    "pushed": "2026-12-19T21:18:00Z",
-    "size": 186108,
+    "pushed": "2026-12-19T21:24:44Z",
+    "size": 186250,
     "stars": 214
    },
    "shots": [
@@ -199182,10 +199994,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T22:24:34Z",
+    "date": "2026-12-19T23:39:40Z",
     "pre": false,
-    "tag": "v0.4.0",
-    "url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.4.0"
+    "tag": "v0.4.1",
+    "url": "https://github.com/yanm1103/War_of_the_Monsters_recomp/releases/tag/v0.4.1"
    },
    "repo": {
     "archived": false,
@@ -199194,7 +200006,7 @@
     "firstRelease": "2026-10-29T17:06:18Z",
     "full": "yanm1103/War_of_the_Monsters_recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T22:06:14Z",
+    "pushed": "2026-12-19T23:39:14Z",
     "size": 715056,
     "stars": 41
    },
@@ -200567,9 +201379,9 @@
     "firstRelease": "2026-10-22T23:46:03Z",
     "full": "yozander2009-stack/Metroid-Dread-Recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T20:20:27Z",
-    "size": 14493,
-    "stars": 547
+    "pushed": "2026-12-19T22:47:18Z",
+    "size": 14532,
+    "stars": 548
    },
    "shots": [
     "https://raw.githubusercontent.com/yozander2009-stack/Metroid-Dread-Recomp/HEAD/docs/images/screenshots/shot1.jpg",
@@ -200861,10 +201673,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T01:08:46Z",
+    "date": "2026-12-19T21:24:28Z",
     "pre": false,
-    "tag": "v0.18.3",
-    "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.3"
+    "tag": "v0.19.0",
+    "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.19.0"
    },
    "repo": {
     "archived": false,
@@ -200873,8 +201685,8 @@
     "firstRelease": "2026-09-24T02:38:03Z",
     "full": "YuutaTsubasa/ChaotixRecompiled",
     "lang": "C++",
-    "pushed": "2026-12-19T20:29:39Z",
-    "size": 11621,
+    "pushed": "2026-12-19T21:24:22Z",
+    "size": 11610,
     "stars": 87
    },
    "shots": [
@@ -201189,7 +202001,7 @@
     "lang": "C",
     "pushed": "2026-11-03T07:14:15Z",
     "size": 16029,
-    "stars": 830
+    "stars": 831
    },
    "shots": []
   },
@@ -201389,8 +202201,8 @@
     "full": "ZallaxDev/emerald-3ds",
     "lang": "Python",
     "pushed": "2026-12-19T20:53:52Z",
-    "size": 45906,
-    "stars": 903
+    "size": 45908,
+    "stars": 905
    },
    "shots": [
     "https://i.postimg.cc/h42VQzvT/10-10-26-18-38-57-898.png",
@@ -202825,10 +203637,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-19T17:20:23Z",
+    "date": "2026-12-19T23:11:53Z",
     "pre": false,
-    "tag": "v0.8.2-beta",
-    "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.8.2-beta"
+    "tag": "v0.8.3-beta",
+    "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.8.3-beta"
    },
    "repo": {
     "archived": false,
@@ -202837,8 +203649,8 @@
     "firstRelease": "2026-12-03T23:26:27Z",
     "full": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
     "lang": "C",
-    "pushed": "2026-12-19T17:20:04Z",
-    "size": 25051,
+    "pushed": "2026-12-19T23:39:31Z",
+    "size": 25094,
     "stars": 79
    },
    "shots": [
@@ -203165,6 +203977,42 @@
    },
    "shots": []
   },
+  "zexyen/deimos": {
+   "assetOs": {
+    "Linux": true,
+    "Windows": true
+   },
+   "readme": {
+    "features": {
+     "aspect": "yes",
+     "res": "yes"
+    },
+    "os": {
+     "Windows": true
+    },
+    "targets": {},
+    "v": 4
+   },
+   "readmeLure": [],
+   "release": {
+    "date": "2026-12-19T08:00:08Z",
+    "pre": false,
+    "tag": "v0.3",
+    "url": "https://github.com/Zexyen/Deimos/releases/tag/v0.3"
+   },
+   "repo": {
+    "archived": false,
+    "created": "2026-12-18T17:26:30Z",
+    "desc": "Native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U, SLUS-20249)",
+    "firstRelease": "2026-12-19T00:28:36Z",
+    "full": "Zexyen/Deimos",
+    "lang": "C++",
+    "pushed": "2026-12-19T23:41:30Z",
+    "size": 5341,
+    "stars": 0
+   },
+   "shots": []
+  },
   "zexyen/hotel-luigi": {
    "assetOs": {
     "Linux": true,
@@ -203207,7 +204055,7 @@
     "firstRelease": "2026-11-13T06:27:33Z",
     "full": "Zexyen/Hotel-Luigi",
     "lang": "C",
-    "pushed": "2026-12-19T10:25:39Z",
+    "pushed": "2026-12-19T23:53:08Z",
     "size": 6461,
     "stars": 235
    },
@@ -203292,7 +204140,7 @@
     "lang": "C++",
     "pushed": "2026-12-19T06:37:07Z",
     "size": 4534,
-    "stars": 7
+    "stars": 8
    },
    "shots": [
     "https://raw.githubusercontent.com/Zexyen/Phobos/HEAD/docs/brand/patch/nest-program-phobos-patch-512.png",
@@ -203336,7 +204184,7 @@
     "firstRelease": "2026-11-29T10:27:22Z",
     "full": "Zexyen/storybook",
     "lang": "C",
-    "pushed": "2026-12-19T11:47:29Z",
+    "pushed": "2026-12-19T23:36:46Z",
     "size": 26125,
     "stars": 45
    },
@@ -203910,7 +204758,7 @@
     "lang": "C++",
     "pushed": "2026-12-16T22:33:50Z",
     "size": 17185,
-    "stars": 969
+    "stars": 968
    },
    "shots": [
     "https://github.com/user-attachments/assets/1779fdfd-bc3a-416d-8b6c-38874d8eae93"
@@ -204100,10 +204948,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T02:04:14Z",
+    "date": "2026-12-19T22:28:35Z",
     "pre": false,
-    "tag": "v1.1.8",
-    "url": "https://github.com/zonehammer/neverdead-recomp/releases/tag/v1.1.8"
+    "tag": "v1.2.1",
+    "url": "https://github.com/zonehammer/neverdead-recomp/releases/tag/v1.2.1"
    },
    "repo": {
     "archived": false,
@@ -204112,8 +204960,8 @@
     "firstRelease": "2026-12-14T01:33:19Z",
     "full": "zonehammer/neverdead-recomp",
     "lang": "C++",
-    "pushed": "2026-12-18T01:57:31Z",
-    "size": 2179,
+    "pushed": "2026-12-19T22:28:32Z",
+    "size": 2578,
     "stars": 3
    },
    "shots": []
@@ -204140,10 +204988,10 @@
    },
    "readmeLure": [],
    "release": {
-    "date": "2026-12-18T02:36:37Z",
+    "date": "2026-12-19T22:28:41Z",
     "pre": false,
-    "tag": "v1.0.8",
-    "url": "https://github.com/zonehammer/Splatterhouse-recomp/releases/tag/v1.0.8"
+    "tag": "v1.1.1",
+    "url": "https://github.com/zonehammer/Splatterhouse-recomp/releases/tag/v1.1.1"
    },
    "repo": {
     "archived": false,
@@ -204152,8 +205000,8 @@
     "firstRelease": "2026-12-11T18:42:57Z",
     "full": "zonehammer/Splatterhouse-recomp",
     "lang": "C++",
-    "pushed": "2026-12-19T21:17:10Z",
-    "size": 2806,
+    "pushed": "2026-12-19T22:28:38Z",
+    "size": 2941,
     "stars": 6
    },
    "shots": []
@@ -204667,7 +205515,7 @@
     "lang": "Python",
     "pushed": "2026-10-08T16:39:36Z",
     "size": 1517,
-    "stars": 110
+    "stars": 111
    },
    "shots": []
   },
