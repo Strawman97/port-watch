@@ -1,7 +1,7 @@
 {
   "format": "port-watch-overrides",
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "projects": {
     "0c0de/splatterhouse-decomp": {
       "_game": "Splatterhouse (2010)",
@@ -13,6 +13,7 @@
       "pcRelease": "Never released on PC"
     },
     "760hdz-creator/project-nexus": {
+      "_game": "Super Smash Bros. Brawl",
       "games": [],
       "note": "Also runs the Project+ and REX mods of Brawl."
     },
@@ -1764,6 +1765,10 @@
       "_game": "Asphalt 5 HD",
       "title": "Asphalt 5"
     },
+    "mrbaldymod/project-golden-lion": {
+      "_game": "Medal of Honor: Frontline",
+      "platform": "Xbox (original)"
+    },
     "mstan/fireredleafgreenrecomp": {
       "_game": "Pokémon FireRed and LeafGreen",
       "title": "Pokémon FireRed Version",
@@ -2443,6 +2448,9 @@
     "rcostanza/resogun-recomp": {
       "_game": "Resogun",
       "cover": "https://cdn2.steamgriddb.com/thumb/caa1450e9e14a9f396b238fec035ef09.jpg"
+    },
+    "rdaoficial/ultimateninja5recomp": {
+      "title": "Naruto Shippuden: Ultimate Ninja 5"
     },
     "recoi1/re-dex": {
       "title": "Pokémon X",
@@ -5314,6 +5322,13 @@
       "pcRelease": "Never released on PC",
       "description": "Saints Row (Xbox 360, 2006) as a native PC port, by static recompilation with ReXGlue. Bring your own disc: the launcher builds it. No game data included. Made with the help of AI."
     },
+    "dodoflump/k2xpc": {
+      "link": "https://github.com/dodoflump/K2XPC",
+      "title": "Killzone 2",
+      "platform": "PS3",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC"
+    },
     "donovanmontoya/pokemon-xd-decomp": {
       "link": "https://github.com/DonovanMontoya/pokemon-xd-decomp",
       "title": "Pokémon XD: Gale of Darkness",
@@ -5414,6 +5429,14 @@
       "type": "Recompilation",
       "pcRelease": "Never released on PC",
       "description": "Cosmic Recomp: experimental native Windows port of Ben 10 Cosmic Destruction using ReXGlue. Bring your own supported Xbox 360 copy."
+    },
+    "ezdahmad/fifastreet_2": {
+      "link": "https://github.com/ezdahmad/FifaStreet_2",
+      "title": "FIFA Street 2",
+      "platform": "Xbox (original)",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC",
+      "description": "FIFA Street 2 Remade for Windows x64. A continuation of the PC port by otavix010 with 4x text, 120 FPS interpolation and mod support. Requires your own USA Xbox copy."
     },
     "feanor-noldorin/ico-recomp": {
       "link": "https://github.com/feanor-noldorin/ico-recomp",
