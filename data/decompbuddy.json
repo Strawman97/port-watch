@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:43:48+00:00",
+ "generated": "2026-12-22T19:45:21+00:00",
  "projects": [
   {
    "ai": false,
@@ -1380,6 +1380,21 @@
   },
   {
    "ai": false,
+   "at": "2026-12-22",
+   "d": "Unofficial Nintendo Switch port of The Amazing Spider-Man (Xbox 360), made by static recompilation (ReXGlue) with the reNut deko3d renderer. Bring your own copy of the game: no game files are included.",
+   "g": "The Amazing Spider-Man",
+   "id": "db:daitama/re_tasm-nx",
+   "k": "daitama/re_tasm-nx",
+   "lc": "2026-12-22T10:35:51Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "re_tasm-nx",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-18",
    "d": "Native Windows port of the PlayStation game American Pool - bring your own disc. No game files included.",
    "g": "American Pool",
@@ -1897,7 +1912,7 @@
    ],
    "pr": "ACFA-Recomp",
    "pre": false,
-   "rel": "v0.1.7",
+   "rel": "v0.1.8",
    "t": "Recompilation"
   },
   {
@@ -4117,7 +4132,7 @@
    ],
    "pr": "bloodborne-pc-vulkan",
    "pre": false,
-   "rel": "v1.3.5",
+   "rel": "v1.3.6",
    "t": "Decompilation"
   },
   {
@@ -4235,7 +4250,7 @@
    ],
    "pr": "BlueStingerRecomp",
    "pre": true,
-   "rel": "v0.9.7-14",
+   "rel": "v0.9.7-15",
    "t": "Recompilation"
   },
   {
@@ -4338,6 +4353,24 @@
    "pr": "BodyHarvestRecomp",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-22",
+   "d": "An unofficial native PC recompilation of Bodycount for Windows and Linux",
+   "g": "Bodycount",
+   "id": "db:linkssy2/bodycount-more-bodies-edition",
+   "k": "linkssy2/bodycount-more-bodies-edition",
+   "lc": "2026-12-22T13:54:51Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "Bodycount-More-Bodies-Edition",
+   "pre": false,
+   "rel": "v0.1",
    "t": "Recompilation"
   },
   {
@@ -5257,7 +5290,7 @@
    ],
    "pr": "FriendsOfDuty",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.2",
    "t": "Recompilation"
   },
   {
@@ -8029,6 +8062,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-22",
+   "d": "A native reimplementation of Custom Robo Arena (Nintendo DS, 2006) in Rust. Runs the whole game on PC, no emulator, from your own ROM.",
+   "g": "Custom Robo Arena",
+   "id": "db:glaeruina/hadron-releases",
+   "k": "glaeruina/hadron-releases",
+   "lc": "2026-12-22T11:10:29Z",
+   "p": "DS",
+   "po": [
+    "Windows"
+   ],
+   "pr": "hadron-releases",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Reimplementation"
+  },
+  {
    "ai": false,
    "at": "2026-11-09",
    "d": "Cybattler Native Recomp brings Jaleco's 1993 arcade mecha shoot-'em-up to Windows, Linux, and Steam Deck. The project focuses on native execution, arcade-accurate gameplay, graphics and audio preservation, controller support, save states, and modern display enhancements without conventional full-system emulation.",
@@ -9914,7 +9964,7 @@
    ],
    "pr": "digimon-world-launcher",
    "pre": false,
-   "rel": "launcher-50952395243",
+   "rel": "launcher-51066125682",
    "t": "Recompilation"
   },
   {
@@ -10467,7 +10517,7 @@
    ],
    "pr": "emotionalsense-metro",
    "pre": true,
-   "rel": "v0.1.0-rc4",
+   "rel": "v0.1.0-rc5",
    "t": "Recompilation"
   },
   {
@@ -10645,7 +10695,7 @@
    ],
    "pr": "Donkey-Kong-NES-PC-Port-by-edremix",
    "pre": false,
-   "rel": "v1.0.0",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -13877,7 +13927,7 @@
    ],
    "pr": "PicaPauRecomp",
    "pre": false,
-   "rel": "v1.1.6",
+   "rel": "v1.1.7",
    "t": "Recompilation"
   },
   {
@@ -14027,7 +14077,7 @@
    ],
    "pr": "fight-night-champion-venom",
    "pre": true,
-   "rel": "v0.1.23",
+   "rel": "v0.1.24",
    "t": "Recompilation"
   },
   {
@@ -18444,7 +18494,7 @@
    ],
    "pr": "GunValkyrie-Recompilation",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.1.1",
    "t": "Recompilation"
   },
   {
@@ -20486,7 +20536,7 @@
    ],
    "pr": "IllbleedRecomp",
    "pre": true,
-   "rel": "v0.14.5",
+   "rel": "v0.14.6",
    "t": "Recompilation"
   },
   {
@@ -21029,7 +21079,7 @@
    ],
    "pr": "ArcadeStage5-native",
    "pre": false,
-   "rel": "v0.3.8.2",
+   "rel": "v0.3.8.3",
    "t": "Recompilation"
   },
   {
@@ -21812,7 +21862,7 @@
    ],
    "pr": "ReJet",
    "pre": true,
-   "rel": "v0.9.0",
+   "rel": "v0.10.0",
    "t": "Recompilation"
   },
   {
@@ -27485,7 +27535,7 @@
    ],
    "pr": "mario-tennis-fever-recomp",
    "pre": false,
-   "rel": "v0.4.1",
+   "rel": "v0.4.2",
    "t": "Recompilation"
   },
   {
@@ -33517,7 +33567,7 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
+   "ai": true,
    "at": "2026-12-09",
    "d": "A recompilation toolchain for the Wii game \"One Piece Unlimited Adventure\".",
    "g": "One Piece Unlimited Adventure",
@@ -33532,7 +33582,7 @@
    ],
    "pr": "opua-recomp",
    "pre": true,
-   "rel": "v1.1.0",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -33574,7 +33624,7 @@
    ],
    "pr": "opuc1-recomp",
    "pre": false,
-   "rel": "v1.1.1",
+   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -38430,7 +38480,7 @@
    ],
    "pr": "ratchet-gladiator-native",
    "pre": false,
-   "rel": "v2026.12.16.3",
+   "rel": "v2026.12.22",
    "t": "Recompilation"
   },
   {
@@ -40686,6 +40736,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-22",
+   "d": "Seaman (Dreamcast) as a native Windows program: the game's SH-4 code recompiled to C, with working microphone and speech recognition. Bring your own disc.",
+   "g": "Seaman",
+   "id": "db:kingzmanh/seaman-dreamcast-pc-native",
+   "k": "kingzmanh/seaman-dreamcast-pc-native",
+   "lc": "2026-12-22T14:02:36Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "seaman-dreamcast-pc-native",
+   "pre": false,
+   "rel": "v1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-20",
    "d": "Second Sight Recompiled is an unofficial fan-made native PC port of the 2004 GameCube classic, developed by ThyHeroOfTime. Featuring modern PC enhancements, widescreen support, customizable controls, improved graphics, and a custom launcher. Players must provide their own legally dumped copy of Second Sight. No game files included.",
    "g": "Second Sight",
@@ -41265,7 +41332,7 @@
    ],
    "pr": "ShadowOfTheColossusPC",
    "pre": false,
-   "rel": "v1.2.42",
+   "rel": "v1.2.43",
    "t": "Recompilation"
   },
   {
@@ -43702,6 +43769,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-22",
+   "d": "Playable Windows x64 static recompilation prototype of Sonic Boom: Rise of Lyric (Wii U), based on ZeldaWWHDRecomp.",
+   "g": "Sonic Boom: Rise of Lyric",
+   "id": "db:kaito-shirakumo/project-boom-boom-boom-recompiled",
+   "k": "kaito-shirakumo/project-boom-boom-boom-recompiled",
+   "lc": "2026-12-22T13:01:12Z",
+   "p": "Wii U",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Project-Boom-Boom-Boom-Recompiled",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-12-03",
    "d": "Decompilation of Sonic Gems Collection's Sonic CD port, and a custom executable to run it with.",
@@ -44824,7 +44908,7 @@
    ],
    "pr": "Kalamar",
    "pre": false,
-   "rel": "v0.5.0",
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -45690,7 +45774,7 @@
    ],
    "pr": "lethal-alliance-pc-port",
    "pre": false,
-   "rel": "v0.4.6",
+   "rel": "v0.4.7",
    "t": "Recompilation"
   },
   {
@@ -45789,6 +45873,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-22",
+   "d": "Unofficial native Windows port of Star Wars: The Force Unleashed (PSP), by static recompilation. No game files included - bring your own copy.",
+   "g": "Star Wars: The Force Unleashed",
+   "id": "db:philippberk3l-ops/force-unleashed-psp-pc-port",
+   "k": "philippberk3l-ops/force-unleashed-psp-pc-port",
+   "lc": "2026-12-22T13:44:19Z",
+   "p": "PSP",
+   "po": [
+    "Windows"
+   ],
+   "pr": "force-unleashed-psp-pc-port",
+   "pre": false,
+   "rel": "v0.2.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-15",
    "d": "Unofficial native Windows port of Star Wars: The Force Unleashed II (Wii), by static recompilation. No game files included - bring your own copy.",
    "g": "Star Wars: The Force Unleashed II",
@@ -45839,6 +45940,21 @@
    "pr": "StarCraft64-recomp",
    "pre": false,
    "rel": "v0.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-22",
+   "d": "Unofficial Nintendo 3DS port of StarCraft 64 (static recompilation, touch controls, two-screen layout). Needs your own ROM.",
+   "g": "StarCraft 64",
+   "id": "db:tamamo-no-bae/starcraft64-3ds",
+   "k": "tamamo-no-bae/starcraft64-3ds",
+   "lc": "2026-12-22T13:54:43Z",
+   "p": "N64",
+   "po": [],
+   "pr": "StarCraft64-3DS",
+   "pre": false,
+   "rel": "v2026-12-22",
    "t": "Recompilation"
   },
   {
@@ -47714,7 +47830,7 @@
    ],
    "pr": "BattleShip-remix",
    "pre": false,
-   "rel": "v2.0.1-port.16",
+   "rel": "v2.0.1-port.17",
    "t": "Recompilation"
   },
   {
@@ -50179,7 +50295,7 @@
    ],
    "pr": "tokyo-xtreme-racer-3",
    "pre": false,
-   "rel": "v0.1.17",
+   "rel": "v0.1.18",
    "t": "Recompilation"
   },
   {
@@ -51144,7 +51260,7 @@
    ],
    "pr": "ToyCommander_DC_NativePort",
    "pre": true,
-   "rel": "v0.1.4-preview",
+   "rel": "v0.1.5-preview",
    "t": "Decompilation"
   },
   {
@@ -52320,6 +52436,26 @@
    "pr": "vagrant-story-reimagined",
    "pre": false,
    "rel": "v1.0.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-16",
+   "d": "The project took its downloads down. It comes back the moment a new one is posted.",
+   "g": "Vagrant Story",
+   "id": "db:rakuensoftware/vagrant",
+   "k": "rakuensoftware/vagrant",
+   "lc": "2026-12-05T15:36:24Z",
+   "p": "PS1",
+   "po": [
+    "macOS",
+    "Android",
+    "Linux",
+    "Windows"
+   ],
+   "pr": "vagrant",
+   "pre": true,
+   "rel": "v0.1.0-preview.main.47536638403",
    "t": "Recompilation"
   },
   {
