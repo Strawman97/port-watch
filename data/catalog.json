@@ -19,7 +19,7 @@
   "xess": "XeSS"
  },
  "format": "port-watch-catalog",
- "generated": "2026-12-25T10:37:31Z",
+ "generated": "2026-12-25T11:30:44Z",
  "projects": [
   {
    "archived": false,
@@ -750,6 +750,65 @@
    "art": [],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/007%20-%20Nightfire%20%28USA%29.png",
    "coverThumb": "",
+   "desc": "Native PC port of 007: Nightfire (PS2), rebuilt from the game's own executables. No game data included: bring your own copy.",
+   "features": [
+    "aa",
+    "aspect",
+    "hfr",
+    "kbm",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2026-10-17",
+   "games": [],
+   "genres": [],
+   "hack": "",
+   "k": "jeffsteelflex/nightfire-port",
+   "link": "https://github.com/Jeffsteelflex/nightfire-port",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [
+    "online"
+   ],
+   "platform": "PS2",
+   "playable": true,
+   "pushed": "2026-11-01T19:21:07Z",
+   "release": {
+    "date": "2026-10-15T23:03:05Z",
+    "pre": false,
+    "tag": "v0.5",
+    "url": "https://github.com/Jeffsteelflex/nightfire-port/releases/tag/v0.5"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/29ec03bb2d04702c0e22fba276bf9a3e.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/8f5f383cc40b32666bf48521713980f4.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/a4cd9bc071c923daab48132b0bb2e4f3.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/2ec0274c1774841e6820ad9339b81dbf.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/a05a3133b802fc0104486af4119963c4.png"
+   },
+   "shots": {
+    "original": [],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 17,
+   "title": "007: Nightfire (007: Nightfire native PC port)",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/007%20-%20Nightfire%20%28USA%29.png",
+   "coverThumb": "",
    "desc": "007 Remastered: 007: NightFire and 007: Agent Under Fire running natively on PC, with Vulkan, ray tracing, co-op and LAN play",
    "features": [
     "aa",
@@ -818,65 +877,6 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/007%20-%20Nightfire%20%28USA%29.png",
-   "coverThumb": "",
-   "desc": "Native PC port of 007: Nightfire (PS2), rebuilt from the game's own executables. No game data included: bring your own copy.",
-   "features": [
-    "aa",
-    "aspect",
-    "hfr",
-    "kbm",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2026-10-17",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "jeffsteelflex/nightfire-port",
-   "link": "https://github.com/Jeffsteelflex/nightfire-port",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [
-    "online"
-   ],
-   "platform": "PS2",
-   "playable": true,
-   "pushed": "2026-11-01T19:21:07Z",
-   "release": {
-    "date": "2026-10-15T23:03:05Z",
-    "pre": false,
-    "tag": "v0.5",
-    "url": "https://github.com/Jeffsteelflex/nightfire-port/releases/tag/v0.5"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "macOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/29ec03bb2d04702c0e22fba276bf9a3e.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/8f5f383cc40b32666bf48521713980f4.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/a4cd9bc071c923daab48132b0bb2e4f3.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/2ec0274c1774841e6820ad9339b81dbf.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/a05a3133b802fc0104486af4119963c4.png"
-   },
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 17,
-   "title": "007: Nightfire (Nightfire — native PC port)",
-   "type": "Decompilation"
-  },
-  {
-   "archived": false,
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/tg2dkrklwzajtqkzlkr4.jpg"
    ],
@@ -911,10 +911,10 @@
    "playable": true,
    "pushed": "2026-12-25T10:27:48Z",
    "release": {
-    "date": "2026-12-23T22:13:37Z",
+    "date": "2026-12-25T10:46:45Z",
     "pre": false,
-    "tag": "v0.5.0",
-    "url": "https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.5.0"
+    "tag": "v0.6.0",
+    "url": "https://github.com/thegh0sts/007-QOS-X360-PORT/releases/tag/v0.6.0"
    },
    "risk": null,
    "runsOn": [
@@ -3186,6 +3186,61 @@
   },
   {
    "archived": false,
+   "art": [],
+   "cover": "https://cdn2.steamgriddb.com/grid/fe239dc20857d3b957d45116c7dd486b.jpg",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/fe239dc20857d3b957d45116c7dd486b.jpg",
+   "desc": "AC1Recomp for Windows and Linux with Unity presentation, Vulkan and OpenGL rendering, and offline setup from your own Armored Core, Project Phantasma and Master of Arena discs.",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "online",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2026-12-22",
+   "games": [],
+   "genres": [],
+   "hack": "",
+   "k": "neonlightning/ac1recomp-unity",
+   "link": "https://github.com/NeonLightning/AC1Recomp-Unity",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [
+    "fg"
+   ],
+   "platform": "PS1",
+   "playable": true,
+   "pushed": "2026-12-25T01:55:37Z",
+   "release": {
+    "date": "2026-12-25T01:55:39Z",
+    "pre": false,
+    "tag": "0.4.0",
+    "url": "https://github.com/NeonLightning/AC1Recomp-Unity/releases/tag/0.4.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [],
+   "sgdb": {},
+   "shots": {
+    "original": [],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 1,
+   "title": "AC1",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/n000fvp1juukrfmooysv.jpg"
    ],
@@ -4013,73 +4068,6 @@
    "source": "Port Watch",
    "stars": 16,
    "title": "Ace Combat 3: Electrosphere (Japan)",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/sc5xk1.jpg"
-   ],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ace%20Combat%205%20-%20The%20Unsung%20War%20%28USA%29%20%28En%2CJa%29.png",
-   "coverThumb": "",
-   "desc": "Unofficial native Android (arm64-v8a) port of Ace Combat 5: The Unsung War using ARM64 JIT, Vulkan 1.3, and SDL3 with touch controls.",
-   "features": [
-    "aspect",
-    "hfr",
-    "mods"
-   ],
-   "firstSeen": "2026-12-21T15:13:24Z",
-   "games": [],
-   "genres": [
-    "Simulation",
-    "War"
-   ],
-   "hack": "",
-   "k": "chunmargin/ac5-androidport_based-onace-combat-5-static-recompilation",
-   "link": "https://github.com/ChunMargin/ac5recomp-android",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "PS2",
-   "playable": true,
-   "pushed": "2026-12-25T08:06:39Z",
-   "release": {
-    "date": "2026-12-20T06:02:44Z",
-    "pre": true,
-    "tag": "v0.2.0-alpha",
-    "url": "https://github.com/ChunMargin/ac5recomp-android/releases/tag/v0.2.0-alpha"
-   },
-   "risk": null,
-   "runsOn": [
-    "Android"
-   ],
-   "runsOnFrom": "release",
-   "series": [
-    "Ace Combat"
-   ],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/3ca8453a4c1fcc2e7c3e1d8697b1d7c6.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/67cbb0c3de522033f7d8ee8edf447d2b.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/68e249c3723fb43d54724dbf2018af91.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/e4c4e24edd254bb81fc6e3fe7a1a5dd4.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/ea349b0516c2838765b9e74d5fc763eb.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5xk1.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5xjx.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5xk2.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5xjy.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5xjz.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc7ike.jpg"
-    ],
-    "port": []
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 5,
-   "title": "Ace Combat 5: The Unsung War",
    "type": "Recompilation"
   },
   {
@@ -5136,8 +5124,8 @@
    },
    "risk": null,
    "runsOn": [
-    "Linux",
     "Windows",
+    "Linux",
     "macOS",
     "Steam Deck"
    ],
@@ -5166,7 +5154,7 @@
      "https://raw.githubusercontent.com/DavLink/egg-island/HEAD/assets/wordmark.png"
     ]
    },
-   "source": "Awesome Decomp Games",
+   "source": "Decomp Buddy",
    "stars": 0,
    "title": "Adventure Island II",
    "type": "Recompilation"
@@ -5413,7 +5401,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T10:15:20Z",
+   "pushed": "2026-12-25T10:43:38Z",
    "release": {
     "date": "2026-12-10T10:38:12Z",
     "pre": false,
@@ -5760,7 +5748,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-24T12:45:27Z",
+   "pushed": "2026-12-25T11:12:20Z",
    "release": {
     "date": "2026-12-24T12:45:33Z",
     "pre": false,
@@ -9193,6 +9181,84 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20%28USA%29.png",
    "coverThumb": "",
+   "desc": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "before",
+   "games": [],
+   "genres": [
+    "Fantasy",
+    "Sandbox",
+    "Simulation"
+   ],
+   "hack": "",
+   "k": "flyngmt/nookery",
+   "link": "https://github.com/flyngmt/Nookery",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "GameCube",
+   "playable": true,
+   "pushed": "2026-11-08T19:47:02Z",
+   "release": {
+    "date": "2026-11-02T19:31:17Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/flyngmt/Nookery/releases/tag/v1.0.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Android",
+    "Linux",
+    "Windows",
+    "iOS",
+    "macOS",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Animal Crossing"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/d9e16849e6c8440f27574666b9e9735a.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/8a061f5bc5b5bf7596bfc81024ddf032.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/162c8a1cc0a8f18f8120a829f749e37f.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/968b15768f3d19770471e9436d97913c.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/d3ab9b41f98222ad7b5ff8a822172796.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/kh1d0asirrpszulxodag.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bwhzcusldk2z5mbmn5kh.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/d63d56jchpcrcqaf60pn.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/oxubrjpt5bzzm44ratlp.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/r1zsdyp097c8wjakvhhq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/smcboybvcjijlenojl79.jpg"
+    ],
+    "port": [
+     "https://raw.githubusercontent.com/flyngmt/Nookery/HEAD/assets/aurora-powered.png"
+    ]
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 1649,
+   "title": "Animal Crossing (ACGC-PC-Port)",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar21yl.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20%28USA%29.png",
+   "coverThumb": "",
    "desc": "Animal Crossing PC Port - Deluxe Edition",
    "features": [
     "aa",
@@ -9798,7 +9864,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 544,
+   "stars": 543,
    "title": "Animal Crossing: New Horizons (ACNHRecomp)",
    "type": "Recompilation"
   },
@@ -10077,84 +10143,6 @@
    "stars": 7,
    "title": "Animal Crossing: New Leaf",
    "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/ar21yl.jpg"
-   ],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20%28USA%29.png",
-   "coverThumb": "",
-   "desc": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "before",
-   "games": [],
-   "genres": [
-    "Fantasy",
-    "Sandbox",
-    "Simulation"
-   ],
-   "hack": "",
-   "k": "flyngmt/nookery",
-   "link": "https://github.com/flyngmt/Nookery",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "GameCube",
-   "playable": true,
-   "pushed": "2026-11-08T19:47:02Z",
-   "release": {
-    "date": "2026-11-02T19:31:17Z",
-    "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/flyngmt/Nookery/releases/tag/v1.0.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Android",
-    "Linux",
-    "Windows",
-    "iOS",
-    "macOS",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [
-    "Animal Crossing"
-   ],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/d9e16849e6c8440f27574666b9e9735a.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/8a061f5bc5b5bf7596bfc81024ddf032.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/162c8a1cc0a8f18f8120a829f749e37f.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/968b15768f3d19770471e9436d97913c.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/d3ab9b41f98222ad7b5ff8a822172796.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/kh1d0asirrpszulxodag.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bwhzcusldk2z5mbmn5kh.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/d63d56jchpcrcqaf60pn.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/oxubrjpt5bzzm44ratlp.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/r1zsdyp097c8wjakvhhq.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/smcboybvcjijlenojl79.jpg"
-    ],
-    "port": [
-     "https://raw.githubusercontent.com/flyngmt/Nookery/HEAD/assets/aurora-powered.png"
-    ]
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 1649,
-   "title": "Animal Crossing (Nookery)",
-   "type": "Decompilation"
   },
   {
    "archived": false,
@@ -12191,115 +12179,6 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Armored%20Core%20%28USA%29.png",
    "coverThumb": "",
-   "desc": "AC1Recomp for Windows and Linux with Unity presentation, Vulkan and OpenGL rendering, and offline setup from your own Armored Core, Project Phantasma and Master of Arena discs.",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "online",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2026-12-22",
-   "games": [
-    {
-     "art": [
-      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3sn9.jpg",
-      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3sng.jpg"
-     ],
-     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Armored%20Core%20-%20Project%20Phantasma%20%28USA%29.png",
-     "platform": "PS1",
-     "sgdb": {
-      "capsule": "https://cdn2.steamgriddb.com/grid/1358e4831cf1f088a7f700f43ad446a1.png",
-      "hero": "https://cdn2.steamgriddb.com/hero/2287c6b8641dd2d21ab050eb9ff795f3.png",
-      "icon": "https://cdn2.steamgriddb.com/icon/c6cda87d296c9c18c95d11036186f965.ico",
-      "logo": "https://cdn2.steamgriddb.com/logo/b7c386cf600f4649ccbaf2136bf37a97.png",
-      "wide": "https://cdn2.steamgriddb.com/grid/fc02691e2296d835495bbc81eff1f864.png"
-     },
-     "title": "Armored Core: Project Phantasma"
-    },
-    {
-     "art": [
-      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3u28.jpg",
-      "https://images.igdb.com/igdb/image/upload/t_1080p/ar3u27.jpg"
-     ],
-     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Armored%20Core%20-%20Master%20of%20Arena%20%28USA%29%20%28Disc%201%29.png",
-     "platform": "PS1",
-     "sgdb": {
-      "capsule": "https://cdn2.steamgriddb.com/grid/ad427b2cdc4fa9d272eb09348a9fbc92.png",
-      "hero": "https://cdn2.steamgriddb.com/hero/1d02e76acf9122a892c8143cd6cb6222.png",
-      "icon": "https://cdn2.steamgriddb.com/icon/dd4da5c7a142b0bd99706d4f2aea61c9.png",
-      "logo": "https://cdn2.steamgriddb.com/logo/a821b3a852b477381128d21203b26af4.png",
-      "wide": "https://cdn2.steamgriddb.com/grid/a60e1e1f6684d5cb9efcb8a6131f8b74.png"
-     },
-     "title": "Armored Core: Master of Arena"
-    }
-   ],
-   "genres": [
-    "Sci-fi",
-    "Shooter",
-    "Simulation",
-    "Third-person shooter",
-    "War"
-   ],
-   "hack": "",
-   "k": "neonlightning/ac1recomp-unity",
-   "link": "https://github.com/NeonLightning/AC1Recomp-Unity",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [
-    "fg"
-   ],
-   "platform": "PS1",
-   "playable": true,
-   "pushed": "2026-12-25T01:55:37Z",
-   "release": {
-    "date": "2026-12-25T01:55:39Z",
-    "pre": false,
-    "tag": "0.4.0",
-    "url": "https://github.com/NeonLightning/AC1Recomp-Unity/releases/tag/0.4.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [
-    "Armored Core"
-   ],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/fe239dc20857d3b957d45116c7dd486b.jpg",
-    "hero": "https://cdn2.steamgriddb.com/hero/dd04b0cb9dc44609df0f78c4960e9589.jpg",
-    "icon": "https://cdn2.steamgriddb.com/icon/be5abab81bae109e1a01ea0ac2f6dde7.ico",
-    "logo": "https://cdn2.steamgriddb.com/logo/c1cadf0138628a70b453a072b4d1b72a.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/c28e8987a81ec788af864eb59350036e.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc66s3.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc66s4.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc66s5.jpg"
-    ],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 1,
-   "title": "Armored Core",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/ar3rz3.jpg",
-    "https://images.igdb.com/igdb/image/upload/t_1080p/ar3rz6.jpg"
-   ],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Armored%20Core%20%28USA%29.png",
-   "coverThumb": "",
    "desc": "A fan made port or recomp of armored core  for the psx or ps1 provide your own rom or iso.",
    "features": [],
    "firstSeen": "before",
@@ -12511,23 +12390,7 @@
     "res"
    ],
    "firstSeen": "2026-12-19",
-   "games": [
-    {
-     "art": [
-      "https://images.igdb.com/igdb/image/upload/t_1080p/sc7ig6.jpg"
-     ],
-     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Silent%20Line%20-%20Armored%20Core%20%28USA%29.png",
-     "platform": "PS2",
-     "sgdb": {
-      "capsule": "https://cdn2.steamgriddb.com/grid/57276bc0f85217d57aac66c76c540ecf.png",
-      "hero": "https://cdn2.steamgriddb.com/hero/ca91873a9667a6bd98115829f350b5a4.png",
-      "icon": "https://cdn2.steamgriddb.com/icon/5216918203d50dcfccc84a970b3743f0.png",
-      "logo": "https://cdn2.steamgriddb.com/logo/d1e47c37fa163e1f2032551e1d67063f.png",
-      "wide": "https://cdn2.steamgriddb.com/grid/8ea61efcc7e117eea2502a035fcd7a19.png"
-     },
-     "title": "Silent Line: Armored Core"
-    }
-   ],
+   "games": [],
    "genres": [
     "Mecha",
     "Sci-fi",
@@ -12575,7 +12438,7 @@
     ],
     "port": []
    },
-   "source": "Decomp Buddy",
+   "source": "Awesome Decomp Games",
    "stars": 5,
    "title": "Armored Core 3",
    "type": "Recompilation"
@@ -12725,7 +12588,7 @@
     ],
     "port": []
    },
-   "source": "Awesome Decomp Games",
+   "source": "Decomp Buddy",
    "stars": 20,
    "title": "Armored Core: For Answer",
    "type": "Recompilation"
@@ -13256,6 +13119,50 @@
   },
   {
    "archived": false,
+   "art": [],
+   "cover": "",
+   "coverThumb": "",
+   "desc": "Early WIP Recompilation of Armored Core V & Verdict Day. Based on PS3Recomp",
+   "features": [],
+   "firstSeen": "2026-12-23",
+   "games": [],
+   "genres": [],
+   "hack": "",
+   "k": "zexyen/venide",
+   "link": "https://github.com/Zexyen/venide",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "PS3",
+   "playable": true,
+   "pushed": "2026-12-24T23:04:14Z",
+   "release": {
+    "date": "2026-12-24T00:08:21Z",
+    "pre": true,
+    "tag": "v0.2-beta1",
+    "url": "https://github.com/Zexyen/venide/releases/tag/v0.2-beta1"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [],
+   "sgdb": {},
+   "shots": {
+    "original": [],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 3,
+   "title": "Armored Core V and Verdict Day",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/mvmdqztphljg7w0u3zso.jpg"
    ],
@@ -13326,51 +13233,7 @@
    },
    "source": "Awesome Decomp Games",
    "stars": 20,
-   "title": "Armored Core V",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Early WIP Recompilation of Armored Core V & Verdict Day. Based on PS3Recomp",
-   "features": [],
-   "firstSeen": "2026-12-23",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "zexyen/venide",
-   "link": "https://github.com/Zexyen/venide",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "PS3",
-   "playable": true,
-   "pushed": "2026-12-24T23:04:14Z",
-   "release": {
-    "date": "2026-12-24T00:08:21Z",
-    "pre": true,
-    "tag": "v0.2-beta1",
-    "url": "https://github.com/Zexyen/venide/releases/tag/v0.2-beta1"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 3,
-   "title": "Armored Core V and Verdict Day",
+   "title": "Armored Core V (OveredV)",
    "type": "Recompilation"
   },
   {
@@ -15824,76 +15687,6 @@
    ],
    "cover": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/c4c02d22655d5d3c383df7f2422409f1.jpg",
-   "desc": "Asura's Wrath PS3 static recompilation",
-   "features": [
-    "aa",
-    "dlc",
-    "hfr",
-    "kbm",
-    "res"
-   ],
-   "firstSeen": "2026-11-23",
-   "games": [],
-   "genres": [
-    "Beat 'em up"
-   ],
-   "hack": "",
-   "k": "redgrave961/vajra",
-   "link": "https://github.com/Redgrave961/Vajra",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "PS3",
-   "playable": true,
-   "pushed": "2026-12-24T03:20:09Z",
-   "release": {
-    "date": "2026-12-03T17:37:42Z",
-    "pre": false,
-    "tag": "v1.0.7",
-    "url": "https://github.com/Redgrave961/Vajra/releases/tag/v1.0.7"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [
-    "Street Fighter"
-   ],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/c7d221904d33bef269cad82b3a085cf4.jpg",
-    "icon": "https://cdn2.steamgriddb.com/icon/dccb1c3a558c50d389c24d69a9856730.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/bc2ba6bff2342259d8fb150b02dc1565.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/fbad658c2c600c26ce638f6bc9b0ccb0.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dxv09qahu9nhpxuurdyn.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tjk7l49fauuvgxmtzfxt.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dotgldvkxqeedjhqktw4.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sgikynk35b9n0hybp7lh.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/p1z4giuplpzvskwz9i8b.jpg"
-    ],
-    "port": []
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 85,
-   "title": "Asura's Wrath",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/huejmakobcxluzjvbjjq.jpg",
-    "https://images.igdb.com/igdb/image/upload/t_1080p/o6qn5zmwxlhnt9dxyddy.jpg"
-   ],
-   "cover": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
-   "coverThumb": "https://cdn2.steamgriddb.com/thumb/c4c02d22655d5d3c383df7f2422409f1.jpg",
    "desc": "A native Nintendo Switch port of the Xbox 360 version of Asura's Wrath (2012)",
    "features": [
     "aa",
@@ -15951,6 +15744,76 @@
    "source": "Awesome Decomp Games",
    "stars": 31,
    "title": "Asura's Wrath (asura-nx)",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/huejmakobcxluzjvbjjq.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/o6qn5zmwxlhnt9dxyddy.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/c4c02d22655d5d3c383df7f2422409f1.jpg",
+   "desc": "Asura's Wrath PS3 static recompilation",
+   "features": [
+    "aa",
+    "dlc",
+    "hfr",
+    "kbm",
+    "res"
+   ],
+   "firstSeen": "2026-11-23",
+   "games": [],
+   "genres": [
+    "Beat 'em up"
+   ],
+   "hack": "",
+   "k": "redgrave961/vajra",
+   "link": "https://github.com/Redgrave961/Vajra",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "Xbox 360",
+   "playable": true,
+   "pushed": "2026-12-24T03:20:09Z",
+   "release": {
+    "date": "2026-12-03T17:37:42Z",
+    "pre": false,
+    "tag": "v1.0.7",
+    "url": "https://github.com/Redgrave961/Vajra/releases/tag/v1.0.7"
+   },
+   "risk": null,
+   "runsOn": [
+    "Linux",
+    "Windows",
+    "Steam Deck"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Street Fighter"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/c7d221904d33bef269cad82b3a085cf4.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/dccb1c3a558c50d389c24d69a9856730.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/bc2ba6bff2342259d8fb150b02dc1565.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/fbad658c2c600c26ce638f6bc9b0ccb0.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dxv09qahu9nhpxuurdyn.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tjk7l49fauuvgxmtzfxt.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dotgldvkxqeedjhqktw4.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sgikynk35b9n0hybp7lh.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/p1z4giuplpzvskwz9i8b.jpg"
+    ],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 85,
+   "title": "Asura's Wrath (Vajra)",
    "type": "Recompilation"
   },
   {
@@ -16055,8 +15918,8 @@
    },
    "risk": null,
    "runsOn": [
-    "Linux",
     "Windows",
+    "Linux",
     "Steam Deck"
    ],
    "runsOnFrom": "release",
@@ -16086,7 +15949,7 @@
      "https://raw.githubusercontent.com/dalves408/automodellista-recomp/HEAD/docs/images/f1-video.jpg"
     ]
    },
-   "source": "Awesome Decomp Games",
+   "source": "Decomp Buddy",
    "stars": 57,
    "title": "Auto Modellista",
    "type": "Recompilation"
@@ -19932,7 +19795,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T09:53:54Z",
+   "pushed": "2026-12-25T10:50:56Z",
    "release": {
     "date": "2026-12-24T23:00:31Z",
     "pre": false,
@@ -21191,7 +21054,7 @@
    },
    "source": "Awesome Decomp Games",
    "stars": 24,
-   "title": "BattleTanx: Global Assault",
+   "title": "BattleTanx: Global Assault (BTGARecomp)",
    "type": "Recompilation"
   },
   {
@@ -21583,7 +21446,7 @@
    },
    "source": "Awesome Decomp Games",
    "stars": 8,
-   "title": "Battlezone: Rise of the Black Dogs",
+   "title": "Battlezone: Rise of the Black Dogs (BZRecomp)",
    "type": "Recompilation"
   },
   {
@@ -21801,7 +21664,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 686,
+   "stars": 685,
    "title": "Bayonetta 2",
    "type": "Recompilation"
   },
@@ -21878,7 +21741,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 77,
+   "stars": 76,
    "title": "Bayonetta 2 (Moon River)",
    "type": "Recompilation"
   },
@@ -22429,66 +22292,6 @@
    "source": "Decomp Buddy",
    "stars": 52,
    "title": "Beast Busters: Second Nightmare",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Beat%20the%20Beat_%20Rhythm%20Paradise%20%28Europe%29.png",
-   "coverThumb": "",
-   "desc": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture packs.",
-   "features": [
-    "aa",
-    "aspect",
-    "fsr",
-    "hfr",
-    "kbm",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2026-11-19",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "qilin1066/rhythmheavenfever--qilinrecomp",
-   "link": "https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "Wii",
-   "playable": true,
-   "pushed": "2026-12-25T09:27:45Z",
-   "release": {
-    "date": "2026-12-25T09:43:57Z",
-    "pre": false,
-    "tag": "v0.23.0",
-    "url": "https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp/releases/tag/v0.23.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Android",
-    "Linux",
-    "Windows",
-    "macOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/98fe30d932750197fa8489f00766cfac.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/ab399f78d58b3d1d9415202b0558b0a0.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/fb1f13df81c7bee04d8a083204858880.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/800f4e814d9ee5f3a921122a8320814e.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/6f43ca1e50f9558030138195ac5011d6.png"
-   },
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 11,
-   "title": "Beat the Beat: Rhythm Paradise",
    "type": "Recompilation"
   },
   {
@@ -23997,10 +23800,10 @@
    "playable": true,
    "pushed": "2026-12-25T09:47:55Z",
    "release": {
-    "date": "2026-12-22T05:17:37Z",
+    "date": "2026-12-25T10:44:54Z",
     "pre": false,
-    "tag": "v0.5.4",
-    "url": "https://github.com/Qilin1066/BillyHatcher--QilinRecomp/releases/tag/v0.5.4"
+    "tag": "v0.6.0",
+    "url": "https://github.com/Qilin1066/BillyHatcher--QilinRecomp/releases/tag/v0.6.0"
    },
    "risk": null,
    "runsOn": [
@@ -27622,7 +27425,7 @@
    ],
    "platform": "PS4",
    "playable": true,
-   "pushed": "2026-12-25T10:18:32Z",
+   "pushed": "2026-12-25T11:20:43Z",
    "release": {
     "date": "2026-10-22T01:23:48Z",
     "pre": true,
@@ -29741,7 +29544,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T22:16:00Z",
+   "pushed": "2026-12-25T11:12:37Z",
    "release": {
     "date": "2026-12-22T23:08:17Z",
     "pre": false,
@@ -30783,7 +30586,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T08:45:34Z",
+   "pushed": "2026-12-25T10:50:56Z",
    "release": {
     "date": "2026-12-24T21:14:20Z",
     "pre": false,
@@ -31118,7 +30921,7 @@
    "planned": [],
    "platform": "Mega Drive",
    "playable": true,
-   "pushed": "2026-12-25T09:50:37Z",
+   "pushed": "2026-12-25T10:39:24Z",
    "release": {
     "date": "2026-12-02T07:35:13Z",
     "pre": false,
@@ -39089,7 +38892,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T07:41:17Z",
+   "pushed": "2026-12-25T11:18:47Z",
    "release": {
     "date": "2026-12-25T07:49:25Z",
     "pre": false,
@@ -39249,7 +39052,7 @@
    "planned": [],
    "platform": "Arcade",
    "playable": true,
-   "pushed": "2026-12-25T01:55:14Z",
+   "pushed": "2026-12-25T11:24:05Z",
    "release": {
     "date": "2026-12-25T01:59:16Z",
     "pre": false,
@@ -42325,17 +42128,18 @@
    ],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-25T07:45:31Z",
+   "pushed": "2026-12-25T10:44:00Z",
    "release": {
-    "date": "2026-12-09T20:06:43Z",
+    "date": "2026-12-25T10:43:14Z",
     "pre": false,
-    "tag": "v0.316.7794b47",
-    "url": "https://github.com/rashevskyv/cvhd-recomp/releases/tag/v0.316.7794b47"
+    "tag": "v0.324.d06639a",
+    "url": "https://github.com/rashevskyv/cvhd-recomp/releases/tag/v0.324.d06639a"
    },
    "risk": null,
    "runsOn": [
     "Windows",
     "Linux",
+    "Android",
     "Switch"
    ],
    "runsOnFrom": "release",
@@ -43335,7 +43139,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T05:04:14Z",
+   "pushed": "2026-12-25T11:16:26Z",
    "release": {
     "date": "2026-12-14T17:05:39Z",
     "pre": false,
@@ -44019,7 +43823,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T09:53:41Z",
+   "pushed": "2026-12-25T11:24:12Z",
    "release": {
     "date": "2026-12-24T14:58:06Z",
     "pre": false,
@@ -44104,7 +43908,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T09:53:41Z",
+   "pushed": "2026-12-25T11:24:12Z",
    "release": {
     "date": "2026-12-24T14:58:06Z",
     "pre": false,
@@ -45673,7 +45477,7 @@
    ],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-25T10:25:08Z",
+   "pushed": "2026-12-25T11:22:48Z",
    "release": {
     "date": "2026-12-24T09:22:04Z",
     "pre": true,
@@ -48717,7 +48521,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 19,
+   "stars": 20,
    "title": "Conker: Live & Reloaded (Conker Android Evolved)",
    "type": "Recompilation"
   },
@@ -49180,7 +48984,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 54,
+   "stars": 55,
    "title": "Conker's Bad Fur Day",
    "type": "Recompilation"
   },
@@ -50966,7 +50770,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-25T09:57:37Z",
+   "pushed": "2026-12-25T10:46:22Z",
    "release": {
     "date": "2026-12-14T23:13:27Z",
     "pre": false,
@@ -52606,7 +52410,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T09:33:35Z",
+   "pushed": "2026-12-25T11:04:33Z",
    "release": {
     "date": "2026-12-11T07:09:18Z",
     "pre": false,
@@ -54089,7 +53893,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-23T21:31:26Z",
+   "pushed": "2026-12-25T11:09:38Z",
    "release": {
     "date": "2026-12-23T20:26:26Z",
     "pre": false,
@@ -54775,7 +54579,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 884,
+   "stars": 883,
    "title": "Crash Team Racing Nitro-Fueled",
    "type": "Recompilation"
   },
@@ -55645,7 +55449,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 10,
+   "stars": 12,
    "title": "Crazy Taxi 3: High Roller",
    "type": "Recompilation"
   },
@@ -56352,7 +56156,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 81,
+   "stars": 82,
    "title": "Cruis'n USA",
    "type": "Recompilation"
   },
@@ -56795,7 +56599,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T09:53:26Z",
+   "pushed": "2026-12-25T11:17:04Z",
    "release": {
     "date": "2026-12-24T21:10:29Z",
     "pre": false,
@@ -59069,7 +58873,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 47,
+   "stars": 48,
    "title": "Dark Souls III",
    "type": "Recompilation"
   },
@@ -59214,7 +59018,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 323,
+   "stars": 324,
    "title": "Dark Souls Remastered",
    "type": "Recompilation"
   },
@@ -60152,7 +59956,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T22:16:03Z",
+   "pushed": "2026-12-25T11:12:40Z",
    "release": {
     "date": "2026-12-22T23:08:28Z",
     "pre": false,
@@ -61826,7 +61630,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-25T10:24:05Z",
+   "pushed": "2026-12-25T10:40:06Z",
    "release": {
     "date": "2026-12-24T19:04:17Z",
     "pre": false,
@@ -65226,6 +65030,82 @@
   {
    "archived": false,
    "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7dh.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7dg.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/7f260734198733fb642f90df1d2b580a.jpg",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/7f260734198733fb642f90df1d2b580a.jpg",
+   "desc": "",
+   "features": [
+    "aa",
+    "dlss",
+    "fg",
+    "fsr",
+    "kbm",
+    "res"
+   ],
+   "firstSeen": "2026-12-25T11:22:34Z",
+   "games": [],
+   "genres": [
+    "Action RPG",
+    "Adventure",
+    "Beat 'em up",
+    "Fantasy",
+    "Horror",
+    "RPG",
+    "Soulslike"
+   ],
+   "hack": "",
+   "k": "fatecontroller/archstone",
+   "link": "https://github.com/FateController/Archstone",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "Never released on PC",
+   "planned": [],
+   "platform": "PS5",
+   "playable": true,
+   "pushed": "2026-12-25T07:40:02Z",
+   "release": {
+    "date": "2026-12-25T06:51:43Z",
+    "pre": true,
+    "tag": "v0.1-beta",
+    "url": "https://github.com/FateController/Archstone/releases/tag/v0.1-beta"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows"
+   ],
+   "runsOnFrom": "readme",
+   "series": [],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/7f260734198733fb642f90df1d2b580a.jpg",
+    "hero": "https://cdn2.steamgriddb.com/hero/e7b966126309c9707f07563d62d14f0c.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/66a6fa1a8ebcc108e6ebd9c17e539481.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/c54c561b74163f70a5572998e3955227.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/7fc6037cedfac0b7e9cbf7ef9f77a514.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl7.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl8.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl5.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl4.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl6.jpg"
+    ],
+    "port": [
+     "https://raw.githubusercontent.com/FateController/Archstone/HEAD/docs/screenshots/gameplay-1440p.jpg",
+     "https://raw.githubusercontent.com/FateController/Archstone/HEAD/docs/screenshots/menu-f1.jpg"
+    ]
+   },
+   "source": "Port Watch",
+   "stars": 18,
+   "title": "Demon's Souls",
+   "type": "Compatibility layer"
+  },
+  {
+   "archived": false,
+   "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/jbb9jjyiq5djdebb3pxk.jpg",
     "https://images.igdb.com/igdb/image/upload/t_1080p/ezwybohrobopxjmvcbqq.jpg"
    ],
@@ -67899,12 +67779,12 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-24T22:41:32Z",
+   "pushed": "2026-12-25T11:22:11Z",
    "release": {
-    "date": "2026-12-24T23:07:12Z",
+    "date": "2026-12-25T11:13:21Z",
     "pre": false,
-    "tag": "v0.4.78",
-    "url": "https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.78"
+    "tag": "v0.4.79",
+    "url": "https://github.com/loremipsum1077/NSD3Recomp/releases/tag/v0.4.79"
    },
    "risk": null,
    "runsOn": [
@@ -68023,7 +67903,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 127,
+   "stars": 126,
    "title": "Diablo III: Eternal Collection (Diablo III Switch Recomp)",
    "type": "Recompilation"
   },
@@ -68161,7 +68041,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 127,
+   "stars": 126,
    "title": "Diablo III: Reaper of Souls",
    "type": "Recompilation"
   },
@@ -71829,11 +71709,90 @@
   {
    "archived": false,
    "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/jeobyzevm9ksyjro9z9b.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/thumb/3ec5cb8e6c1d5daf7a84fc95e59f4402.png",
+   "coverThumb": "",
+   "desc": "Port nativo Windows de Disgaea 3: Absence of Detention (PCSB00098 1.01) sobre o Project Nativ: 60 fps, 21:9, FSR 3.1, texturas HD em IA (Real-ESRGAN) e resolucao interna 1x-6x.",
+   "features": [
+    "aspect",
+    "fsr",
+    "hfr",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2026-12-25T11:22:34Z",
+   "games": [],
+   "genres": [
+    "Action RPG",
+    "Fantasy",
+    "RPG",
+    "Strategy",
+    "Tactics"
+   ],
+   "hack": "",
+   "k": "luukasr1/disgaea3-absence-of-detention-recomp",
+   "link": "https://github.com/LUUKASR1/disgaea3-absence-of-detention-recomp",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "Never released on PC",
+   "planned": [],
+   "platform": "PS Vita",
+   "playable": true,
+   "pushed": "2026-12-25T09:55:19Z",
+   "release": {
+    "date": "2026-12-24T23:05:03Z",
+    "pre": false,
+    "tag": "v1.0.4",
+    "url": "https://github.com/LUUKASR1/disgaea3-absence-of-detention-recomp/releases/tag/v1.0.4"
+   },
+   "risk": null,
+   "runsOn": [
+    "Android",
+    "PS Vita",
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Disgaea"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/3ec5cb8e6c1d5daf7a84fc95e59f4402.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/9de470078a76a9e76a87fb89d051851f.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/1e70bbafc137b304a9c9637c0ac6c91f.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/bf25160e975ee9c8a2dbe65772598d8d.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/jeobyzevm9ksyjro9z9b.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/gjuw7uznvdq4tzenkhxd.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/pvkibvb88apjqfnw8u7v.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/uhtv31lp9qxktuluxbot.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dpf9zb6xhlcnosefqu1h.jpg"
+    ],
+    "port": [
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/jogo-titulo.jpg",
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/jogo-batalha.jpg",
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/jogo-status.jpg",
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/jogo-wide-21-9.jpg",
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/jogo-menu-ingame.jpg",
+     "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-detention-recomp/main/docs/images/filtro-crt.jpg"
+    ]
+   },
+   "source": "Port Watch",
+   "stars": 1,
+   "title": "Disgaea 3: Absence of Detention",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/edeei2i1limazjdmwbyz.jpg",
     "https://images.igdb.com/igdb/image/upload/t_1080p/xovqxp1fdlu0s4ay2kid.jpg"
    ],
-   "cover": "https://cdn2.steamgriddb.com/grid/05cde1d6d8233b5502845d61823106d0.png",
-   "coverThumb": "https://cdn2.steamgriddb.com/thumb/05cde1d6d8233b5502845d61823106d0.jpg",
+   "cover": "https://cdn2.steamgriddb.com/thumb/05cde1d6d8233b5502845d61823106d0.jpg",
+   "coverThumb": "",
    "desc": "Disgaea 3: Absence of Justice (PS3, BLES00452) - port nativo para Windows. Somente codigo-fonte.",
    "features": [
     "aspect",
@@ -71858,16 +71817,16 @@
    "mirrors": [],
    "note": "",
    "nsfw": false,
-   "pcRelease": "",
+   "pcRelease": "Never released on PC",
    "planned": [],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2026-12-24T23:42:07Z",
+   "pushed": "2026-12-25T10:34:49Z",
    "release": {
-    "date": "2026-12-24T23:42:07Z",
-    "pre": false,
-    "tag": "1.5.1",
-    "url": "https://github.com/LUUKASR1/disgaea3-absence-of-justice-recomp/releases/tag/1.5.1"
+    "date": "2026-12-25T10:34:49Z",
+    "pre": true,
+    "tag": "1.6.0-beta",
+    "url": "https://github.com/LUUKASR1/disgaea3-absence-of-justice-recomp/releases/tag/1.6.0-beta"
    },
    "risk": null,
    "runsOn": [
@@ -71901,7 +71860,7 @@
      "https://raw.githubusercontent.com/LUUKASR1/disgaea3-absence-of-justice-recomp/HEAD/docs/images/jogo-quarto.jpg"
     ]
    },
-   "source": "Decomp Buddy",
+   "source": "Port Watch",
    "stars": 17,
    "title": "Disgaea 3: Absence of Justice",
    "type": "Recompilation"
@@ -72037,7 +71996,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 0,
+   "stars": 1,
    "title": "Disney-Pixar Cars",
    "type": "Recompilation"
   },
@@ -74890,7 +74849,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 1815,
+   "stars": 1816,
    "title": "Donkey Kong Bananza",
    "type": "Recompilation"
   },
@@ -74983,7 +74942,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 387,
+   "stars": 388,
    "title": "Donkey Kong Bananza",
    "type": "Recompilation"
   },
@@ -76224,7 +76183,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 128,
+   "stars": 127,
    "title": "Donkey Kong Country Returns HD (Country-Box)",
    "type": "Decompilation"
   },
@@ -77788,7 +77747,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 351,
+   "stars": 352,
    "title": "Downhill Domination (Downhill Revived)",
    "type": "Decompilation"
   },
@@ -85359,7 +85318,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 1232,
+   "stars": 1231,
    "title": "DriveClub (DriveClub Recomp)",
    "type": "Recompilation"
   },
@@ -86090,7 +86049,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": false,
-   "pushed": "2026-12-25T09:29:03Z",
+   "pushed": "2026-12-25T10:55:19Z",
    "release": null,
    "risk": null,
    "runsOn": [
@@ -87603,6 +87562,76 @@
    "source": "Port Watch",
    "stars": 49,
    "title": "Dynasty Warriors: Gundam 2",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/zfxsggv2ijjxu7slbtrm.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/icbwgre1izsnr8co76fy.jpg"
+   ],
+   "cover": "https://cdn2.steamgriddb.com/grid/af08380135e9161b995ea58fa7c45be7.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/af08380135e9161b995ea58fa7c45be7.jpg",
+   "desc": "Dynasty Warriors: Gundam 3 Recomp",
+   "features": [
+    "hfr",
+    "kbm",
+    "res"
+   ],
+   "firstSeen": "2026-12-25T11:22:34Z",
+   "games": [],
+   "genres": [
+    "Action RPG",
+    "Beat 'em up",
+    "RPG",
+    "Sci-fi"
+   ],
+   "hack": "",
+   "k": "adeelshah001/dwg3recomp",
+   "link": "https://github.com/Adeelshah001/DWG3Recomp",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "Never released on PC",
+   "planned": [],
+   "platform": "Xbox 360",
+   "playable": true,
+   "pushed": "2026-12-23T01:31:29Z",
+   "release": {
+    "date": "2026-12-23T00:30:00Z",
+    "pre": false,
+    "tag": "v1.0.0",
+    "url": "https://github.com/Adeelshah001/DWG3Recomp/releases/tag/v1.0.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows"
+   ],
+   "runsOnFrom": "readme",
+   "series": [
+    "Dynasty Warriors: Gundam",
+    "Gundam",
+    "Dynasty Warriors"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/af08380135e9161b995ea58fa7c45be7.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/d6d880bcb847d558f357434c6686a565.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/76a11b1206e1851f19997bb693395658.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/307c35d496ae3dffcfc3fa7eb02c692e.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/704182f68e85d5752a8212fef416bc15.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scenvc.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scenvd.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scenve.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scenvf.jpg"
+    ],
+    "port": []
+   },
+   "source": "Port Watch",
+   "stars": 12,
+   "title": "Dynasty Warriors: Gundam 3",
    "type": "Recompilation"
   },
   {
@@ -91000,7 +91029,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 27,
+   "stars": 28,
    "title": "Eternal Ring",
    "type": "Recompilation"
   },
@@ -94254,7 +94283,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 639,
+   "stars": 640,
    "title": "FaceShip",
    "type": "Recompilation"
   },
@@ -95923,7 +95952,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": false,
-   "pushed": "2026-12-25T05:00:09Z",
+   "pushed": "2026-12-25T10:35:53Z",
    "release": null,
    "risk": null,
    "runsOn": [],
@@ -102668,7 +102697,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 16,
+   "stars": 17,
    "title": "Fire Emblem: Fortune's Weave",
    "type": "Recompilation"
   },
@@ -103075,7 +103104,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 757,
+   "stars": 758,
    "title": "Fire Emblem: Fortune's Weave (fefw-recomp)",
    "type": "Recompilation"
   },
@@ -105062,7 +105091,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-25T09:22:00Z",
+   "pushed": "2026-12-25T10:50:44Z",
    "release": {
     "date": "2026-12-24T21:41:57Z",
     "pre": false,
@@ -110753,7 +110782,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-24T18:24:20Z",
+   "pushed": "2026-12-25T10:34:16Z",
    "release": {
     "date": "2026-12-24T18:23:42Z",
     "pre": false,
@@ -114021,7 +114050,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 356,
+   "stars": 355,
    "title": "God of War: Ascension (GoW-Ascension-Recomp)",
    "type": "Recompilation"
   },
@@ -118122,7 +118151,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 373,
+   "stars": 374,
    "title": "GoldenEye 007 (N64)",
    "type": "Decompilation"
   },
@@ -118482,16 +118511,17 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-24T00:40:13Z",
+   "pushed": "2026-12-25T11:13:46Z",
    "release": {
-    "date": "2026-12-24T00:40:13Z",
+    "date": "2026-12-25T11:13:47Z",
     "pre": false,
-    "tag": "v0.1.2",
-    "url": "https://github.com/jeremybris/GoldenEye-RogueAgent-Recompiled/releases/tag/v0.1.2"
+    "tag": "v0.1.3",
+    "url": "https://github.com/jeremybris/GoldenEye-RogueAgent-Recompiled/releases/tag/v0.1.3"
    },
    "risk": null,
    "runsOn": [
-    "Windows"
+    "Windows",
+    "Linux"
    ],
    "runsOnFrom": "release",
    "series": [
@@ -119607,7 +119637,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 56,
+   "stars": 57,
    "title": "Gran Turismo",
    "type": "Recompilation"
   },
@@ -120506,12 +120536,12 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T10:10:58Z",
+   "pushed": "2026-12-25T11:28:49Z",
    "release": {
-    "date": "2026-12-24T23:47:26Z",
+    "date": "2026-12-25T11:28:49Z",
     "pre": false,
-    "tag": "v0.10.4-beta",
-    "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.10.4-beta"
+    "tag": "v0.10.5-beta",
+    "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.10.5-beta"
    },
    "risk": null,
    "runsOn": [
@@ -120550,6 +120580,81 @@
    "source": "Decomp Buddy",
    "stars": 81,
    "title": "Gran Turismo 4",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/sc8jpd.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Gran%20Turismo%204%20%28USA%2C%20Canada%29%20%28v1.01%29.png",
+   "coverThumb": "",
+   "desc": "Gran Turismo 4 Spec II support built on GT4 Revisited.",
+   "features": [
+    "aa",
+    "aspect",
+    "hfr",
+    "mods",
+    "online",
+    "rt",
+    "tex"
+   ],
+   "firstSeen": "2026-12-21",
+   "games": [],
+   "genres": [
+    "Racing",
+    "Simulation"
+   ],
+   "hack": "",
+   "k": "sxdot/gt4-specii-revisited",
+   "link": "https://github.com/sxdot/GT4-SpecII-Revisited",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "PS2",
+   "playable": true,
+   "pushed": "2026-12-25T11:19:39Z",
+   "release": {
+    "date": "2026-12-23T21:26:45Z",
+    "pre": false,
+    "tag": "v1.1.1",
+    "url": "https://github.com/sxdot/GT4-SpecII-Revisited/releases/tag/v1.1.1"
+   },
+   "risk": null,
+   "runsOn": [
+    "Android",
+    "Linux",
+    "Windows",
+    "iOS",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Gran Turismo"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/a27804f1148c12b96c96d0b5b2e98ebe.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/48abd1b3f5452995d995eb78a77013c8.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/4594ecbf9e567c3b75488953d07aeead.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/d2ce0c8b91e51a6bbda34c4bdc43ee54.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/f9e6aa5c93154c16fc5fa8382d8b8de6.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8jpd.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8jpe.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8jpf.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8jpg.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/h9veheuzixnprnagwoiq.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ridg08qfrxguizrxowca.jpg"
+    ],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 101,
+   "title": "Gran Turismo 4 (GT4 SpecII Revisited)",
    "type": "Decompilation"
   },
   {
@@ -120620,78 +120725,6 @@
    "source": "Awesome Decomp Games",
    "stars": 747,
    "title": "Gran Turismo 4 (GT4Recomp)",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/sc1404b.jpg"
-   ],
-   "cover": "https://cdn2.steamgriddb.com/grid/8060c2652b36e4d98fab91404104767b.png",
-   "coverThumb": "https://cdn2.steamgriddb.com/thumb/8060c2652b36e4d98fab91404104767b.jpg",
-   "desc": "Gran Turismo 4 Spec II support built on GT4 Revisited.",
-   "features": [
-    "aa",
-    "aspect",
-    "hfr",
-    "mods",
-    "online",
-    "rt",
-    "tex"
-   ],
-   "firstSeen": "2026-12-21",
-   "games": [],
-   "genres": [
-    "Racing",
-    "Simulation"
-   ],
-   "hack": "",
-   "k": "sxdot/gt4-specii-revisited",
-   "link": "https://github.com/sxdot/GT4-SpecII-Revisited",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "PS2",
-   "playable": true,
-   "pushed": "2026-12-25T09:57:11Z",
-   "release": {
-    "date": "2026-12-23T21:26:45Z",
-    "pre": false,
-    "tag": "v1.1.1",
-    "url": "https://github.com/sxdot/GT4-SpecII-Revisited/releases/tag/v1.1.1"
-   },
-   "risk": null,
-   "runsOn": [
-    "Linux",
-    "Windows",
-    "Android",
-    "macOS",
-    "iOS"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/8060c2652b36e4d98fab91404104767b.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/a96111f852a0081e81894ecabed5a217.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/66959043ed08a42639033d4409c8b0b1.png",
-    "logo": "https://cdn2.steamgriddb.com/logo/1c198ae97824b0d2f69fb66fad61734d.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/b1cada94dd5e61d036fcd8c76f6ffc71.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc1404b.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc1404c.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw6y1.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw6y2.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc1404a.jpg"
-    ],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 101,
-   "title": "Gran Turismo 4 Spec II",
    "type": "Recompilation"
   },
   {
@@ -128384,7 +128417,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 160,
+   "stars": 163,
    "title": "Guitar Hero: Warriors of Rock (GHWoR: Ultimate Edition)",
    "type": "Recompilation"
   },
@@ -129567,7 +129600,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T22:16:33Z",
+   "pushed": "2026-12-25T11:13:00Z",
    "release": {
     "date": "2026-12-23T20:41:19Z",
     "pre": false,
@@ -130677,7 +130710,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-25T09:27:41Z",
+   "pushed": "2026-12-25T11:14:40Z",
    "release": {
     "date": "2026-12-25T06:51:19Z",
     "pre": false,
@@ -130753,7 +130786,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-25T08:49:40Z",
+   "pushed": "2026-12-25T11:04:01Z",
    "release": {
     "date": "2026-12-25T07:39:18Z",
     "pre": true,
@@ -131772,7 +131805,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-25T10:30:33Z",
+   "pushed": "2026-12-25T11:11:31Z",
    "release": {
     "date": "2026-12-25T06:57:36Z",
     "pre": true,
@@ -139626,7 +139659,7 @@
    "planned": [],
    "platform": "Arcade",
    "playable": true,
-   "pushed": "2026-12-25T08:39:40Z",
+   "pushed": "2026-12-25T10:58:48Z",
    "release": {
     "date": "2026-12-23T16:16:08Z",
     "pre": false,
@@ -139984,7 +140017,7 @@
    ],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T09:36:22Z",
+   "pushed": "2026-12-25T11:08:11Z",
    "release": {
     "date": "2026-12-23T00:36:13Z",
     "pre": false,
@@ -141329,7 +141362,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-12-25T10:27:59Z",
+   "pushed": "2026-12-25T10:39:49Z",
    "release": {
     "date": "2026-12-20T17:58:54Z",
     "pre": false,
@@ -143827,7 +143860,7 @@
    "planned": [],
    "platform": "PSP",
    "playable": true,
-   "pushed": "2026-12-25T03:24:43Z",
+   "pushed": "2026-12-25T10:51:53Z",
    "release": {
     "date": "2026-11-28T21:19:45Z",
     "pre": false,
@@ -144558,7 +144591,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 34,
+   "stars": 35,
    "title": "Iron Man 2",
    "type": "Recompilation"
   },
@@ -144626,7 +144659,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 8,
+   "stars": 9,
    "title": "Iron Man (2008)",
    "type": "Recompilation"
   },
@@ -148084,7 +148117,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 188,
+   "stars": 189,
    "title": "Jet Set Radio Future (Jet Set Radio Future for PC)",
    "type": "Decompilation"
   },
@@ -152052,7 +152085,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 397,
+   "stars": 400,
    "title": "Killzone 2",
    "type": "Recompilation"
   },
@@ -152336,7 +152369,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 230,
+   "stars": 229,
    "title": "Killzone 2 (Project Pyrrhus)",
    "type": "Recompilation"
   },
@@ -152411,7 +152444,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 225,
+   "stars": 224,
    "title": "Killzone 3",
    "type": "Recompilation"
   },
@@ -153300,7 +153333,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 74,
+   "stars": 75,
    "title": "Killzone Shadow Fall",
    "type": "Recompilation"
   },
@@ -154977,7 +155010,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T10:13:27Z",
+   "pushed": "2026-12-25T11:19:31Z",
    "release": {
     "date": "2026-12-25T09:44:57Z",
     "pre": false,
@@ -158651,7 +158684,7 @@
    ],
    "platform": "Mega Drive",
    "playable": true,
-   "pushed": "2026-12-25T10:14:17Z",
+   "pushed": "2026-12-25T11:10:56Z",
    "release": {
     "date": "2026-12-20T01:29:07Z",
     "pre": false,
@@ -159971,12 +160004,12 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-12-25T08:39:27Z",
+   "pushed": "2026-12-25T11:18:47Z",
    "release": {
-    "date": "2026-12-24T10:36:36Z",
+    "date": "2026-12-25T11:18:48Z",
     "pre": false,
-    "tag": "v0.4.31",
-    "url": "https://github.com/AgitationSkeleton/legobattles-pc/releases/tag/v0.4.31"
+    "tag": "v0.4.32",
+    "url": "https://github.com/AgitationSkeleton/legobattles-pc/releases/tag/v0.4.32"
    },
    "risk": null,
    "runsOn": [
@@ -163485,7 +163518,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 256,
+   "stars": 255,
    "title": "Luigi's Mansion 3 (Hotel Luigi)",
    "type": "Recompilation"
   },
@@ -164988,7 +165021,7 @@
    "planned": [],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2026-12-25T10:31:23Z",
+   "pushed": "2026-12-25T11:23:16Z",
    "release": {
     "date": "2026-12-24T10:27:12Z",
     "pre": false,
@@ -167740,7 +167773,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 413,
+   "stars": 412,
    "title": "Mario Kart 8 Deluxe (MK8-online)",
    "type": "Recompilation"
   },
@@ -168067,7 +168100,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 71,
+   "stars": 72,
    "title": "Mario Kart: Double Dash!!",
    "type": "Recompilation"
   },
@@ -169472,7 +169505,7 @@
    ],
    "platform": "Switch 2",
    "playable": true,
-   "pushed": "2026-12-25T10:17:43Z",
+   "pushed": "2026-12-25T11:16:38Z",
    "release": {
     "date": "2026-12-23T07:26:55Z",
     "pre": false,
@@ -170479,12 +170512,12 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T10:08:22Z",
+   "pushed": "2026-12-25T11:18:20Z",
    "release": {
-    "date": "2026-12-24T21:48:07Z",
+    "date": "2026-12-25T11:17:00Z",
     "pre": false,
-    "tag": "v0.2.116",
-    "url": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.116"
+    "tag": "v0.2.117",
+    "url": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.117"
    },
    "risk": null,
    "runsOn": [
@@ -170622,12 +170655,12 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T10:10:53Z",
+   "pushed": "2026-12-25T11:18:23Z",
    "release": {
-    "date": "2026-12-25T05:21:44Z",
+    "date": "2026-12-25T11:13:24Z",
     "pre": false,
-    "tag": "v0.2.112",
-    "url": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.112"
+    "tag": "v0.2.113",
+    "url": "https://github.com/n64hub/mario-party-2-recomp/releases/tag/v0.2.113"
    },
    "risk": null,
    "runsOn": [
@@ -170694,7 +170727,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T10:04:19Z",
+   "pushed": "2026-12-25T11:25:08Z",
    "release": {
     "date": "2026-12-24T17:14:29Z",
     "pre": false,
@@ -171191,7 +171224,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-25T10:08:26Z",
+   "pushed": "2026-12-25T11:21:44Z",
    "release": {
     "date": "2026-12-25T10:08:22Z",
     "pre": false,
@@ -171790,12 +171823,12 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T10:24:27Z",
+   "pushed": "2026-12-25T11:22:09Z",
    "release": {
-    "date": "2026-12-24T15:04:12Z",
+    "date": "2026-12-25T11:21:05Z",
     "pre": false,
-    "tag": "v0.1.2",
-    "url": "https://github.com/SomeoneIsWorking/sparks-of-hope-revamped/releases/tag/v0.1.2"
+    "tag": "v0.2.0",
+    "url": "https://github.com/SomeoneIsWorking/sparks-of-hope-revamped/releases/tag/v0.2.0"
    },
    "risk": null,
    "runsOn": [
@@ -172816,7 +172849,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 13,
+   "stars": 14,
    "title": "Marvel's Spider-Man",
    "type": "Recompilation"
   },
@@ -173351,7 +173384,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 58,
+   "stars": 59,
    "title": "Marvel Ultimate Alliance 3: The Black Order",
    "type": "Recompilation"
   },
@@ -175529,7 +175562,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 46,
+   "stars": 48,
    "title": "Medal of Honor: European Assault",
    "type": "Recompilation"
   },
@@ -185089,7 +185122,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 302,
+   "stars": 303,
    "title": "Metroid Prime Hunters",
    "type": "Recompilation"
   },
@@ -185451,7 +185484,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 425,
+   "stars": 426,
    "title": "Metroid Prime Remastered (PrimeRecomp)",
    "type": "Recompilation"
   },
@@ -185604,7 +185637,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 10,
+   "stars": 11,
    "title": "Metroid Prime Trilogy",
    "type": "Recompilation"
   },
@@ -185693,7 +185726,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 380,
+   "stars": 381,
    "title": "Metroid: Samus Returns",
    "type": "Recompilation"
   },
@@ -186191,12 +186224,12 @@
    "planned": [],
    "platform": "Dreamcast",
    "playable": true,
-   "pushed": "2026-12-25T05:24:33Z",
+   "pushed": "2026-12-25T11:07:52Z",
    "release": {
-    "date": "2026-12-22T07:00:17Z",
+    "date": "2026-12-25T11:11:57Z",
     "pre": false,
-    "tag": "v0.14.4",
-    "url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/tag/v0.14.4"
+    "tag": "v0.15.0",
+    "url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp/releases/tag/v0.15.0"
    },
    "risk": null,
    "runsOn": [
@@ -186401,7 +186434,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T10:29:33Z",
+   "pushed": "2026-12-25T10:35:56Z",
    "release": {
     "date": "2026-12-25T10:20:30Z",
     "pre": false,
@@ -186609,7 +186642,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-24T09:18:00Z",
+   "pushed": "2026-12-25T10:55:07Z",
    "release": {
     "date": "2026-12-20T14:07:12Z",
     "pre": false,
@@ -187413,7 +187446,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 817,
+   "stars": 822,
    "title": "Midnight Club: Los Angeles",
    "type": "Recompilation"
   },
@@ -188239,7 +188272,7 @@
    },
    "source": "Awesome Decomp Games",
    "stars": 37,
-   "title": "Midtown Madness 3 (mm3-recomp)",
+   "title": "Midtown Madness 3 (Midtown Madness 3 recompilation for PC)",
    "type": "Recompilation"
   },
   {
@@ -191833,7 +191866,7 @@
    "planned": [],
    "platform": "PSP",
    "playable": true,
-   "pushed": "2026-12-25T10:19:49Z",
+   "pushed": "2026-12-25T10:53:50Z",
    "release": {
     "date": "2026-12-24T15:14:53Z",
     "pre": false,
@@ -197768,16 +197801,17 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T23:27:26Z",
+   "pushed": "2026-12-25T10:58:45Z",
    "release": {
-    "date": "2026-12-23T23:27:26Z",
+    "date": "2026-12-25T10:58:45Z",
     "pre": false,
-    "tag": "v0.1.1",
-    "url": "https://github.com/jeremybris/MXSuperfly-Recompiled/releases/tag/v0.1.1"
+    "tag": "v0.2.0",
+    "url": "https://github.com/jeremybris/MXSuperfly-Recompiled/releases/tag/v0.2.0"
    },
    "risk": null,
    "runsOn": [
-    "Windows"
+    "Windows",
+    "Linux"
    ],
    "runsOnFrom": "release",
    "series": [
@@ -202312,7 +202346,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 12,
+   "stars": 13,
    "title": "Need for Speed: Hot Pursuit 2",
    "type": "Recompilation"
   },
@@ -207324,7 +207358,7 @@
    },
    "source": "Awesome Decomp Games",
    "stars": 156,
-   "title": "NHL 24 (nhl24pc)",
+   "title": "NHL 24 PC",
    "type": "Decompilation"
   },
   {
@@ -212031,7 +212065,7 @@
    "planned": [],
    "platform": "Switch 2",
    "playable": true,
-   "pushed": "2026-12-25T09:54:35Z",
+   "pushed": "2026-12-25T10:54:10Z",
    "release": {
     "date": "2026-12-25T09:41:04Z",
     "pre": true,
@@ -214943,7 +214977,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 17,
+   "stars": 18,
    "title": "Paper Mario: Color Splash",
    "type": "Recompilation"
   },
@@ -214980,7 +215014,7 @@
    "planned": [],
    "platform": "Wii U",
    "playable": true,
-   "pushed": "2026-12-25T09:44:11Z",
+   "pushed": "2026-12-25T11:02:36Z",
    "release": {
     "date": "2026-12-25T08:19:26Z",
     "pre": false,
@@ -218436,6 +218470,7 @@
     "kbm",
     "mods",
     "online",
+    "res",
     "xess"
    ],
    "firstSeen": "before",
@@ -218457,7 +218492,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-22T20:01:59Z",
+   "pushed": "2026-12-25T10:52:39Z",
    "release": {
     "date": "2026-12-22T20:02:00Z",
     "pre": false,
@@ -224887,7 +224922,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-12-25T01:58:50Z",
+   "pushed": "2026-12-25T11:18:08Z",
    "release": {
     "date": "2026-12-04T21:17:49Z",
     "pre": false,
@@ -226241,7 +226276,7 @@
    "planned": [],
    "platform": "Switch 2",
    "playable": true,
-   "pushed": "2026-12-25T10:25:24Z",
+   "pushed": "2026-12-25T11:03:48Z",
    "release": {
     "date": "2026-12-25T03:16:50Z",
     "pre": false,
@@ -226274,7 +226309,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 1363,
+   "stars": 1364,
    "title": "Pokémon Pokopia",
    "type": "Recompilation"
   },
@@ -226717,7 +226752,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 4307,
+   "stars": 4308,
    "title": "Pokémon Red Version",
    "type": "Recompilation"
   },
@@ -229095,7 +229130,7 @@
    "planned": [],
    "platform": "DS",
    "playable": false,
-   "pushed": "2026-12-23T10:42:42Z",
+   "pushed": "2026-12-25T10:48:37Z",
    "release": null,
    "risk": null,
    "runsOn": [
@@ -229184,7 +229219,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2026-12-24T23:13:18Z",
+   "pushed": "2026-12-25T11:11:37Z",
    "release": {
     "date": "2026-12-23T02:04:25Z",
     "pre": false,
@@ -230164,7 +230199,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 458,
+   "stars": 459,
    "title": "Pokemon Legends: Z-A",
    "type": "Recompilation"
   },
@@ -231792,12 +231827,12 @@
    ],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T10:02:15Z",
+   "pushed": "2026-12-25T10:54:44Z",
    "release": {
-    "date": "2026-12-25T04:54:03Z",
-    "pre": true,
-    "tag": "v0.25.3-test.5",
-    "url": "https://github.com/didslima/PokeV-Recomp/releases/tag/v0.25.3-test.5"
+    "date": "2026-12-25T11:04:21Z",
+    "pre": false,
+    "tag": "v0.26.0",
+    "url": "https://github.com/didslima/PokeV-Recomp/releases/tag/v0.26.0"
    },
    "risk": null,
    "runsOn": [
@@ -231827,7 +231862,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 89,
+   "stars": 90,
    "title": "Pokemon Violet",
    "type": "Recompilation"
   },
@@ -238298,7 +238333,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 12,
+   "stars": 13,
    "title": "Quantum Redshift",
    "type": "Recompilation"
   },
@@ -240113,7 +240148,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T10:16:27Z",
+   "pushed": "2026-12-25T11:11:28Z",
    "release": {
     "date": "2026-10-29T05:34:49Z",
     "pre": true,
@@ -241458,7 +241493,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 14,
+   "stars": 15,
    "title": "Ratchet: Deadlocked",
    "type": "Recompilation"
   },
@@ -244284,6 +244319,90 @@
   },
   {
    "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6ftb.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6ftc.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Resident%20Evil%204%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Resident Evil 4 port for Android, iPhone, iPad & PC — Nightjar: native GameCube port built from the game's decompilation. No emulator, no JIT. Touch, controller, keyboard and mouse. Bring your own disc.",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2026-11-20",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Horror",
+    "Shooter",
+    "Survival",
+    "Survival horror",
+    "Third-person shooter"
+   ],
+   "hack": "",
+   "k": "st4rwhx/resident-evil-4-native-port",
+   "link": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "GameCube",
+   "playable": true,
+   "pushed": "2026-12-10T13:09:22Z",
+   "release": {
+    "date": "2026-12-04T11:47:40Z",
+    "pre": false,
+    "tag": "nightly-20261204-2",
+    "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-2"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows",
+    "Android",
+    "iOS",
+    "Linux"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Resident Evil"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/46cc597bae1fee3cd19314f32c6cb4f0.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/e2ccf95a7f2e1878fcafc8376649b6e8.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/9778d5d219c5080b9a6a17bef029331c.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/5b658d2a925565f0755e035597f8d22f.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/ee9bd8073a31663328cd3d3f3ed824ad.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7p.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7r.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7n.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7o.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7q.jpg"
+    ],
+    "port": [
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_android.png",
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_ios.png",
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_pc.png",
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/showcase_8x_wii_aiming.png",
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/oracle_bit_for_bit.png",
+     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/vs_dolphin_lake_8x.png"
+    ]
+   },
+   "source": "Decomp Buddy",
+   "stars": 131,
+   "title": "Resident Evil 4",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
    "art": [],
    "cover": "https://cdn2.steamgriddb.com/grid/46cc597bae1fee3cd19314f32c6cb4f0.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/46cc597bae1fee3cd19314f32c6cb4f0.jpg",
@@ -244338,90 +244457,6 @@
    "source": "Awesome Decomp Games",
    "stars": 57,
    "title": "Resident Evil 4 (Dreamcast port, re4dc)",
-   "type": "Decompilation"
-  },
-  {
-   "archived": false,
-   "art": [
-    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6ftb.jpg",
-    "https://images.igdb.com/igdb/image/upload/t_1080p/ar6ftc.jpg"
-   ],
-   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Resident%20Evil%204%20%28USA%29.png",
-   "coverThumb": "",
-   "desc": "Resident Evil 4 port for Android, iPhone, iPad & PC — Nightjar: native GameCube port built from the game's decompilation. No emulator, no JIT. Touch, controller, keyboard and mouse. Bring your own disc.",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2026-11-20",
-   "games": [],
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Shooter",
-    "Survival",
-    "Survival horror",
-    "Third-person shooter"
-   ],
-   "hack": "",
-   "k": "st4rwhx/resident-evil-4-native-port",
-   "link": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "GameCube",
-   "playable": true,
-   "pushed": "2026-12-10T13:09:22Z",
-   "release": {
-    "date": "2026-12-04T11:47:40Z",
-    "pre": false,
-    "tag": "nightly-20261204-2",
-    "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port/releases/tag/nightly-20261204-2"
-   },
-   "risk": null,
-   "runsOn": [
-    "Android",
-    "Windows",
-    "iOS",
-    "Linux"
-   ],
-   "runsOnFrom": "release",
-   "series": [
-    "Resident Evil"
-   ],
-   "sgdb": {
-    "capsule": "https://cdn2.steamgriddb.com/grid/46cc597bae1fee3cd19314f32c6cb4f0.png",
-    "hero": "https://cdn2.steamgriddb.com/hero/e2ccf95a7f2e1878fcafc8376649b6e8.png",
-    "icon": "https://cdn2.steamgriddb.com/icon/9778d5d219c5080b9a6a17bef029331c.ico",
-    "logo": "https://cdn2.steamgriddb.com/logo/5b658d2a925565f0755e035597f8d22f.png",
-    "wide": "https://cdn2.steamgriddb.com/grid/ee9bd8073a31663328cd3d3f3ed824ad.png"
-   },
-   "shots": {
-    "original": [
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7p.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7r.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7n.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7o.jpg",
-     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scif7q.jpg"
-    ],
-    "port": [
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_android.png",
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_ios.png",
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/platform_pc.png",
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/showcase_8x_wii_aiming.png",
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/oracle_bit_for_bit.png",
-     "https://raw.githubusercontent.com/st4rwhx/Resident-Evil-4-Native-Port/HEAD/images/vs_dolphin_lake_8x.png"
-    ]
-   },
-   "source": "Awesome Decomp Games",
-   "stars": 131,
-   "title": "Resident Evil 4 (Nightjar)",
    "type": "Decompilation"
   },
   {
@@ -247632,6 +247667,81 @@
   {
    "archived": false,
    "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar37km.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar4kt3.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Rhythm%20Heaven%20Fever%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture packs.",
+   "features": [
+    "aa",
+    "aspect",
+    "fsr",
+    "hfr",
+    "kbm",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2026-11-19",
+   "games": [],
+   "genres": [
+    "Music & rhythm",
+    "Party"
+   ],
+   "hack": "",
+   "k": "qilin1066/rhythmheavenfever--qilinrecomp",
+   "link": "https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "Wii",
+   "playable": true,
+   "pushed": "2026-12-25T09:27:45Z",
+   "release": {
+    "date": "2026-12-25T09:43:57Z",
+    "pre": false,
+    "tag": "v0.23.0",
+    "url": "https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp/releases/tag/v0.23.0"
+   },
+   "risk": null,
+   "runsOn": [
+    "Android",
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Rhythm Heaven"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/cb8653380b212fffc4e4cd2e6144bd94.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4ec31eeaba1b784b650382236495532d.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/69783ee76a92567d446143b811519068.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/259c22cfdc742412a89fe293b53c6e94.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/0195d5531525cb3f13f8452afea0828e.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dbb2emf66vmqcjynxavl.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/zawtajnaxefyqeeoar6y.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/kliwdkixr5hvrtvc5w9q.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/hn88nygvjsn0ayrnivyf.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ni5omc4kvxbpgrw2mkng.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/aghk7cp9786qirbcdykk.jpg"
+    ],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 11,
+   "title": "Rhythm Heaven Fever (RhythmHeavenFever--QilinRecomp)",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/qeadifoo7tahr9cutvpb.jpg"
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Ridge%20Racer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
@@ -247698,7 +247808,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 37,
+   "stars": 38,
    "title": "Ridge Racer",
    "type": "Decompilation"
   },
@@ -254660,6 +254770,74 @@
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/dtupseopzf1qgzxnhtkc.jpg"
    ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Scarface%20-%20The%20World%20Is%20Yours%20%28USA%2C%20Europe%29.png",
+   "coverThumb": "",
+   "desc": "Matching decompilation of Scarface: The World Is Yours (2006), PC version. For mods, fixes and preservation.",
+   "features": [
+    "mods",
+    "res"
+   ],
+   "firstSeen": "2026-12-25T11:22:34Z",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "First-person shooter",
+    "Open world",
+    "Sandbox",
+    "Shooter",
+    "Third-person shooter"
+   ],
+   "hack": "",
+   "k": "scarface-decomp/scarface_decomp",
+   "link": "https://github.com/scarface-decomp/scarface_decomp",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "Xbox (original)",
+   "playable": true,
+   "pushed": "2026-12-25T01:04:37Z",
+   "release": {
+    "date": "2026-12-24T16:17:37Z",
+    "pre": false,
+    "tag": "explorer-latest",
+    "url": "https://github.com/scarface-decomp/scarface_decomp/releases/tag/explorer-latest"
+   },
+   "risk": null,
+   "runsOn": [
+    "Browser",
+    "Windows"
+   ],
+   "runsOnFrom": "readme",
+   "series": [
+    "Scarface"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/6db66ef2a35fcc41dd2155ba17aacbda.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/b6a8cdd64382383f29fac327a8292096.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/eff3e70337a05eded146cdf582761a47.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/af086cdab7954f11a518e3af68dc2fce.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/309e788d39ad52b4d43dd4001adecaad.jpg"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dtupseopzf1qgzxnhtkc.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/m43k5q4gcqwwgsblrsfc.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/mq5ucf6az3xoscc2rocx.jpg"
+    ],
+    "port": []
+   },
+   "source": "Awesome Decomp Games",
+   "stars": 58,
+   "title": "Scarface: The World Is Yours (scarface_decomp)",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/dtupseopzf1qgzxnhtkc.jpg"
+   ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Scarface%20-%20The%20World%20Is%20Yours%20%28USA%29.png",
    "coverThumb": "",
    "desc": "",
@@ -255843,7 +256021,7 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-25T09:51:40Z",
+   "pushed": "2026-12-25T11:17:18Z",
    "release": {
     "date": "2026-12-22T21:54:33Z",
     "pre": false,
@@ -256342,7 +256520,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T22:16:06Z",
+   "pushed": "2026-12-25T11:12:44Z",
    "release": {
     "date": "2026-12-23T15:45:10Z",
     "pre": false,
@@ -259432,7 +259610,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": false,
-   "pushed": "2026-12-25T10:29:07Z",
+   "pushed": "2026-12-25T11:17:45Z",
    "release": null,
    "risk": null,
    "runsOn": [
@@ -267336,7 +267514,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-25T10:09:03Z",
+   "pushed": "2026-12-25T11:23:02Z",
    "release": {
     "date": "2026-12-24T05:38:12Z",
     "pre": true,
@@ -271888,7 +272066,7 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2026-12-25T09:59:04Z",
+   "pushed": "2026-12-25T10:57:32Z",
    "release": {
     "date": "2026-12-25T07:58:06Z",
     "pre": true,
@@ -272712,7 +272890,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-25T03:03:04Z",
+   "pushed": "2026-12-25T10:51:26Z",
    "release": {
     "date": "2026-12-23T13:38:47Z",
     "pre": false,
@@ -273602,7 +273780,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-25T10:17:37Z",
+   "pushed": "2026-12-25T11:29:10Z",
    "release": {
     "date": "2026-12-23T20:26:37Z",
     "pre": false,
@@ -278679,7 +278857,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T08:06:26Z",
+   "pushed": "2026-12-25T10:57:57Z",
    "release": {
     "date": "2026-12-24T18:00:44Z",
     "pre": false,
@@ -281908,7 +282086,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T09:27:45Z",
+   "pushed": "2026-12-25T11:09:17Z",
    "release": {
     "date": "2026-11-17T10:45:43Z",
     "pre": false,
@@ -285298,7 +285476,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 424,
+   "stars": 425,
    "title": "Star Fox (Switch 2) (SpaceAnimalsRecomp)",
    "type": "Recompilation"
   },
@@ -288651,7 +288829,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-25T02:00:15Z",
+   "pushed": "2026-12-25T11:12:56Z",
    "release": {
     "date": "2026-12-25T02:00:15Z",
     "pre": true,
@@ -296553,7 +296731,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 413,
+   "stars": 412,
    "title": "Super Mario Bros. Wonder",
    "type": "Recompilation"
   },
@@ -296669,12 +296847,12 @@
    ],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T09:48:24Z",
+   "pushed": "2026-12-25T10:50:49Z",
    "release": {
-    "date": "2026-12-25T09:48:25Z",
+    "date": "2026-12-25T10:50:50Z",
     "pre": true,
-    "tag": "v0.4.4",
-    "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.4.4"
+    "tag": "v0.4.5",
+    "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.4.5"
    },
    "risk": null,
    "runsOn": [
@@ -296706,7 +296884,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 213,
+   "stars": 214,
    "title": "Super Mario Bros. Wonder (Wondershot)",
    "type": "Recompilation"
   },
@@ -297247,7 +297425,7 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2026-12-25T08:33:19Z",
+   "pushed": "2026-12-25T11:09:09Z",
    "release": {
     "date": "2026-11-23T23:15:40Z",
     "pre": false,
@@ -297286,7 +297464,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 773,
+   "stars": 774,
    "title": "Super Mario Galaxy (Nebula)",
    "type": "Decompilation"
   },
@@ -299232,12 +299410,12 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-23T00:23:34Z",
+   "pushed": "2026-12-25T10:42:43Z",
    "release": {
-    "date": "2026-12-08T20:16:09Z",
+    "date": "2026-12-25T10:42:43Z",
     "pre": false,
-    "tag": "v0.0.7",
-    "url": "https://github.com/mstan/SuperMarioRPGRecomp/releases/tag/v0.0.7"
+    "tag": "v0.0.8",
+    "url": "https://github.com/mstan/SuperMarioRPGRecomp/releases/tag/v0.0.8"
    },
    "risk": null,
    "runsOn": [
@@ -300558,12 +300736,12 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-25T06:11:01Z",
+   "pushed": "2026-12-25T10:42:45Z",
    "release": {
-    "date": "2026-12-25T06:11:02Z",
+    "date": "2026-12-25T10:42:46Z",
     "pre": false,
-    "tag": "v0.15.18",
-    "url": "https://github.com/mstan/SuperMarioWorldRecomp/releases/tag/v0.15.18"
+    "tag": "v0.15.19",
+    "url": "https://github.com/mstan/SuperMarioWorldRecomp/releases/tag/v0.15.19"
    },
    "risk": null,
    "runsOn": [
@@ -304447,7 +304625,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-25T08:40:42Z",
+   "pushed": "2026-12-25T10:51:58Z",
    "release": {
     "date": "2026-12-25T08:39:59Z",
     "pre": false,
@@ -307633,7 +307811,7 @@
    ],
    "cover": "https://cdn2.steamgriddb.com/grid/508a0810ce6b3ec8d0a72b24a85f3455.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/508a0810ce6b3ec8d0a72b24a85f3455.jpg",
-   "desc": "Build Tales of Hearts R (PS Vita, US 1.00) for PC from your own game files using Project Nativ. Windows installer and experimental Linux support.",
+   "desc": "Play Tales of Hearts R on your PC with higher resolution, up to 120 fps and custom textures",
    "features": [
     "dlc",
     "fsr",
@@ -307662,7 +307840,7 @@
    "planned": [],
    "platform": "PS Vita",
    "playable": true,
-   "pushed": "2026-12-25T00:55:53Z",
+   "pushed": "2026-12-25T11:25:08Z",
    "release": {
     "date": "2026-12-20T21:42:54Z",
     "pre": false,
@@ -307729,7 +307907,7 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2026-12-25T09:53:55Z",
+   "pushed": "2026-12-25T11:25:26Z",
    "release": {
     "date": "2026-12-25T09:00:54Z",
     "pre": false,
@@ -308714,7 +308892,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 0,
+   "stars": 1,
    "title": "Teenage Mutant Ninja Turtles (2003)",
    "type": "Recompilation"
   },
@@ -310973,12 +311151,12 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T10:10:48Z",
+   "pushed": "2026-12-25T10:44:21Z",
    "release": {
-    "date": "2026-12-25T09:37:05Z",
+    "date": "2026-12-25T10:52:27Z",
     "pre": false,
-    "tag": "v0.77.0",
-    "url": "https://github.com/Fuuzetsu/tenchu-native/releases/tag/v0.77.0"
+    "tag": "v0.77.1",
+    "url": "https://github.com/Fuuzetsu/tenchu-native/releases/tag/v0.77.1"
    },
    "risk": null,
    "runsOn": [
@@ -311635,7 +311813,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T10:01:54Z",
+   "pushed": "2026-12-25T11:04:32Z",
    "release": {
     "date": "2026-12-18T01:36:41Z",
     "pre": false,
@@ -320610,7 +320788,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 835,
+   "stars": 836,
    "title": "The Legend of Zelda: A Link to the Past",
    "type": "Decompilation"
   },
@@ -320969,7 +321147,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 5085,
+   "stars": 5086,
    "title": "The Legend of Zelda: A Link to the Past",
    "type": "Decompilation"
   },
@@ -325216,7 +325394,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 958,
+   "stars": 959,
    "title": "The Legend of Zelda: Ocarina of Time",
    "type": "Recompilation"
   },
@@ -327495,7 +327673,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 4536,
+   "stars": 4535,
    "title": "The Legend of Zelda: Ocarina of Time (Fritchii)",
    "type": "Decompilation"
   },
@@ -328523,7 +328701,7 @@
    "planned": [],
    "platform": "Game Boy Color",
    "playable": true,
-   "pushed": "2026-12-25T10:31:25Z",
+   "pushed": "2026-12-25T10:55:15Z",
    "release": {
     "date": "2026-12-17T21:45:16Z",
     "pre": false,
@@ -330758,7 +330936,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T06:59:53Z",
+   "pushed": "2026-12-25T10:46:53Z",
    "release": {
     "date": "2026-12-23T15:12:28Z",
     "pre": false,
@@ -330794,7 +330972,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 9427,
+   "stars": 9426,
    "title": "The Legend of Zelda: Tears of the Kingdom",
    "type": "Recompilation"
   },
@@ -331540,7 +331718,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 877,
+   "stars": 878,
    "title": "The Legend of Zelda: The Minish Cap",
    "type": "Decompilation"
   },
@@ -332002,7 +332180,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2026-12-25T10:17:22Z",
+   "pushed": "2026-12-25T11:21:04Z",
    "release": {
     "date": "2026-12-24T21:14:52Z",
     "pre": false,
@@ -332047,7 +332225,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 102,
+   "stars": 103,
    "title": "The Legend of Zelda: The Wind Waker",
    "type": "Recompilation"
   },
@@ -332846,9 +333024,9 @@
    "planned": [],
    "platform": "Wii U",
    "playable": true,
-   "pushed": "2026-12-25T00:04:30Z",
+   "pushed": "2026-12-25T10:53:07Z",
    "release": {
-    "date": "2026-12-24T20:51:22Z",
+    "date": "2026-12-25T10:53:07Z",
     "pre": true,
     "tag": "devel-build",
     "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
@@ -345176,7 +345354,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-24T21:58:02Z",
+   "pushed": "2026-12-25T10:54:49Z",
    "release": {
     "date": "2026-12-24T17:42:25Z",
     "pre": true,
@@ -345376,12 +345554,12 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T10:22:20Z",
+   "pushed": "2026-12-25T11:18:35Z",
    "release": {
-    "date": "2026-12-24T18:16:47Z",
+    "date": "2026-12-25T10:48:09Z",
     "pre": false,
-    "tag": "v0.9.16",
-    "url": "https://github.com/afsenovilla/Tombi-Decomp/releases/tag/v0.9.16"
+    "tag": "v0.9.16a",
+    "url": "https://github.com/afsenovilla/Tombi-Decomp/releases/tag/v0.9.16a"
    },
    "risk": null,
    "runsOn": [
@@ -348927,12 +349105,12 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T10:18:04Z",
+   "pushed": "2026-12-25T11:12:49Z",
    "release": {
-    "date": "2026-12-24T17:15:18Z",
+    "date": "2026-12-25T10:52:44Z",
     "pre": false,
-    "tag": "v0.3.7",
-    "url": "https://github.com/SomeoneIsWorking/psx-toy-story-2/releases/tag/v0.3.7"
+    "tag": "v0.3.8",
+    "url": "https://github.com/SomeoneIsWorking/psx-toy-story-2/releases/tag/v0.3.8"
    },
    "risk": null,
    "runsOn": [
@@ -351295,7 +351473,7 @@
    "planned": [],
    "platform": "N64",
    "playable": false,
-   "pushed": "2026-12-25T08:37:44Z",
+   "pushed": "2026-12-25T10:50:15Z",
    "release": null,
    "risk": null,
    "runsOn": [],
@@ -351359,7 +351537,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2026-12-25T08:43:05Z",
+   "pushed": "2026-12-25T10:43:11Z",
    "release": {
     "date": "2026-12-19T11:54:05Z",
     "pre": false,
@@ -352228,7 +352406,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 91,
+   "stars": 94,
    "title": "Twisted Metal (2012)",
    "type": "Recompilation"
   },
@@ -353936,7 +354114,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 2506,
+   "stars": 2505,
    "title": "Uncharted: The Nathan Drake Collection",
    "type": "Recompilation"
   },
@@ -354720,7 +354898,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-23T22:16:39Z",
+   "pushed": "2026-12-25T11:12:47Z",
    "release": {
     "date": "2026-12-22T16:56:59Z",
     "pre": true,
@@ -355890,7 +356068,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2026-12-25T07:40:21Z",
+   "pushed": "2026-12-25T11:09:41Z",
    "release": {
     "date": "2026-12-24T20:09:53Z",
     "pre": false,
@@ -356518,7 +356696,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T10:13:53Z",
+   "pushed": "2026-12-25T11:04:31Z",
    "release": {
     "date": "2026-12-24T19:48:09Z",
     "pre": false,
@@ -356592,7 +356770,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T10:13:53Z",
+   "pushed": "2026-12-25T11:04:31Z",
    "release": {
     "date": "2026-12-24T19:48:09Z",
     "pre": false,
@@ -365403,7 +365581,7 @@
    "planned": [],
    "platform": "PSP",
    "playable": true,
-   "pushed": "2026-12-25T08:52:35Z",
+   "pushed": "2026-12-25T11:19:18Z",
    "release": {
     "date": "2026-10-07T19:13:58Z",
     "pre": true,
@@ -366655,7 +366833,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-25T08:44:42Z",
+   "pushed": "2026-12-25T11:19:19Z",
    "release": {
     "date": "2026-12-24T09:42:11Z",
     "pre": false,
@@ -366934,7 +367112,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2026-12-25T09:09:39Z",
+   "pushed": "2026-12-25T11:02:11Z",
    "release": {
     "date": "2026-12-03T14:26:44Z",
     "pre": false,
@@ -372361,7 +372539,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2026-12-25T05:32:07Z",
+   "pushed": "2026-12-25T10:33:08Z",
    "release": {
     "date": "2026-12-23T06:06:43Z",
     "pre": false,

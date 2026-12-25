@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:28:05+00:00",
+ "generated": "2026-12-25T11:22:34+00:00",
  "projects": [
   {
    "ai": false,
@@ -848,6 +848,23 @@
    "pr": "egg-island-tri",
    "pre": false,
    "rel": "v1.0.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-15",
+   "d": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+   "g": "Adventure Island II",
+   "id": "db:davlink/egg-island",
+   "k": "davlink/egg-island",
+   "lc": "2026-12-15T02:02:21Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "egg-island",
+   "pre": false,
+   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -1926,34 +1943,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-22",
-   "d": "Experimental Unity presentation for AC1Recomp on Linux and Windows. Setup requires your own game discs.",
-   "g": "Armored Core",
-   "games": [
-    {
-     "platform": "PS1",
-     "title": "Armored Core: Project Phantasma"
-    },
-    {
-     "platform": "PS1",
-     "title": "Armored Core: Master of Arena"
-    }
-   ],
-   "id": "db:neonlightning/ac1recomp-unity",
-   "k": "neonlightning/ac1recomp-unity",
-   "lc": "2026-12-22T17:55:00Z",
-   "p": "PS1",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "AC1Recomp-Unity",
-   "pre": true,
-   "rel": "0.3.6",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-12-14",
    "d": "",
    "g": "Armored Core 2",
@@ -1989,27 +1978,20 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-12-19",
-   "d": "Unified native PC static recompilation of Armored Core 3 (SLUS-20435) and Silent Line: Armored Core (SLUS-20644)",
-   "g": "Armored Core 3",
-   "games": [
-    {
-     "platform": "PS2",
-     "title": "Silent Line: Armored Core"
-    }
-   ],
-   "id": "db:zexyen/layered",
-   "k": "zexyen/layered",
-   "lc": "2026-12-21T03:20:23Z",
-   "p": "PS2",
+   "ai": true,
+   "at": "2026-12-20",
+   "d": "Armored Core: For Answer native PC static recompilation port (ReXGlue v0.15.0) with D3D12 enhancements and Windows launcher - no game files included.",
+   "g": "Armored Core: For Answer",
+   "id": "db:fromsoftserve/acfa-recomp",
+   "k": "fromsoftserve/acfa-recomp",
+   "lc": "2026-12-20T08:53:34Z",
+   "p": "Xbox 360",
    "po": [
-    "Linux",
     "Windows"
    ],
-   "pr": "Layered",
+   "pr": "ACFA-Recomp",
    "pre": false,
-   "rel": "v0.3",
+   "rel": "v0.1.10",
    "t": "Recompilation"
   },
   {
@@ -2517,6 +2499,23 @@
    "pr": "ATV-Offroad-Fury-2-recomp",
    "pre": false,
    "rel": "Initial_Release",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "Auto Modellista (Xbox, 2003) recompiled to run natively on Windows: widescreen, up to 4x resolution, System Link LAN play, Xbox Live via Insignia, 7 languages. Bring your own disc.",
+   "g": "Auto Modellista",
+   "id": "db:dalves408/automodellista-recomp",
+   "k": "dalves408/automodellista-recomp",
+   "lc": "2026-11-30T17:47:29Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "automodellista-recomp",
+   "pre": false,
+   "rel": "v1.1.2",
    "t": "Recompilation"
   },
   {
@@ -11005,23 +11004,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-23",
-   "d": "Disgaea 3: Absence of Justice (PS3, BLES00452) - port nativo para Windows. Somente codigo-fonte.",
-   "g": "Disgaea 3: Absence of Justice",
-   "id": "db:luukasr1/disgaea3-absence-of-justice-recomp",
-   "k": "luukasr1/disgaea3-absence-of-justice-recomp",
-   "lc": "2026-12-23T10:58:44Z",
-   "p": "PS3",
-   "po": [
-    "Windows"
-   ],
-   "pr": "disgaea3-absence-of-justice-recomp",
-   "pre": false,
-   "rel": "1.5.1",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-12-19",
    "d": "Cars: native GameCube port (Linux), static recompilation with the TNRP method. Experimental; bring your own disc.",
@@ -18434,26 +18416,6 @@
    "pre": false,
    "rel": "v0.10.4-beta",
    "t": "Decompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-21",
-   "d": "Gran Turismo 4 Spec II support built on GT4 Revisited.",
-   "g": "Gran Turismo 4 Spec II",
-   "id": "db:sxdot/gt4-specii-revisited",
-   "k": "sxdot/gt4-specii-revisited",
-   "lc": "2026-12-18T19:41:54Z",
-   "p": "PS2",
-   "po": [
-    "Linux",
-    "Windows",
-    "Android",
-    "macOS"
-   ],
-   "pr": "GT4-SpecII-Revisited",
-   "pre": false,
-   "rel": "v1.1.1",
-   "t": "Recompilation"
   },
   {
    "ai": true,
@@ -41099,6 +41061,24 @@
    "pre": false,
    "rel": "v2.1.2",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-20",
+   "d": "Nightjar: Resident Evil 4 (GameCube) 100% native source port, byte-matching decompilation & standalone engine runtime for Android (32/64-bit), iOS (Metal), Windows, and Linux.",
+   "g": "Resident Evil 4",
+   "id": "db:st4rwhx/resident-evil-4-native-port",
+   "k": "st4rwhx/resident-evil-4-native-port",
+   "lc": "2026-11-20T02:55:11Z",
+   "p": "GameCube",
+   "po": [
+    "Windows",
+    "Android"
+   ],
+   "pr": "Resident-Evil-4-Native-Port",
+   "pre": false,
+   "rel": "nightly-20261204-2",
+   "t": "Decompilation"
   },
   {
    "ai": false,
