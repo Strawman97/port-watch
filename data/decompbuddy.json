@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:09:36+00:00",
+ "generated": "2026-12-26T17:39:38+00:00",
  "projects": [
   {
    "ai": false,
@@ -1100,25 +1100,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-07",
-   "d": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
-   "g": "Alex Kidd in Miracle World",
-   "id": "db:mr-finster/akmw40",
-   "k": "mr-finster/akmw40",
-   "lc": "2026-12-07T07:06:18Z",
-   "p": "Master System",
-   "po": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "akmw40",
-   "pre": false,
-   "rel": "v1.3.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-16",
    "d": "An unofficial native port of Alice: Madness Returns for Apple Silicon based on the Xbox 360 game",
    "g": "Alice: Madness Returns",
@@ -1374,23 +1355,6 @@
    "pr": "Alpines2k8Recomp",
    "pre": false,
    "rel": "v0.5.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-10-29",
-   "d": "Alter Echo (Xbox, 2003) statically recompiled to run natively on PC: Linux and Windows",
-   "g": "Alter Echo",
-   "id": "db:wnbdev/alter-echo-recomp",
-   "k": "wnbdev/alter-echo-recomp",
-   "lc": "2026-10-24T18:48:42Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Windows"
-   ],
-   "pr": "alter-echo-recomp",
-   "pre": false,
-   "rel": "v1.2.0",
    "t": "Recompilation"
   },
   {
@@ -1931,24 +1895,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-24",
-   "d": "Native PC port of Armored Core (PlayStation) built on the matching C decompilation with an SDL3/Vulkan PsyQ runtime.",
-   "g": "Armored Core",
-   "id": "db:aftonstjarna/armored-core-pc",
-   "k": "aftonstjarna/armored-core-pc",
-   "lc": "2026-12-24T13:41:54Z",
-   "p": "PS1",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "Armored-Core-PC",
-   "pre": false,
-   "rel": "v0.2.0",
-   "t": "Decompilation"
-  },
-  {
    "ai": false,
    "at": "2026-10-17",
    "d": "",
@@ -1974,6 +1920,34 @@
    "pr": "AC1Recomp",
    "pre": true,
    "rel": "0.2.18",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-22",
+   "d": "Experimental Unity presentation for AC1Recomp on Linux and Windows. Setup requires your own game discs.",
+   "g": "Armored Core",
+   "games": [
+    {
+     "platform": "PS1",
+     "title": "Armored Core: Project Phantasma"
+    },
+    {
+     "platform": "PS1",
+     "title": "Armored Core: Master of Arena"
+    }
+   ],
+   "id": "db:neonlightning/ac1recomp-unity",
+   "k": "neonlightning/ac1recomp-unity",
+   "lc": "2026-12-22T17:55:00Z",
+   "p": "PS1",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "AC1Recomp-Unity",
+   "pre": true,
+   "rel": "0.4.0",
    "t": "Recompilation"
   },
   {
@@ -2010,6 +1984,30 @@
    "pr": "Deimos",
    "pre": false,
    "rel": "v0.7",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-19",
+   "d": "Unified native PC static recompilation of Armored Core 3 (SLUS-20435) and Silent Line: Armored Core (SLUS-20644)",
+   "g": "Armored Core 3",
+   "games": [
+    {
+     "platform": "PS2",
+     "title": "Silent Line: Armored Core"
+    }
+   ],
+   "id": "db:zexyen/layered",
+   "k": "zexyen/layered",
+   "lc": "2026-12-21T03:20:23Z",
+   "p": "PS2",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Layered",
+   "pre": false,
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -3023,24 +3021,6 @@
   },
   {
    "ai": false,
-   "at": "2026-11-21",
-   "d": "Static recompilation of Barbie Horse Adventures: Wild Horse Rescue (original Xbox, 2003) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
-   "g": "Barbie Horse Adventures: Wild Horse Rescue",
-   "id": "db:qilin1066/barbiewildhorserescue--qilinrecomp",
-   "k": "qilin1066/barbiewildhorserescue--qilinrecomp",
-   "lc": "2026-11-28T15:05:57Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "BarbieWildHorseRescue--QilinRecomp",
-   "pre": false,
-   "rel": "v0.21.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-02",
    "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
    "g": "Baroque",
@@ -3325,23 +3305,6 @@
    "pr": "battletech",
    "pre": false,
    "rel": "v1.2",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-24",
-   "d": "Native PC port of Battletoads & Double Dragon (NES) that builds the game from your own ROM. Contains no Nintendo/Rare code or data.",
-   "g": "Battletoads & Double Dragon: The Ultimate Team",
-   "id": "db:ablindingnight/btdd-port",
-   "k": "ablindingnight/btdd-port",
-   "lc": "2026-12-01T18:07:44Z",
-   "p": "NES",
-   "po": [
-    "Windows"
-   ],
-   "pr": "btdd-port",
-   "pre": false,
-   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -3802,25 +3765,6 @@
    "pr": "BigRunRecomp",
    "pre": false,
    "rel": "v0.1.0",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-11-29",
-   "d": "",
-   "g": "Billy Hatcher and the Giant Egg",
-   "id": "db:qilin1066/billyhatcher--qilinrecomp",
-   "k": "qilin1066/billyhatcher--qilinrecomp",
-   "lc": "2026-12-02T08:07:02Z",
-   "p": "GameCube",
-   "po": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "BillyHatcher--QilinRecomp",
-   "pre": false,
-   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -4477,24 +4421,6 @@
   },
   {
    "ai": false,
-   "at": "2026-11-14",
-   "d": "Bloodborne (v1.09) on Windows & Linux with a decompiled C++20 graphics engine & direct Vulkan 1.3 renderer (built on bbport): native GLSL shaders, ~3–5 GB VRAM, draw batching/culling, in-game PC menus, DLSS 4.5 / FSR 4. Bring your own dump.",
-   "g": "Bloodborne",
-   "id": "db:lapothecary/bloodborne-pc-vulkan",
-   "k": "lapothecary/bloodborne-pc-vulkan",
-   "lc": "2026-11-13T11:20:44Z",
-   "p": "PS4",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "bloodborne-pc-vulkan",
-   "pre": false,
-   "rel": "v1.3.7",
-   "t": "Decompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-12-04",
    "d": "Windows port of Bloodborne, based on Awaken's LanternEngine, deadinside28's, Supermedo's and Mrsuss60's bbport and droogie's bbhost, with native Seamless co-op, randomizer and more tools.",
    "g": "Bloodborne",
@@ -4895,23 +4821,6 @@
   },
   {
    "ai": false,
-   "at": "2026-10-15",
-   "d": "Native Windows PC recompilation of Boom Boom Rocket for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
-   "g": "Boom Boom Rocket",
-   "id": "db:caiuscodes/boom-boom-rocket-xbla-pc-recomp",
-   "k": "caiuscodes/boom-boom-rocket-xbla-pc-recomp",
-   "lc": "2026-10-07T14:25:58Z",
-   "p": "Xbox 360",
-   "po": [
-    "Windows"
-   ],
-   "pr": "Boom-Boom-Rocket-XBLA-PC-Recomp",
-   "pre": false,
-   "rel": "v0.9.3",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-14",
    "d": "Static recompilation of Boom Boom Rocket for XBLA",
    "g": "Boom Boom Rocket",
@@ -5012,23 +4921,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-19",
-   "d": "Static recompilation of Breath of Fire (SNES) with snesrecomp. No ROM or game data included.",
-   "g": "Breath of Fire",
-   "id": "db:rages4calm/breathoffiresnesrecomp",
-   "k": "rages4calm/breathoffiresnesrecomp",
-   "lc": "2026-12-19T17:33:31Z",
-   "p": "SNES",
-   "po": [
-    "Windows"
-   ],
-   "pr": "BreathOfFireSNESRecomp",
-   "pre": false,
-   "rel": "v0.3.33",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-11-30",
    "d": "Native PC port of Breath of Fire: Dragon Quarter (PS2, SLUS-20499), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
@@ -5046,23 +4938,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-22",
-   "d": "Native PC port of Breath of Fire II (SNES, USA). Bring your own ROM.",
-   "g": "Breath of Fire II",
-   "id": "db:rages4calm/breathoffire2snesrecomp",
-   "k": "rages4calm/breathoffire2snesrecomp",
-   "lc": "2026-12-22T09:01:38Z",
-   "p": "SNES",
-   "po": [
-    "Windows"
-   ],
-   "pr": "BreathOfFire2SNESRecomp",
-   "pre": false,
-   "rel": "v0.5.1",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-11-21",
    "d": "PSX static recompilation of Breath of Fire III (EU) with 16:9 widescreen. No game data included.",
@@ -5077,6 +4952,23 @@
    "pr": "BreathOfFire3-Recomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-14",
+   "d": "A renovation of the 2001 Chinese PC port of Breath of Fire III",
+   "g": "Breath of Fire III",
+   "id": "db:kerokline/breathoffire3pcport",
+   "k": "kerokline/breathoffire3pcport",
+   "lc": "2026-10-15T23:55:40Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "BreathOfFire3PCPort",
+   "pre": true,
+   "rel": "v0.6.4-beta.6",
    "t": "Recompilation"
   },
   {
@@ -5400,25 +5292,6 @@
    "pr": "ReBuriki",
    "pre": false,
    "rel": "v0.1.9",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-01",
-   "d": "A project to statically recompile the original Xbox version of Burnout 3: Takedown (2004, Criterion Games / EA) into a native Windows 11 x86-64 executable.",
-   "g": "Burnout 3: Takedown",
-   "id": "db:apexjcl/burnout3-recomp",
-   "k": "apexjcl/burnout3-recomp",
-   "lc": "2026-11-28T01:26:45Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Windows",
-    "Linux",
-    "macOS"
-   ],
-   "pr": "burnout3-recomp",
-   "pre": false,
-   "rel": "v2026.12.3",
    "t": "Recompilation"
   },
   {
@@ -34217,6 +34090,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-02",
+   "d": "Need for Speed: Carbon Collector's Edition (Xbox 360) statically recompiled for PC with the ReXGlue SDK. Bring your own disc image.",
+   "g": "Need for Speed: Carbon Collector's Edition",
+   "id": "db:mkalkhoven-po/nfs-carbon-ce-recomp",
+   "k": "mkalkhoven-po/nfs-carbon-ce-recomp",
+   "lc": "2026-10-31T20:51:28Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "nfs-carbon-ce-recomp",
+   "pre": true,
+   "rel": "v0.751",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-27",
    "d": "The PS2 version of Need for Speed: Hot Pursuit 2, statically recompiled to run natively on Windows x64, built from your own disc. An AI-assisted project (Claude Code).",
@@ -34265,6 +34155,23 @@
    "pr": "nfshp2-macos",
    "pre": false,
    "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-13",
+   "d": "Need for Speed: Hot Pursuit 2 Blackbox version ported to Windows",
+   "g": "Need for Speed: Hot Pursuit 2",
+   "id": "db:zloikiller/nfshp2-port-win",
+   "k": "zloikiller/nfshp2-port-win",
+   "lc": "2026-11-11T04:32:41Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "nfshp2-port-win",
+   "pre": false,
+   "rel": "0.18",
    "t": "Recompilation"
   },
   {
@@ -42599,6 +42506,23 @@
    "pr": "RugratsParisRecomp",
    "pre": false,
    "rel": "v0.1.8",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "A native PC port of Rugrats: Search for Reptar for the PS1.",
+   "g": "Rugrats: Search for Reptar",
+   "id": "db:wbalmung/rugrats-search-for-reptar-recomp",
+   "k": "wbalmung/rugrats-search-for-reptar-recomp",
+   "lc": "2026-11-30T00:21:43Z",
+   "p": "PS1",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Rugrats-Search-for-Reptar-Recomp",
+   "pre": true,
+   "rel": "pre-release-8.1",
    "t": "Recompilation"
   },
   {
