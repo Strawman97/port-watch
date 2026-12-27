@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:39:38+00:00",
+ "generated": "2026-12-27T13:13:10+00:00",
  "projects": [
   {
    "ai": false,
@@ -1359,6 +1359,23 @@
   },
   {
    "ai": false,
+   "at": "2026-10-29",
+   "d": "Alter Echo (Xbox, 2003) statically recompiled to run natively on PC: Linux and Windows",
+   "g": "Alter Echo",
+   "id": "db:wnbdev/alter-echo-recomp",
+   "k": "wnbdev/alter-echo-recomp",
+   "lc": "2026-10-24T18:48:42Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows"
+   ],
+   "pr": "alter-echo-recomp",
+   "pre": false,
+   "rel": "v1.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-01",
    "d": "PSX static recompilation of Alundra (US) with 16:9 widescreen. No game data included.",
    "g": "Alundra",
@@ -1654,6 +1671,45 @@
   },
   {
    "ai": false,
+   "at": "2026-12-01",
+   "d": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy of the game.",
+   "g": "Animal Crossing: New Horizons",
+   "id": "db:nycolazs/projectdodo",
+   "k": "nycolazs/projectdodo",
+   "lc": "2026-11-30T23:46:23Z",
+   "p": "Switch",
+   "po": [
+    "Windows",
+    "macOS",
+    "Android",
+    "Linux"
+   ],
+   "pr": "ProjectDodo",
+   "pre": false,
+   "rel": "v0.13.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-03",
+   "d": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
+   "g": "Animal Crossing: New Horizons",
+   "id": "db:projecthorizons/horizons",
+   "k": "projecthorizons/horizons",
+   "lc": "2026-12-08T21:15:18Z",
+   "p": "Switch",
+   "po": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "pr": "Horizons",
+   "pre": false,
+   "rel": "v1.2.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-17",
    "d": " Launcher e instalador para PC do ACNL-Recomp - recompilacão estatica de Animal Crossing: New Leaf. Sem ROM ou assets",
    "g": "Animal Crossing: New Leaf",
@@ -1893,6 +1949,24 @@
    "pre": false,
    "rel": "v0.43",
    "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-24",
+   "d": "Native PC port of Armored Core (PlayStation) built on the matching C decompilation with an SDL3/Vulkan PsyQ runtime.",
+   "g": "Armored Core",
+   "id": "db:aftonstjarna/armored-core-pc",
+   "k": "aftonstjarna/armored-core-pc",
+   "lc": "2026-12-24T13:41:54Z",
+   "p": "PS1",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "Armored-Core-PC",
+   "pre": false,
+   "rel": "v0.2.0",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -3021,6 +3095,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-21",
+   "d": "Static recompilation of Barbie Horse Adventures: Wild Horse Rescue (original Xbox, 2003) to portable C++23 with Vulkan 1.3, for Windows, Linux and macOS. No game data included.",
+   "g": "Barbie Horse Adventures: Wild Horse Rescue",
+   "id": "db:qilin1066/barbiewildhorserescue--qilinrecomp",
+   "k": "qilin1066/barbiewildhorserescue--qilinrecomp",
+   "lc": "2026-11-28T15:05:57Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "BarbieWildHorseRescue--QilinRecomp",
+   "pre": false,
+   "rel": "v0.21.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-02",
    "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
    "g": "Baroque",
@@ -3305,6 +3397,23 @@
    "pr": "battletech",
    "pre": false,
    "rel": "v1.2",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-24",
+   "d": "Native PC port of Battletoads & Double Dragon (NES) that builds the game from your own ROM. Contains no Nintendo/Rare code or data.",
+   "g": "Battletoads & Double Dragon: The Ultimate Team",
+   "id": "db:ablindingnight/btdd-port",
+   "k": "ablindingnight/btdd-port",
+   "lc": "2026-12-01T18:07:44Z",
+   "p": "NES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "btdd-port",
+   "pre": false,
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -3765,6 +3874,25 @@
    "pr": "BigRunRecomp",
    "pre": false,
    "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-29",
+   "d": "",
+   "g": "Billy Hatcher and the Giant Egg",
+   "id": "db:qilin1066/billyhatcher--qilinrecomp",
+   "k": "qilin1066/billyhatcher--qilinrecomp",
+   "lc": "2026-12-02T08:07:02Z",
+   "p": "GameCube",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "BillyHatcher--QilinRecomp",
+   "pre": false,
+   "rel": "v0.6.0",
    "t": "Recompilation"
   },
   {
@@ -4421,6 +4549,24 @@
   },
   {
    "ai": false,
+   "at": "2026-11-14",
+   "d": "Bloodborne (v1.09) on Windows & Linux with a decompiled C++20 graphics engine & direct Vulkan 1.3 renderer (built on bbport): native GLSL shaders, ~3–5 GB VRAM, draw batching/culling, in-game PC menus, DLSS 4.5 / FSR 4. Bring your own dump.",
+   "g": "Bloodborne",
+   "id": "db:lapothecary/bloodborne-pc-vulkan",
+   "k": "lapothecary/bloodborne-pc-vulkan",
+   "lc": "2026-11-13T11:20:44Z",
+   "p": "PS4",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "bloodborne-pc-vulkan",
+   "pre": false,
+   "rel": "v1.3.7",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-12-04",
    "d": "Windows port of Bloodborne, based on Awaken's LanternEngine, deadinside28's, Supermedo's and Mrsuss60's bbport and droogie's bbhost, with native Seamless co-op, randomizer and more tools.",
    "g": "Bloodborne",
@@ -4821,6 +4967,23 @@
   },
   {
    "ai": false,
+   "at": "2026-10-15",
+   "d": "Native Windows PC recompilation of Boom Boom Rocket for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
+   "g": "Boom Boom Rocket",
+   "id": "db:caiuscodes/boom-boom-rocket-xbla-pc-recomp",
+   "k": "caiuscodes/boom-boom-rocket-xbla-pc-recomp",
+   "lc": "2026-10-07T14:25:58Z",
+   "p": "Xbox 360",
+   "po": [
+    "Windows"
+   ],
+   "pr": "Boom-Boom-Rocket-XBLA-PC-Recomp",
+   "pre": false,
+   "rel": "v0.9.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-14",
    "d": "Static recompilation of Boom Boom Rocket for XBLA",
    "g": "Boom Boom Rocket",
@@ -4921,6 +5084,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": true,
+   "at": "2026-12-19",
+   "d": "Static recompilation of Breath of Fire (SNES) with snesrecomp. No ROM or game data included.",
+   "g": "Breath of Fire",
+   "id": "db:rages4calm/breathoffiresnesrecomp",
+   "k": "rages4calm/breathoffiresnesrecomp",
+   "lc": "2026-12-19T17:33:31Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "BreathOfFireSNESRecomp",
+   "pre": false,
+   "rel": "v0.3.33",
+   "t": "Recompilation"
+  },
+  {
    "ai": false,
    "at": "2026-11-30",
    "d": "Native PC port of Breath of Fire: Dragon Quarter (PS2, SLUS-20499), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
@@ -4935,6 +5115,23 @@
    "pr": "Breath_Of_Fire_Dragon_Quarter_Recomp",
    "pre": false,
    "rel": "v0.2.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-12-22",
+   "d": "Native PC port of Breath of Fire II (SNES, USA). Bring your own ROM.",
+   "g": "Breath of Fire II",
+   "id": "db:rages4calm/breathoffire2snesrecomp",
+   "k": "rages4calm/breathoffire2snesrecomp",
+   "lc": "2026-12-22T09:01:38Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "BreathOfFire2SNESRecomp",
+   "pre": false,
+   "rel": "v0.5.1",
    "t": "Recompilation"
   },
   {
@@ -5292,6 +5489,25 @@
    "pr": "ReBuriki",
    "pre": false,
    "rel": "v0.1.9",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-01",
+   "d": "A project to statically recompile the original Xbox version of Burnout 3: Takedown (2004, Criterion Games / EA) into a native Windows 11 x86-64 executable.",
+   "g": "Burnout 3: Takedown",
+   "id": "db:apexjcl/burnout3-recomp",
+   "k": "apexjcl/burnout3-recomp",
+   "lc": "2026-11-28T01:26:45Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "pr": "burnout3-recomp",
+   "pre": false,
+   "rel": "v2026.12.3",
    "t": "Recompilation"
   },
   {
@@ -10735,6 +10951,24 @@
   },
   {
    "ai": false,
+   "at": "2026-10-13",
+   "d": "PC port of Digimon World 2 (PS1) built from the matching decomp. Needs your own disc image.",
+   "g": "Digimon World 2",
+   "id": "db:wyrelade/dw2-pc",
+   "k": "wyrelade/dw2-pc",
+   "lc": "2026-10-13T15:54:15Z",
+   "p": "PS1",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "DW2-PC",
+   "pre": false,
+   "rel": "v1.0.0-beta",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-17",
    "d": "Static recompilation of Digimon World 3 (PS1) for Windows, Linux and macOS. Widescreen, HD backgrounds, modern settings and gamepad support. Requires your own copy of the game.",
    "g": "Digimon World 3",
@@ -14243,6 +14477,23 @@
    "pr": "evil-dead-hail-to-the-king-recomp",
    "pre": false,
    "rel": "v0.1.1",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-09",
+   "d": "A highly WIP static recompilation of the Dreamcast version of Hail to the King/",
+   "g": "Evil Dead: Hail to the King",
+   "id": "db:killersheaven/hail-to-the-king-pc",
+   "k": "killersheaven/hail-to-the-king-pc",
+   "lc": "2026-11-07T14:12:02Z",
+   "p": "Dreamcast",
+   "po": [
+    "Windows"
+   ],
+   "pr": "hail-to-the-king-pc",
+   "pre": true,
+   "rel": "v0.14.0",
    "t": "Recompilation"
   },
   {
@@ -18868,24 +19119,6 @@
    "pr": "grand-theft-auto-mission-pack-1-london-1969-recomp",
    "pre": false,
    "rel": "v0.1.2",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-04",
-   "d": "Play the 2013 open-world classic natively on Android, AYN Thor, iPad and iPhone, built from your own Xbox 360 discs. Not an emulator.",
-   "g": "Grand Theft Auto V",
-   "id": "db:marcm0de/fivepocket",
-   "k": "marcm0de/fivepocket",
-   "lc": "2026-11-28T03:28:41Z",
-   "p": "Xbox 360",
-   "po": [
-    "Android",
-    "iOS"
-   ],
-   "pr": "FivePocket",
-   "pre": false,
-   "rel": "v1.3.0",
    "t": "Recompilation"
   },
   {
@@ -29232,24 +29465,6 @@
    "pr": "mpsrecomp",
    "pre": false,
    "rel": "v0.2.4",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-12-25",
-   "d": "AI-written static recompilation of Mario Party 1, 2 and 3 (N64, USA) as one game for PC: every board and minigame in one party. Bring your own ROMs.",
-   "g": "Mario Party Trinity: Recompiled",
-   "id": "db:n64hub/mario-party-trinity-recomp",
-   "k": "n64hub/mario-party-trinity-recomp",
-   "lc": "2026-12-25T10:46:13Z",
-   "p": "N64",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "mario-party-trinity-recomp",
-   "pre": false,
-   "rel": "v0.2.1",
    "t": "Recompilation"
   },
   {
