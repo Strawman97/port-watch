@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:13:10+00:00",
+ "generated": "2026-12-28T22:25:31+00:00",
  "projects": [
   {
    "ai": false,
@@ -233,6 +233,24 @@
    "pr": "1200-in-1-recomp",
    "pre": false,
    "rel": "v0.1.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-09",
+   "d": "",
+   "g": "18 Wheeler: American Pro Trucker",
+   "id": "db:qilin1066/18wheeler--qilinrecomp",
+   "k": "qilin1066/18wheeler--qilinrecomp",
+   "lc": "2026-12-10T14:15:39Z",
+   "p": "Arcade",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "18Wheeler--QilinRecomp",
+   "pre": false,
+   "rel": "v0.3.0",
    "t": "Recompilation"
   },
   {
@@ -1100,6 +1118,25 @@
   },
   {
    "ai": false,
+   "at": "2026-12-07",
+   "d": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
+   "g": "Alex Kidd in Miracle World",
+   "id": "db:mr-finster/akmw40",
+   "k": "mr-finster/akmw40",
+   "lc": "2026-12-07T07:06:18Z",
+   "p": "Master System",
+   "po": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "pr": "akmw40",
+   "pre": false,
+   "rel": "v1.3.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-11-16",
    "d": "An unofficial native port of Alice: Madness Returns for Apple Silicon based on the Xbox 360 game",
    "g": "Alice: Madness Returns",
@@ -1793,23 +1830,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-23",
-   "d": "Native PC port of Ape Escape 3 (PS2), built from the matching decompilation ae3-decomp. First test version: get it with the Open-Ape launcher. No game files included. Bring your own copy.",
-   "g": "Ape Escape 3",
-   "id": "db:open-ape/ae3-port",
-   "k": "open-ape/ae3-port",
-   "lc": "2026-12-23T12:09:25Z",
-   "p": "PS2",
-   "po": [
-    "Windows"
-   ],
-   "pr": "ae3-port",
-   "pre": true,
-   "rel": "v0.1.2",
-   "t": "Decompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-10-14",
    "d": "Apocalypse: Recompiled for windows",
    "g": "Apocalypse",
@@ -1951,24 +1971,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-24",
-   "d": "Native PC port of Armored Core (PlayStation) built on the matching C decompilation with an SDL3/Vulkan PsyQ runtime.",
-   "g": "Armored Core",
-   "id": "db:aftonstjarna/armored-core-pc",
-   "k": "aftonstjarna/armored-core-pc",
-   "lc": "2026-12-24T13:41:54Z",
-   "p": "PS1",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "Armored-Core-PC",
-   "pre": false,
-   "rel": "v0.2.0",
-   "t": "Decompilation"
-  },
-  {
    "ai": false,
    "at": "2026-10-17",
    "d": "",
@@ -2058,47 +2060,6 @@
    "pr": "Deimos",
    "pre": false,
    "rel": "v0.7",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-19",
-   "d": "Unified native PC static recompilation of Armored Core 3 (SLUS-20435) and Silent Line: Armored Core (SLUS-20644)",
-   "g": "Armored Core 3",
-   "games": [
-    {
-     "platform": "PS2",
-     "title": "Silent Line: Armored Core"
-    }
-   ],
-   "id": "db:zexyen/layered",
-   "k": "zexyen/layered",
-   "lc": "2026-12-21T03:20:23Z",
-   "p": "PS2",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "Layered",
-   "pre": false,
-   "rel": "v0.3.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-12-20",
-   "d": "Armored Core: For Answer native PC static recompilation port (ReXGlue v0.15.0) with D3D12 enhancements and Windows launcher - no game files included.",
-   "g": "Armored Core: For Answer",
-   "id": "db:fromsoftserve/acfa-recomp",
-   "k": "fromsoftserve/acfa-recomp",
-   "lc": "2026-12-20T08:53:34Z",
-   "p": "Xbox 360",
-   "po": [
-    "Windows"
-   ],
-   "pr": "ACFA-Recomp",
-   "pre": false,
-   "rel": "v0.1.11",
    "t": "Recompilation"
   },
   {
@@ -3936,40 +3897,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": true,
-   "at": "2026-12-22",
-   "d": "A recompilation of BC Rearmed for Xbox 360",
-   "g": "Bionic Commando Rearmed",
-   "id": "db:raddspencer/bionick",
-   "k": "raddspencer/bionick",
-   "lc": "2026-12-21T20:31:08Z",
-   "p": "Xbox 360",
-   "po": [
-    "Windows"
-   ],
-   "pr": "BioNick",
-   "pre": false,
-   "rel": "v1.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-11-10",
-   "d": "A recompilation of BC Rearmed 2 for Xbox 360",
-   "g": "Bionic Commando Rearmed 2",
-   "id": "db:raddspencer/bionick2",
-   "k": "raddspencer/bionick2",
-   "lc": "2026-11-09T23:31:37Z",
-   "p": "Xbox 360",
-   "po": [
-    "Windows"
-   ],
-   "pr": "BioNick2",
-   "pre": false,
-   "rel": "v1.1",
-   "t": "Recompilation"
-  },
-  {
    "ai": false,
    "at": "2026-12-24",
    "d": "Win, Lin, Android | Early Release",
@@ -5045,24 +4972,6 @@
    "pr": "MusashiRecomp",
    "pre": true,
    "rel": "v0.2.0-alpha-linux",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-07",
-   "d": "A Windows and Linux PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy",
-   "g": "Breakdown",
-   "id": "db:caiuscodes/breakdown-xbox-pc-recomp",
-   "k": "caiuscodes/breakdown-xbox-pc-recomp",
-   "lc": "2026-11-22T12:16:05Z",
-   "p": "Xbox (original)",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "Breakdown-Xbox-PC-Recomp",
-   "pre": false,
-   "rel": "v0.8.3",
    "t": "Recompilation"
   },
   {
@@ -15017,6 +14926,24 @@
    "pr": "Fatal-Frame-Collection-Android",
    "pre": false,
    "rel": "v0.1.4",
+   "t": "Recompilation"
+  },
+  {
+   "ai": true,
+   "at": "2026-10-14",
+   "d": "PC Port Of Fatal Frame 2 Based On AI Code Recreation",
+   "g": "Fatal Frame II: Crimson Butterfly",
+   "id": "db:mikompilation/miopan",
+   "k": "mikompilation/miopan",
+   "lc": "2026-10-06T20:55:23Z",
+   "p": "PS2",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "MioPan",
+   "pre": true,
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -44187,25 +44114,6 @@
    "pre": false,
    "rel": "v0.81.2",
    "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-25",
-   "d": "Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android, rebuilt from the original game's code. Needs your own disc. ",
-   "g": "Shadow of the Colossus",
-   "id": "db:awakening-of-mono/awakening-of-mono",
-   "k": "awakening-of-mono/awakening-of-mono",
-   "lc": "2026-12-25T03:24:08Z",
-   "p": "PS2",
-   "po": [
-    "Android",
-    "Linux",
-    "Windows"
-   ],
-   "pr": "awakening-of-mono",
-   "pre": false,
-   "rel": "v1.0.0",
-   "t": "Source Port"
   },
   {
    "ai": false,
