@@ -1,7 +1,7 @@
 {
   "format": "port-watch-overrides",
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "projects": {
     "0c0de/splatterhouse-decomp": {
       "_game": "Splatterhouse (2010)",
@@ -5389,6 +5389,14 @@
       "platform": "PS3",
       "type": "Recompilation",
       "pcRelease": "Never released on PC"
+    },
+    "dodoflump/k3xpc": {
+      "link": "https://github.com/dodoflump/K3XPC",
+      "title": "Killzone 3",
+      "platform": "PS3",
+      "type": "Recompilation",
+      "pcRelease": "Never released on PC",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files."
     },
     "donovanmontoya/pokemon-xd-decomp": {
       "link": "https://github.com/DonovanMontoya/pokemon-xd-decomp",
