@@ -745,9 +745,9 @@ def refresh_status(projects):
             time.sleep(0.5)
         except Exception as e:
             log("  %s: SourceForge couldn't be read (%s); keeping the previous result" % (k, e))
-    skipped = 0
+    skipped, limited = 0, 0
     for k in gl_keys:
-        if time.time() - RUN_START > OTHER_DEADLINE:
+        if time.time() - RUN_START > OTHER_DEADLINE or limited >= 2:   # GitLab is rate-limiting us: try again next run
             if k in repos: fresh[k] = repos[k]
             skipped += 1
             continue
@@ -756,8 +756,9 @@ def refresh_status(projects):
         except Exception as e:
             log("  %s: GitLab couldn't be read (%s); keeping the previous result" % (k, e))
             if k in repos: fresh[k] = repos[k]
+            limited = limited + 1 if "429" in str(e) else 0
     if skipped:
-        log("  time's up: %d GitLab projects keep their previous results" % skipped)
+        log("  %d GitLab projects keep their previous results until a later run" % skipped)
     for k, e in fresh.items():
         repos[k] = {x: v for x, v in e.items() if v is not None}
     tracked = set(keys)
