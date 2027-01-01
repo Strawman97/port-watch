@@ -452,6 +452,12 @@ def refresh_itch(projects):
 # ---------------------------------------------------------------- shared update checks
 GQL_URL = os.environ.get("PW_GQL_URL", "https://api.github.com/graphql")
 GITLAB_API = os.environ.get("PW_GITLAB_API", "https://gitlab.com/api/v4")
+# READMEs read per run, and the time (seconds since the run started) after which no more are started. A backlog
+# (after a change to the README analysis, or many new projects at once) then clears over a few runs instead of
+# pushing the job past its time limit, which used to lose the whole run's work.
+README_MAX = 300
+README_DEADLINE = 26 * 60
+RUN_START = time.time()
 README_NAMES = ["README.md", "readme.md", "Readme.md", "README.MD", "README", "README.markdown", "README.rst", "README.txt"]
 RELEASE_FIELDS = "tagName publishedAt createdAt isPrerelease url releaseAssets(first: 40) { nodes { name } }"
 
@@ -657,7 +663,27 @@ def refresh_status(projects):
                 e["readme"], e["manifest"], e["readmeLure"], e["shots"] = prev.get("readme"), prev.get("manifest"), prev.get("readmeLure"), prev.get("shots")
         time.sleep(0.5)
     log("  GitHub: %d of %d repos read, %d need their README read" % (len(fresh), len(gh_keys), len(changed)))
+    # new projects (never read) first, then the rest; whatever doesn't fit keeps its previous results until a later run
+    changed.sort(key=lambda k: "readme" in (repos.get(k) or {}))
+    later = changed[README_MAX:]
+    for k in later:
+        prev = repos.get(k) or {}
+        for f in ("readme", "manifest", "readmeLure", "shots"):
+            if f in prev:
+                fresh[k][f] = prev[f]
+    changed = changed[:README_MAX]
+    if later:
+        log("  reading %d READMEs this run; %d more wait for later runs" % (len(changed), len(later)))
     for i in range(0, len(changed), 15):
+        if time.time() - RUN_START > README_DEADLINE:
+            rest = changed[i:]
+            log("  time's up for READMEs: %d more wait for later runs" % len(rest))
+            for k in rest:
+                prev = repos.get(k) or {}
+                for f in ("readme", "manifest", "readmeLure", "shots"):
+                    if f in prev:
+                        fresh[k][f] = prev[f]
+            break
         batch = changed[i:i + 15]
         try:
             res = readme_batch(batch, token, {k: (fresh.get(k, {}).get("repo") or {}).get("full") or k for k in batch})
