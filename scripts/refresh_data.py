@@ -40,8 +40,15 @@ def http_get(url, headers=None, tries=3):
             if e.code == 404:
                 return None
             if e.code == 429 and attempt < tries - 1:
-                time.sleep(int(e.headers.get("Retry-After", "10")))
+                # never wait long: a big Retry-After (GitLab sends minutes to an hour) used to stall the whole run
+                try:
+                    wait = int(e.headers.get("Retry-After", "10"))
+                except ValueError:
+                    wait = 10
+                time.sleep(min(max(wait, 1), 20))
                 continue
+            if e.code == 429:
+                raise
             if attempt == tries - 1:
                 raise
         except urllib.error.URLError:
@@ -727,17 +734,30 @@ def refresh_status(projects):
                     if "shots" in prev:
                         fresh[k]["shots"] = prev["shots"]
         time.sleep(0.5)
+    OTHER_DEADLINE = README_DEADLINE + 6 * 60
+    log("  SourceForge and GitLab: %d projects" % (len(sf_keys) + len(gl_keys)))
     for k in sf_keys:
+        if time.time() - RUN_START > OTHER_DEADLINE:
+            if k in repos: fresh[k] = repos[k]
+            continue
         try:
             fresh[k] = sourceforge_status(k, repos.get(k) or {})
             time.sleep(0.5)
         except Exception as e:
             log("  %s: SourceForge couldn't be read (%s); keeping the previous result" % (k, e))
+    skipped = 0
     for k in gl_keys:
+        if time.time() - RUN_START > OTHER_DEADLINE:
+            if k in repos: fresh[k] = repos[k]
+            skipped += 1
+            continue
         try:
             fresh[k] = gitlab_status(k, repos.get(k) or {})
         except Exception as e:
             log("  %s: GitLab couldn't be read (%s); keeping the previous result" % (k, e))
+            if k in repos: fresh[k] = repos[k]
+    if skipped:
+        log("  time's up: %d GitLab projects keep their previous results" % skipped)
     for k, e in fresh.items():
         repos[k] = {x: v for x, v in e.items() if v is not None}
     tracked = set(keys)
