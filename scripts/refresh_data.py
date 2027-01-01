@@ -455,7 +455,7 @@ GITLAB_API = os.environ.get("PW_GITLAB_API", "https://gitlab.com/api/v4")
 # READMEs read per run, and the time (seconds since the run started) after which no more are started. A backlog
 # (after a change to the README analysis, or many new projects at once) then clears over a few runs instead of
 # pushing the job past its time limit, which used to lose the whole run's work.
-README_MAX = 300
+README_MAX = 150
 README_DEADLINE = 26 * 60
 RUN_START = time.time()
 README_NAMES = ["README.md", "readme.md", "Readme.md", "README.MD", "README", "README.markdown", "README.rst", "README.txt"]
@@ -522,6 +522,27 @@ def meta_batch(keys, token):
     return out
 
 
+class _Slow(Exception):
+    pass
+
+def _alarm(*_):
+    raise _Slow()
+
+def guarded(fn, text, *args, default=None, secs=10):
+    """Run one README check with a size cap and a time limit, so one odd README can't stall the whole run."""
+    import signal
+    text = text[:300000]
+    old = signal.signal(signal.SIGALRM, _alarm)
+    signal.alarm(secs)
+    try:
+        return fn(text, *args)
+    except _Slow:
+        log("    a README took over %ds for %s; skipped" % (secs, fn.__name__))
+        return default
+    finally:
+        signal.alarm(0)
+        signal.signal(signal.SIGALRM, old)
+
 def readme_batch(keys, token, full_names=None):
     full_names = full_names or {}
     parts = []
@@ -547,8 +568,10 @@ def readme_batch(keys, token, full_names=None):
                     break
                 except ValueError:
                     pass
-        out[k] = {"readme": A.analyze(text) if text else {"features": {}, "os": {}, "none": True}, "manifest": man,
-                  "readmeLure": A.lure_signals(text) if text else [], "shots": A.readme_shots(text, full_names.get(k) or k) if text else []}
+        none = {"features": {}, "os": {}, "none": True}
+        out[k] = {"readme": guarded(A.analyze, text, default=none) if text else none, "manifest": man,
+                  "readmeLure": guarded(A.lure_signals, text, default=[]) if text else [],
+                  "shots": guarded(A.readme_shots, text, full_names.get(k) or k, default=[]) if text else []}
     return out
 
 
@@ -685,6 +708,8 @@ def refresh_status(projects):
                         fresh[k][f] = prev[f]
             break
         batch = changed[i:i + 15]
+        if i and i % 60 == 0:
+            log("    READMEs: %d of %d read (%ds into the run)" % (i, len(changed), time.time() - RUN_START))
         try:
             res = readme_batch(batch, token, {k: (fresh.get(k, {}).get("repo") or {}).get("full") or k for k in batch})
         except Exception as e:
