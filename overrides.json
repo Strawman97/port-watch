@@ -71,7 +71,8 @@
     },
     "al4xdev/digimon-world-3-definitive-edition": {
       "title": "Digimon World 3",
-      "note": "Definitive Edition mod."
+      "note": "Definitive Edition mod.",
+      "hack": "Definitive Edition"
     },
     "alekszverr-jpg/cod3pc": {
       "_game": "Call of Duty 3",
@@ -172,6 +173,15 @@
       "_game": "Silent Hill: Book of Memories",
       "platform": "PS Vita"
     },
+    "arcanetech55/motionisland-nx": {
+      "title": "Wii Sports",
+      "games": [
+        {
+          "title": "Wii Sports Resort",
+          "platform": "Wii"
+        }
+      ]
+    },
     "arch61s/baroque-decomp": {
       "_game": "Baroque (2008)",
       "title": "Baroque (2008)"
@@ -197,9 +207,14 @@
       "hide": true,
       "hideNote": "Too niche and lacking cover art"
     },
+    "armsx2/armsx3": {
+      "hide": true,
+      "hideNote": "An emulator (RPCS3 for Android), not a port."
+    },
     "astromaddie/dk64-vr": {
       "title": "Donkey Kong 64",
-      "note": "VR version."
+      "note": "VR version.",
+      "hack": "VR"
     },
     "auricom79/openfpga-openice": {
       "title": "NHL Open Ice: 2 on 2 Challenge"
@@ -251,6 +266,12 @@
       "runsOn": [
         "Dreamcast"
       ]
+    },
+    "benglut/tombraider2recomp": {
+      "title": "Tomb Raider II: Starring Lara Croft"
+    },
+    "benglut/tombraider3recomp": {
+      "title": "Tomb Raider III: Adventures of Lara Croft"
     },
     "bigmak94/galaxyquest": {
       "title": "Super Mario Galaxy",
@@ -347,12 +368,58 @@
         {
           "title": "Pokémon Crystal Version",
           "platform": "Game Boy Color"
+        },
+        {
+          "title": "Pokémon FireRed Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon LeafGreen Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon Ruby Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon Sapphire Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon Emerald Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon HeartGold Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon SoulSilver Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon Black Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon White Version",
+          "platform": "DS"
         }
-      ]
+      ],
+      "note": "A LÖVE2D recreation of the engine; the DS games are newer."
     },
     "bugcoder00/farcryinstinctspredatorrecomp": {
       "_game": "Far Cry Instincts: Predator",
       "cover": "https://cdn2.steamgriddb.com/thumb/b22712201ddb18380ae2962f09db8005.jpg"
+    },
+    "buyukcaglar/desert-strike": {
+      "title": "Desert Strike: Return to the Gulf"
+    },
+    "buyukcaglar/wariolandre": {
+      "title": "Wario Land: Super Mario Land 3",
+      "platform": "Game Boy",
+      "hack": "Wario Land RE",
+      "note": "A graphics overhaul patch (IPS), not a port."
     },
     "caiuscodes/goldeneye-007-xbla-pc-recomp": {
       "_game": "Golden Eye 007",
@@ -385,6 +452,22 @@
     "chanseyisthebest/futari-nx": {
       "title": "Mushihimesama Futari"
     },
+    "chaostheory1075/infamous-ps5": {
+      "title": "inFAMOUS",
+      "games": [
+        {
+          "title": "inFAMOUS 2",
+          "platform": "PS3"
+        },
+        {
+          "title": "inFAMOUS: Festival of Blood",
+          "platform": "PS3"
+        }
+      ]
+    },
+    "chaostheory1075/sh-ps5": {
+      "title": "Stranglehold"
+    },
     "cheviman/simpsons-port": {
       "title": "The Simpsons Arcade Game",
       "note": "Two builds: The Simpsons Arcade Game (as it was) and Mr. Plow Edition (made for home)."
@@ -396,6 +479,10 @@
     },
     "chupathingyce/chupathingyce": {
       "title": "Halo: Combat Evolved"
+    },
+    "ciphernovaa/twine-pc": {
+      "hide": true,
+      "hideNote": "A fan remake, not a port."
     },
     "clearmoon247/kyujo-trilogy": {
       "title": "Pokémon Stadium",
@@ -433,9 +520,23 @@
         "Windows"
       ]
     },
+    "cricastrocoli/tp4droid": {
+      "title": "Top Gear",
+      "games": [
+        {
+          "title": "Top Gear 2",
+          "platform": "SNES"
+        },
+        {
+          "title": "Top Gear 3000",
+          "platform": "SNES"
+        }
+      ]
+    },
     "dahsidiabdallah/conkerbfdreloaded": {
       "title": "Conker's Bad Fur Day",
-      "note": "Conker's Bad Fur Day Reloaded mod."
+      "note": "Conker's Bad Fur Day Reloaded mod.",
+      "hack": "Reloaded"
     },
     "dalves408/mvsc2-recomp": {
       "title": "Marvel vs. Capcom 2: New Age of Heroes"
@@ -455,6 +556,9 @@
       "_game": "Heroes Lore 5: Covenant of Darkness",
       "platform": "Mobile",
       "cover": "https://www.betanews.net/imagedb/thumb/2011/0705/bf1dc013.jpg"
+    },
+    "davidptrssvea/outrun-2-sp-sdx-recomp": {
+      "title": "OutRun 2 SP"
     },
     "davidptrssvea/table-tennis-rockstar-pc": {
       "_game": "Rockstar Table Tennis",
@@ -507,8 +611,17 @@
       "platform": "PS1",
       "pcRelease": "Never released on PC"
     },
+    "designgears/xenosaga-redux": {
+      "title": "Xenosaga Episode I: Der Wille zur Macht"
+    },
     "designgears/xsg-i-decomp": {
       "title": "Xenosaga Episode I: Der Wille zur Macht"
+    },
+    "devoldschool/conkers-bfd-recomp": {
+      "title": "Conker's Bad Fur Day"
+    },
+    "devoldschool/conkers-bfd-recomp-ps": {
+      "title": "Conker's Bad Fur Day"
     },
     "devzer0d4y/mcx360-edition": {
       "_game": "Minecraft: Xbox 360 Edition",
@@ -537,6 +650,10 @@
     "djultra64/clayfighter64": {
       "_game": "ClayFighter 63⅓",
       "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Clay%20Fighter%2063%201-3%20%28USA%29.png"
+    },
+    "djultra64/umvc2": {
+      "title": "Marvel vs. Capcom 2: New Age of Heroes",
+      "hack": "Ultimate Marvel vs. Capcom 2"
     },
     "dodoflump/k2xpc": {
       "_game": "Killzone 2",
@@ -633,6 +750,10 @@
       "cover": "https://cdn2.steamgriddb.com/thumb/9f3c7d34f039deea6e0b444c8c8a3bbc.jpg",
       "groupCover": true
     },
+    "edremix/dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix": {
+      "hide": true,
+      "hideNote": "Citra-based (an emulator), not a port."
+    },
     "elanif/nestris": {
       "_game": "Tetris",
       "separate": true,
@@ -659,6 +780,43 @@
     },
     "emanuelcnjunior/doom-troopers-pc-recomp": {
       "title": "Doom Troopers"
+    },
+    "endprodukt/midv-recomp": {
+      "games": [
+        {
+          "title": "Cruis'n World",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Off Road Challenge",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Cruis'n Exotica",
+          "platform": "Arcade"
+        },
+        {
+          "title": "California Speed",
+          "platform": "Arcade"
+        },
+        {
+          "title": "San Francisco Rush: Extreme Racing",
+          "platform": "Arcade"
+        },
+        {
+          "title": "San Francisco Rush: The Rock",
+          "platform": "Arcade"
+        },
+        {
+          "title": "San Francisco Rush 2049",
+          "platform": "Arcade"
+        },
+        {
+          "title": "CART Fury: Championship Racing",
+          "platform": "Arcade"
+        }
+      ],
+      "note": "The three San Francisco Rush games and CART Fury are in beta."
     },
     "ensapra/champions-of-norrath": {
       "_game": "Champions of Norrath",
@@ -688,6 +846,10 @@
     "felipeprado0/spartanport": {
       "_game": "God of War III Remastered",
       "cover": "https://cdn2.steamgriddb.com/thumb/bc6a17604012da6895c1bacd28cdb9fa.jpg"
+    },
+    "flankrat/recomparch": {
+      "hide": true,
+      "hideNote": "A recompiler tool, not a port of one game."
     },
     "flintautocrat/opengoal-jak-pc-port": {
       "_game": "Jak and Daxter",
@@ -756,6 +918,47 @@
         }
       ]
     },
+    "ghrecomp/gh-recomp": {
+      "games": [
+        {
+          "title": "Guitar Hero: Warriors of Rock",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero: Metallica",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero II",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero: Aerosmith",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero World Tour",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero Smash Hits",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero 5",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Band Hero",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Guitar Hero: Van Halen",
+          "platform": "Xbox 360"
+        }
+      ],
+      "note": "Guitar Hero II, Aerosmith, World Tour, Smash Hits, 5, Band Hero and Van Halen are in beta."
+    },
     "gibletto/mvc2-naomi-dc": {
       "title": "Marvel vs. Capcom 2: New Age of Heroes"
     },
@@ -806,6 +1009,9 @@
         }
       ]
     },
+    "gtteancum/sunset-port-x": {
+      "title": "Sunset Riders"
+    },
     "gtteancum/vigilante-8-recomp": {
       "_game": "Vigilante 8 / Vigilante 8: 2nd Offense",
       "title": "Vigilante 8",
@@ -820,6 +1026,14 @@
       "_game": "Shadow of the Colossus",
       "platform": "PS4",
       "pcRelease": "Never released on PC"
+    },
+    "guilhermelobr/devilwithin-pc-port": {
+      "title": "Tekken 5",
+      "note": "Port of Devil Within, Tekken 5's story mode."
+    },
+    "gurecomp/suyu-gurecomp": {
+      "hide": true,
+      "hideNote": "A version of the Suyu emulator."
     },
     "gurekamdhillon/gd-melee-workspace": {
       "title": "Super Smash Bros. Melee"
@@ -865,6 +1079,9 @@
       "_game": "Valkyria Revolution",
       "cover": "https://cdn2.steamgriddb.com/thumb/3783b2997aa60fea365daf96a6754cf6.jpg"
     },
+    "heromachine/gunvalkyrie-recompilation": {
+      "title": "GunValkyrie"
+    },
     "herringway/earthbound": {
       "title": "EarthBound"
     },
@@ -887,6 +1104,10 @@
     "hubbydebs/nfs-nitro-ds-port": {
       "_game": "Need For Speed: Nitro",
       "platform": "DS"
+    },
+    "hyperboyfx/pinball-plus-gx": {
+      "hide": true,
+      "hideNote": "An emulator launcher (Genesis Plus GX core), not a port."
     },
     "iandrewjj/enchantedarmsrecomp": {
       "cover": "https://cdn2.steamgriddb.com/thumb/9e8c9d71241af98599b5b091823aa33f.jpg"
@@ -932,6 +1153,14 @@
     "ioritree/kyoei_toshi_pc": {
       "title": "Kyoei Toshi"
     },
+    "ipodtouch0218/nsmb-mariovsluigi": {
+      "title": "New Super Mario Bros.",
+      "hack": "Mario vs. Luigi",
+      "note": "A standalone fan remake of the DS game's Mario vs. Luigi mode."
+    },
+    "isaaki87/dq8-nativerecomp": {
+      "title": "Dragon Quest VIII: Journey of the Cursed King"
+    },
     "itch.io/almost-there-games/azimuth": {
       "_game": "Forza Horizon 2",
       "games": [
@@ -961,6 +1190,10 @@
       "platform": "Xbox (original)",
       "note": "Halo's multiplayer backported to the Nintendo 64."
     },
+    "jaludex/3ds-sparkingcomet": {
+      "hide": true,
+      "hideNote": "A fan demake for 3DS, not a port."
+    },
     "jayeldragon/paper-boat-android-port": {
       "title": "Paper Mario"
     },
@@ -982,6 +1215,55 @@
     "jmars125/xcx-recomp": {
       "_game": "Xenoblade Chronicles X: Definitive Edition",
       "cover": "https://cdn2.steamgriddb.com/thumb/cdbc3879830f9869766206c798af1645.jpg"
+    },
+    "jnoundu89/irem-arcade-collection-recomp": {
+      "games": [
+        {
+          "title": "Ninja Spirit",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Battle Chopper",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Legend of Hero Tonma",
+          "platform": "Arcade"
+        },
+        {
+          "title": "X Multiply",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Dragon Breed",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Hammerin' Harry",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Air Duel",
+          "platform": "Arcade"
+        },
+        {
+          "title": "In the Hunt",
+          "platform": "Arcade"
+        }
+      ]
+    },
+    "jnoundu89/rtype-collection-recomp": {
+      "title": "R-Type",
+      "games": [
+        {
+          "title": "R-Type II",
+          "platform": "Arcade"
+        },
+        {
+          "title": "R-Type Leo",
+          "platform": "Arcade"
+        }
+      ]
     },
     "jonathandc64/soulbrandt": {
       "_game": "Demon's Souls",
@@ -1033,6 +1315,28 @@
     "junior-jones/sailor-moon-another-story-snes-static-recomp": {
       "title": "Bishoujo Senshi Sailor Moon: Another Story"
     },
+    "jvsdm/meda2recore": {
+      "title": "Medabots: Metabee Version",
+      "games": [
+        {
+          "title": "Medabots: Rokusho Version",
+          "platform": "GBA"
+        }
+      ]
+    },
+    "k1ngst0m/bianca": {
+      "title": "Dragon Quest V: Hand of the Heavenly Bride",
+      "note": "The 2004 PS2 remake."
+    },
+    "kaito-shirakumo/project-oracion-seis-recompiled": {
+      "title": "Pokémon Omega Ruby",
+      "games": [
+        {
+          "title": "Pokémon Alpha Sapphire",
+          "platform": "3DS"
+        }
+      ]
+    },
     "kandowontu2/starfox-enhanced": {
       "title": "Star Fox"
     },
@@ -1056,7 +1360,9 @@
       "_game": "Guitar Hero: Warriors of Rock",
       "runsOn": [
         "PS3"
-      ]
+      ],
+      "title": "Guitar Hero: Warriors of Rock",
+      "hack": "WoR+"
     },
     "kevcar98/mpjrecomp": {
       "title": "Super Mario Party Jamboree"
@@ -1064,6 +1370,10 @@
     "khasinski/ridge-racer-type-4-pc": {
       "_game": "R4: Ridge Racer Type 4",
       "title": "R4: Ridge Racer Type 4"
+    },
+    "killersheaven/soul-edge-recomp": {
+      "title": "Soul Blade",
+      "note": "Soul Edge in Japan."
     },
     "kiltedkernel/cogbox-trilogy": {
       "_game": "Gears of War 3",
@@ -1076,7 +1386,9 @@
           "title": "Gears of War 2",
           "platform": "Xbox 360"
         }
-      ]
+      ],
+      "title": "Gears of War 3",
+      "hack": "COGBox Trilogy"
     },
     "kimb4ll/mcla-macos": {
       "title": "Midnight Club: Los Angeles"
@@ -1093,11 +1405,46 @@
     "kirby1237/parappatherapperrecomp": {
       "title": "PaRappa the Rapper"
     },
+    "kiridor123/fatal-project": {
+      "title": "Fatal Frame",
+      "note": "Project Zero in Europe."
+    },
     "kitaaaaaa/toarumajutsuvirtualon-recomp": {
       "cover": "https://imgs.search.brave.com/aY0JgZy2Ce4DBva15A-RLR6whTE42enIn8n6S9090Lo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ob3ds/b25ndG9iZWF0LmNv/bS9nYW1lcy82MDUw/N19BX0NlcnRhaW5f/TWFnaWNhbF9WaXJ0/dWFsLU9uLmpwZz93/aWR0aD03NjA"
     },
     "kitaaaaaa/vo-force-recomp": {
       "title": "Cyber Troopers Virtual-On"
+    },
+    "konfi1337/tony-hawks-xbox-collection-recomp": {
+      "title": "Tony Hawk's Pro Skater 3",
+      "games": [
+        {
+          "title": "Tony Hawk's Pro Skater 4",
+          "platform": "Xbox (original)"
+        },
+        {
+          "title": "Tony Hawk's Underground",
+          "platform": "Xbox (original)"
+        },
+        {
+          "title": "Tony Hawk's Underground 2",
+          "platform": "Xbox (original)"
+        },
+        {
+          "title": "Tony Hawk's American Wasteland",
+          "platform": "Xbox (original)"
+        }
+      ]
+    },
+    "kovrolin/yakuza-ps3-recomp": {
+      "title": "Yakuza",
+      "games": [
+        {
+          "title": "Yakuza 2",
+          "platform": "PS3"
+        }
+      ],
+      "note": "From the Japan-only PS3 release Ryu ga Gotoku 1 & 2 HD."
     },
     "larbaco/oot-native-linux": {
       "title": "The Legend of Zelda: Ocarina of Time (2026)",
@@ -1147,11 +1494,32 @@
     "lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-": {
       "title": "The Incredible Hulk: Ultimate Destruction"
     },
+    "lucasliet/battleship-remix": {
+      "title": "Super Smash Bros.",
+      "hack": "Smash Remix"
+    },
     "ludusregard/sbx-pc": {
       "title": "Import Tuner Challenge"
     },
     "ludusregard/sbx-recomp": {
       "title": "Import Tuner Challenge"
+    },
+    "luhaouyu/silenthillcollection-android": {
+      "games": [
+        {
+          "title": "Silent Hill 4: The Room",
+          "platform": "Xbox (original)"
+        },
+        {
+          "title": "Silent Hill 3",
+          "platform": "PS2"
+        },
+        {
+          "title": "Chaos Legion",
+          "platform": "PS2"
+        }
+      ],
+      "note": "Silent Hill 3 and Chaos Legion are recompiled from their PC versions."
     },
     "luisxl15/god-of-war-hd-collection": {
       "_game": "God of War Collection",
@@ -1443,11 +1811,23 @@
         {
           "title": "Fire Emblem: Fortune's Weave",
           "platform": "Switch 2"
+        },
+        {
+          "title": "Splatoon Raiders",
+          "platform": "Switch 2"
+        },
+        {
+          "title": "Super Mario Party Jamboree",
+          "platform": "Switch"
         }
       ],
       "gameCovers": {
         "Fire Emblem: Fortune's Weave": "https://cdn2.steamgriddb.com/thumb/5b5e26b3ca72e2f8ea8bf8bdea28d048.jpg"
       }
+    },
+    "mabec-games/top-spin-4-launcher": {
+      "hide": true,
+      "hideNote": "A launcher with the Xenia emulator built in, not a port."
     },
     "madelrandel-blip/nfsmw-recompiled": {
       "title": "Need for Speed: Most Wanted (2005)",
@@ -1638,6 +2018,14 @@
         {
           "title": "Monster Hunter 4 Ultimate",
           "platform": "3DS"
+        },
+        {
+          "title": "Monster Hunter 3 Ultimate",
+          "platform": "3DS"
+        },
+        {
+          "title": "Monster Hunter 2 (Dos)",
+          "platform": "PS2"
         }
       ]
     },
@@ -1704,6 +2092,10 @@
       ],
       "note": "These are the games playable so far; the plan covers about 27 Guitar Hero, Rock Band and DJ Hero games."
     },
+    "mcm190/dcberserk": {
+      "title": "Sword of the Berserk: Guts' Rage",
+      "note": "Berserk: Millennium Falcon Arc in Japan; English-patched."
+    },
     "megami-decomps/dds-decomp": {
       "_game": "Shin Megami Tensei: Digital Devil Saga",
       "games": [
@@ -1722,9 +2114,13 @@
       "hide": true,
       "hideNote": "C# bindings for libsm64, not a port"
     },
+    "meneerkrabs/brainage-eu-web": {
+      "title": "Brain Age: Train Your Brain in Minutes a Day!"
+    },
     "mercurialw0rld/rb3deluxe-pcport": {
       "title": "Rock Band 3",
-      "note": "Rock Band 3 Deluxe mod."
+      "note": "Rock Band 3 Deluxe mod.",
+      "hack": "Rock Band 3 Deluxe"
     },
     "metrist38/fefw-recomp": {
       "_game": "Fire Emblem: Fortune's Weave",
@@ -1734,6 +2130,10 @@
     "middleducky/hp-ps-xbox-recomp": {
       "_game": "Harry Potter and the Sorcerer's Stone",
       "title": "Harry Potter and the Sorcerer's Stone"
+    },
+    "mikermak/hotd2-vr": {
+      "hide": true,
+      "hideNote": "A Flycast (emulator) fork."
     },
     "miroslavdanutalexandru-alt/resistance-fall-of-man-recomp": {
       "_game": "Resistance: Fall of Man",
@@ -1765,7 +2165,8 @@
     },
     "moddedlonewolf/gta-vice-city-stories-reloaded-ps5": {
       "title": "Grand Theft Auto: Vice City Stories",
-      "note": "Vice City Stories Reloaded mod."
+      "note": "Vice City Stories Reloaded mod.",
+      "hack": "Reloaded"
     },
     "moesuito/gt4-staticrecomp": {
       "_game": "Gran Turismo 4",
@@ -1790,6 +2191,126 @@
     "mpolizel/dk3snesrecomp": {
       "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!"
     },
+    "mr-finster/miyoo64": {
+      "games": [
+        {
+          "title": "Mario Kart 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Diddy Kong Racing",
+          "platform": "N64"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time",
+          "platform": "N64"
+        },
+        {
+          "title": "GoldenEye 007",
+          "platform": "N64"
+        },
+        {
+          "title": "F-Zero X",
+          "platform": "N64"
+        },
+        {
+          "title": "Star Fox 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Paper Mario",
+          "platform": "N64"
+        },
+        {
+          "title": "Super Smash Bros.",
+          "platform": "N64"
+        },
+        {
+          "title": "Super Mario 64",
+          "platform": "N64"
+        },
+        {
+          "title": "The Legend of Zelda: Majora's Mask",
+          "platform": "N64"
+        },
+        {
+          "title": "Harvest Moon 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Banjo-Kazooie",
+          "platform": "N64"
+        },
+        {
+          "title": "Pilotwings 64",
+          "platform": "N64"
+        },
+        {
+          "title": "The New Tetris",
+          "platform": "N64"
+        },
+        {
+          "title": "Dr. Mario 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Doom 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Mario Party 3",
+          "platform": "N64"
+        },
+        {
+          "title": "Mega Man 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Pokémon Snap",
+          "platform": "N64"
+        },
+        {
+          "title": "Quest 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Wave Race 64",
+          "platform": "N64"
+        },
+        {
+          "title": "Kirby 64: The Crystal Shards",
+          "platform": "N64"
+        },
+        {
+          "title": "Yoshi's Story",
+          "platform": "N64"
+        },
+        {
+          "title": "Cruis'n USA",
+          "platform": "N64"
+        },
+        {
+          "title": "Star Wars Episode I: Racer",
+          "platform": "N64"
+        },
+        {
+          "title": "Rush 2: Extreme Racing USA",
+          "platform": "N64"
+        },
+        {
+          "title": "San Francisco Rush: Extreme Racing",
+          "platform": "N64"
+        },
+        {
+          "title": "Pokémon Stadium",
+          "platform": "N64"
+        },
+        {
+          "title": "StarCraft 64",
+          "platform": "N64"
+        }
+      ]
+    },
     "mrbaazzman/asphalt5-native": {
       "_game": "Asphalt 5 HD",
       "title": "Asphalt 5"
@@ -1797,6 +2318,15 @@
     "mrbaldymod/project-golden-lion": {
       "_game": "Medal of Honor: Frontline",
       "platform": "Xbox (original)"
+    },
+    "mrpinguimbr/littlebigplanethub": {
+      "games": [
+        {
+          "title": "LittleBigPlanet 2",
+          "platform": "PS3"
+        }
+      ],
+      "note": "LittleBigPlanet 2 is in progress; LittleBigPlanet 3 and Karting are planned."
     },
     "mstan/fireredleafgreenrecomp": {
       "_game": "Pokémon FireRed and LeafGreen",
@@ -1861,11 +2391,27 @@
       "title": "Dinosaur Planet",
       "cover": "https://cdn2.steamgriddb.com/thumb/11738c383581f80d010ca13ac005d763.jpg"
     },
+    "n64hub/mario-party-trinity-recomp": {
+      "title": "Mario Party",
+      "games": [
+        {
+          "title": "Mario Party 2",
+          "platform": "N64"
+        },
+        {
+          "title": "Mario Party 3",
+          "platform": "N64"
+        }
+      ],
+      "note": "Mario Party 1, 2 and 3 combined into one game."
+    },
     "n64hub/rush-2049-recomp": {
       "title": "San Francisco Rush 2049"
     },
     "naegoxdev/sm64-scratch": {
-      "title": "Super Mario 64"
+      "title": "Super Mario 64",
+      "hide": true,
+      "hideNote": "A fan demake in Scratch, not a port."
     },
     "nawaf-al-hussain/tenkaichi3decomp": {
       "_game": "Dragon Ball Z: Budokai Tenkaichi 3",
@@ -2020,6 +2566,9 @@
       ],
       "note": "Fork of typex2-recomp with online play and more games."
     },
+    "noamcelermajer/novahd_sc": {
+      "title": "N.O.V.A. Near Orbit Vanguard Alliance"
+    },
     "novapowers0/dbz-budokai-1-hd-collection": {
       "_game": "Dragon Ball Z: Budokai HD Collection",
       "cover": "https://cdn2.steamgriddb.com/thumb/d29cbe5ceb0a45d87a1050e9a1718255.jpg",
@@ -2103,6 +2652,9 @@
     "omegakatana92/super-dimension-fortress-macross-scrambled-valkyrie-recomp": {
       "_game": "Super Dimension Fortress Macross: Scrambled Valkyrie",
       "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Choujikuu%20Yousai%20Macross%20-%20Scrambled%20Valkyrie%20%28Japan%29%20%28En%29.png"
+    },
+    "omegakatana92/super-mario-land-3-wario-land-recomp-": {
+      "title": "Wario Land: Super Mario Land 3"
     },
     "one-piece-unlimited-cruise-episode-1/opuc1-recomp": {
       "title": "One Piece: Unlimited Cruise 1 - The Treasure Beneath the Waves"
@@ -2274,6 +2826,10 @@
         {
           "title": "Chaos Breaker",
           "platform": "Arcade"
+        },
+        {
+          "title": "Persona 4 Arena",
+          "platform": "Arcade"
         }
       ]
     },
@@ -2289,6 +2845,26 @@
       "_game": "Super Mario World",
       "separate": true,
       "note": "Hummer Team's unlicensed NES remake, not the SNES game"
+    },
+    "pantarei1983/cobrasplendente": {
+      "games": [
+        {
+          "title": "Fighting Wu-Shu 2nd!",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Racing Jam",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Racing Jam: Chapter II",
+          "platform": "Arcade"
+        },
+        {
+          "title": "Thrill Drive",
+          "platform": "Arcade"
+        }
+      ]
     },
     "papand7/battlefield-1943-bc-recompilation": {
       "title": "Battlefield 1943",
@@ -2336,7 +2912,8 @@
           "platform": "N64"
         }
       ],
-      "note": "Ocarina of Time + Majora's Mask combo randomizer."
+      "note": "Ocarina of Time + Majora's Mask combo randomizer.",
+      "hack": "Red Ship Blue Ship"
     },
     "pepperbelly01/rs3-xberecomp": {
       "_game": "Tom Clancy's Rainbow Six 3",
@@ -2445,6 +3022,11 @@
     "rages4calm/earthbound-companion": {
       "title": "Earthbound"
     },
+    "rages4calm/earthboundbeginningssnesrecomp": {
+      "title": "EarthBound Beginnings",
+      "hack": "EarthBound Beginnings Remake",
+      "platform": "NES"
+    },
     "randomno/pinball-decomp": {
       "_game": "3D Pinball for Windows - Space Cadet",
       "cover": "https://cdn2.steamgriddb.com/thumb/098b8b9f44bbbc0db5aff108ef93a0e2.jpg"
@@ -2512,6 +3094,13 @@
       "platform": "Wii",
       "pcRelease": "Never released on PC"
     },
+    "recomprando/mmrecomprando": {
+      "title": "The Legend of Zelda: Majora's Mask",
+      "hack": "Recomprando"
+    },
+    "relifted/mostwanted-recomp": {
+      "title": "Need for Speed: Most Wanted (2005)"
+    },
     "remakergamee/rush2049-original-pc": {
       "title": "San Francisco Rush 2049"
     },
@@ -2564,9 +3153,26 @@
     "rubble-za/caligo-chaser-dx": {
       "cover": "https://media.senscritique.com/media/000000132467/300/caligo_chaser.png"
     },
+    "rugaliz/final-fantasy-x-x-2-aerugo": {
+      "title": "Final Fantasy X",
+      "games": [
+        {
+          "title": "Final Fantasy X-2",
+          "platform": "PS2"
+        }
+      ],
+      "note": "Based on the HD Remaster."
+    },
+    "rustygraham/brainage-decomp-multiplayer": {
+      "title": "Brain Age: Train Your Brain in Minutes a Day!"
+    },
     "sacrappy/heylisten": {
       "title": "The Legend of Zelda: Ocarina of Time (2026)",
       "platform": "Switch 2"
+    },
+    "saieno/ff6-hd2d": {
+      "title": "Final Fantasy VI",
+      "hack": "HD-2D"
     },
     "sal063/ace-combat-3-static-recompilation": {
       "_game": "Ace Combat 3",
@@ -2576,6 +3182,20 @@
       "_game": "FIFA Street",
       "title": "FIFA Street (2012)",
       "note": "The 2012 Xbox 360 game, not the 2005 original"
+    },
+    "sanicslopball/sonicadvtrilogysuper": {
+      "title": "Sonic Advance",
+      "games": [
+        {
+          "title": "Sonic Advance 2",
+          "platform": "GBA"
+        },
+        {
+          "title": "Sonic Advance 3",
+          "platform": "GBA"
+        }
+      ],
+      "note": "Adds super forms and widescreen."
     },
     "santibros/spiderman2-2004-nx": {
       "title": "Spider-Man 2",
@@ -2632,6 +3252,10 @@
     "sethlikepie/gow2hd-windows": {
       "title": "God of War II"
     },
+    "shadynightinteractive/ultimate-no-mercy": {
+      "title": "WWF No Mercy",
+      "hack": "Ultimate No Mercy"
+    },
     "shagg88/athelas": {
       "_game": "The Lord of the Rings: The Return of the King",
       "games": [
@@ -2664,7 +3288,7 @@
           "platform": "Xbox 360"
         },
         {
-          "title": "Gears of War: Judgement",
+          "title": "Gears of War: Judgment",
           "platform": "Xbox 360"
         },
         {
@@ -2701,7 +3325,9 @@
     },
     "simon3sarkis/killzone-hd-pc-recomp": {
       "_game": "Killzone HD",
-      "cover": "https://cdn2.steamgriddb.com/thumb/cd97a1b65a03e2c63c60ad12db864b38.jpg"
+      "cover": "https://cdn2.steamgriddb.com/thumb/cd97a1b65a03e2c63c60ad12db864b38.jpg",
+      "title": "Killzone",
+      "note": "Killzone HD, the 2012 PS3 remaster."
     },
     "simon3sarkis/resistance-fall-of-man-pc-recomp": {
       "_game": "Resistance: Fall of Man",
@@ -2766,9 +3392,16 @@
         {
           "title": "Pokémon SoulSilver",
           "platform": "DS"
+        },
+        {
+          "title": "Pokémon Diamond",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon Pearl",
+          "platform": "DS"
         }
-      ],
-      "note": "Diamond and Pearl will be added when their decompilation is finished."
+      ]
     },
     "sonsegajp/hwder": {
       "title": "Hyrule Warriors"
@@ -2780,7 +3413,8 @@
           "title": "The Legend of Zelda: Majora's Mask",
           "platform": "N64"
         }
-      ]
+      ],
+      "hack": "Mergeship"
     },
     "sonsegajp/pokerecomp": {
       "title": "Pokémon FireRed Version",
@@ -2848,6 +3482,10 @@
         {
           "title": "Code One Dispatch",
           "platform": "Arcade"
+        },
+        {
+          "title": "Jurassic Park III",
+          "platform": "Arcade"
         }
       ]
     },
@@ -2859,6 +3497,10 @@
           "platform": "Xbox 360"
         }
       ]
+    },
+    "stephenjayakar/fe8-ui": {
+      "hide": true,
+      "hideNote": "An emulator frontend (libmGBA), not a port."
     },
     "sts78721/sunhound": {
       "cover": "https://cdn2.steamgriddb.com/thumb/da8dbda3a42ff0ddc61f20d97e4ac07c.jpg",
@@ -2888,6 +3530,9 @@
     "t3chnolog1c/sacredfire": {
       "_game": "Crash Team Racing: Nitro-Fueled",
       "platform": "PS4"
+    },
+    "tangerineturtle1/faceship": {
+      "title": "Super Mario Galaxy 2"
     },
     "tangerineturtle1/nx2navi": {
       "_game": "The Legend of Zelda: Ocarina of Time (2026)",
@@ -3120,8 +3765,15 @@
       "title": "11 Eyes: CrossOver",
       "cover": "https://cdn2.steamgriddb.com/thumb/93a35b33416c6e9b75958795edeeb75a.png"
     },
+    "thepunisher9543-spec/n1njagaid3nnes": {
+      "hide": true,
+      "hideNote": "An emulator launcher (jsnes core), not a port."
+    },
     "therealchosen8ball/spongebob-s-truth-or-square-recomp": {
       "title": "SpongeBob's Truth or Square"
+    },
+    "therunaway5/phase-distorter": {
+      "title": "EarthBound"
     },
     "theshmupdev/terra-diver-enhanced-edition": {
       "title": "Soukyugurentai",
@@ -3339,7 +3991,8 @@
           "title": "Mass Effect",
           "platform": "Xbox 360"
         }
-      ]
+      ],
+      "title": "Dragon Age: Origins"
     },
     "undecuple/project-pyrrhus": {
       "_game": "Killzone 2",
@@ -3356,8 +4009,49 @@
         {
           "title": "Pokémon Crystal Version",
           "platform": "Game Boy Color"
+        },
+        {
+          "title": "Pokémon Red Version",
+          "platform": "Game Boy"
+        },
+        {
+          "title": "Pokémon Blue Version",
+          "platform": "Game Boy"
+        },
+        {
+          "title": "Pokémon Yellow Version",
+          "platform": "Game Boy"
+        },
+        {
+          "title": "Pokémon FireRed Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon Emerald Version",
+          "platform": "GBA"
+        },
+        {
+          "title": "Pokémon Platinum",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon HeartGold Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon SoulSilver Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon Black Version",
+          "platform": "DS"
+        },
+        {
+          "title": "Pokémon White Version",
+          "platform": "DS"
         }
-      ]
+      ],
+      "note": "Game Boy and Game Boy Color games are stable; FireRed and Emerald are alpha; the DS games are pre-alpha."
     },
     "unkn0wnali4n/toot-r": {
       "title": "The Legend of Zelda: Ocarina of Time (2026)",
@@ -3398,7 +4092,8 @@
     },
     "vistalargagames/wwf-no-mercy-quest-3-standalone-": {
       "title": "WWF No Mercy",
-      "note": "VR version for Meta Quest 3."
+      "note": "VR version for Meta Quest 3.",
+      "hack": "VR"
     },
     "voerasdotcom/swsh-recomp": {
       "title": "Pokémon Sword",
@@ -3433,6 +4128,10 @@
       "_game": "King's Field II",
       "title": "King's Field III (1996)",
       "region": "Japan"
+    },
+    "vr4all-standalone/survivor2-code-veronica-vr": {
+      "hide": true,
+      "hideNote": "Based on the Flycast emulator."
     },
     "vs-sr-dev/pc-ragnarokodysseyace": {
       "_game": "Ragnarok Odyssey ACE",
@@ -3477,9 +4176,21 @@
     "waterbury/heartlight-md": {
       "title": "Heartlight"
     },
+    "wesliede/anotherletsgorecomp": {
+      "title": "Pokémon: Let's Go, Pikachu!",
+      "games": [
+        {
+          "title": "Pokémon: Let's Go, Eevee!",
+          "platform": "Switch"
+        }
+      ]
+    },
     "whompay/godfatherreborn": {
       "_game": "The Godfather: The Don's Edition",
       "cover": "https://cdn2.steamgriddb.com/thumb/2e597528e055514007a781e74fcdf816.jpg"
+    },
+    "willem525/mq3recomp": {
+      "title": "Disney's Magical Quest 3 Starring Mickey & Donald"
     },
     "wivi514/dead_rising_2_case_west_xenon_recomp": {
       "_game": "Dead Rising 2: Case West",
@@ -3510,6 +4221,22 @@
       "_game": "Spider-Man",
       "cover": "https://cdn2.steamgriddb.com/thumb/ab54ae2145b66c0c6400e21f850f4aec.jpg",
       "title": "Spider-Man (2002)"
+    },
+    "xenosagaport/xenosaga-trilogy-port": {
+      "games": [
+        {
+          "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
+          "platform": "PS2"
+        },
+        {
+          "title": "Xenosaga Episode III: Also sprach Zarathustra",
+          "platform": "PS2"
+        }
+      ]
+    },
+    "xflipperkast/angrybirdsas_nx": {
+      "hide": true,
+      "hideNote": "A port of an Android game to Switch, not a console game on PC."
     },
     "xiondigital/emblemweave": {
       "_game": "Fire Emblem: Fortune's Weave",
@@ -3597,6 +4324,15 @@
     },
     "zestydevy/smash64r": {
       "title": "Super Smash Bros."
+    },
+    "zexyen/venide": {
+      "title": "Armored Core V",
+      "games": [
+        {
+          "title": "Armored Core: Verdict Day",
+          "platform": "PS3"
+        }
+      ]
     },
     "zippingrocks/destroy-all-humans-2005-static-recompilation": {
       "title": "Destroy All Humans! (2005)"
@@ -5754,7 +6490,9 @@
       "platform": "3DS",
       "type": "Recompilation",
       "pcRelease": "Never released on PC",
-      "description": "Metroid: Samus Returns as a single-screen PC game, built on the Azahar 3DS emulator. Bring your own dump."
+      "description": "Metroid: Samus Returns as a single-screen PC game, built on the Azahar 3DS emulator. Bring your own dump.",
+      "hide": true,
+      "hideNote": "Built on the Azahar 3DS emulator, not a port."
     },
     "gminustwo/red_two": {
       "link": "https://github.com/gminustwo/red_two",
@@ -6652,6 +7390,14 @@
         {
           "title": "Monster Hunter 4 Ultimate",
           "platform": "3DS"
+        },
+        {
+          "title": "Monster Hunter 3 Ultimate",
+          "platform": "3DS"
+        },
+        {
+          "title": "Monster Hunter 2 (Dos)",
+          "platform": "PS2"
         }
       ]
     },
@@ -7303,7 +8049,8 @@
       "platform": "PS1",
       "type": "",
       "pcRelease": "Also on PC (console version ported)",
-      "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking."
+      "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
+      "hack": "Modern Edition"
     },
     "sabishii-bit/gauntlet-dark-legacy-pc-port": {
       "link": "https://github.com/sabishii-bit/Gauntlet-Dark-Legacy-PC-Port",
@@ -7498,15 +8245,15 @@
       "description": "COGBox: a launcher plus native PC recompilations of the four Xbox 360 Gears of War games. Main repository on GitHub, mirrored on GitLab and SourceForge.",
       "games": [
         {
-          "title": "Gears of War",
-          "platform": "Xbox 360"
-        },
-        {
           "title": "Gears of War 3",
           "platform": "Xbox 360"
         },
         {
           "title": "Gears of War: Judgment",
+          "platform": "Xbox 360"
+        },
+        {
+          "title": "Gears of War",
           "platform": "Xbox 360"
         }
       ],
@@ -7568,12 +8315,13 @@
     },
     "simon3sarkis/killzone-hd-pc-recomp": {
       "link": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp",
-      "title": "Killzone HD",
+      "title": "Killzone",
       "platform": "PS3",
       "type": "Recompilation",
       "pcRelease": "Never released on PC",
       "cover": "https://cdn2.steamgriddb.com/thumb/cd97a1b65a03e2c63c60ad12db864b38.jpg",
-      "description": "Killzone HD (2012, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included."
+      "description": "Killzone HD (2012, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+      "note": "Killzone HD, the 2012 PS3 remaster."
     },
     "simon3sarkis/resistance-fall-of-man-pc-recomp": {
       "link": "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp",
