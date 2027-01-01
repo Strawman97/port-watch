@@ -19,7 +19,7 @@
   "xess": "XeSS"
  },
  "format": "port-watch-catalog",
- "generated": "2027-01-01T23:14:52Z",
+ "generated": "2027-01-01T23:24:21Z",
  "projects": [
   {
    "archived": false,
@@ -5848,7 +5848,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2027-01-01T22:32:59Z",
+   "pushed": "2027-01-01T23:10:09Z",
    "release": {
     "date": "2026-12-28T18:23:45Z",
     "pre": false,
@@ -11272,8 +11272,11 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar4qui.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar4qv8.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Another%20Code_%20R%20-%20A%20Journey%20into%20Lost%20Memories%20%28Europe%29.png",
    "coverThumb": "",
    "desc": "Unofficial native port of Another Code: R (Wii, 2009) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game.",
    "features": [
@@ -11281,7 +11284,10 @@
    ],
    "firstSeen": "2026-12-30",
    "games": [],
-   "genres": [],
+   "genres": [
+    "Adventure",
+    "Point-and-click"
+   ],
    "hack": "",
    "k": "olivergrosche/another-code-r-port",
    "link": "https://github.com/olivergrosche/another-code-r-port",
@@ -11305,15 +11311,30 @@
     "Android"
    ],
    "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
+   "series": [
+    "Trace Memory"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/c2b00869b78ac7a80a4cf5f60dd728e2.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/4cefe7c7083cf416b7d3cf7bd5cb8153.jpg",
+    "icon": "https://cdn2.steamgriddb.com/icon/129b8a294ade36534889cd0553f3e86a.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/40cb9f2ff30f26a410c5af6b22b7b80b.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/78d6ca97529869ca3670879e4e8f5e6a.png"
+   },
    "shots": {
-    "original": [],
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/hui6gjdf2gau9shusrxi.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/jk6ru20ptna13uzrcavz.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dkr3kztojibw0axdasor.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/p7eeyzifdbkwbrkwzq1j.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bla8808ivyruzhbbdnj7.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tex9gxqwiasuwm0fnpxu.jpg"
+    ],
     "port": []
    },
    "source": "Decomp Buddy",
    "stars": 2,
-   "title": "Another Code: R",
+   "title": "Another Code: R - A Journey into Lost Memories",
    "type": "Recompilation"
   },
   {
@@ -19478,7 +19499,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2027-01-01T22:15:58Z",
+   "pushed": "2027-01-01T23:10:50Z",
    "release": {
     "date": "2026-10-30T01:30:47Z",
     "pre": false,
@@ -19949,6 +19970,72 @@
    "source": "Port Watch",
    "stars": 273,
    "title": "Banjo-Kazooie: Nuts & Bolts",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar7us.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Banjo-Tooie%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Kazooie ported to Tooie",
+   "features": [],
+   "firstSeen": "2026-12-30",
+   "games": [],
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Platformer",
+    "Quiz"
+   ],
+   "hack": "KazooieTooie",
+   "k": "mirddes/kazooietooie",
+   "link": "https://github.com/mirddes/KazooieTooie",
+   "mirrors": [],
+   "note": "Banjo-Kazooie rebuilt in Banjo-Tooie.",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "N64",
+   "playable": true,
+   "pushed": "2026-12-29T11:21:26Z",
+   "release": {
+    "date": "2026-12-29T11:21:27Z",
+    "pre": false,
+    "tag": "v0.0.79",
+    "url": "https://github.com/mirddes/KazooieTooie/releases/tag/v0.0.79"
+   },
+   "risk": null,
+   "runsOn": [
+    "Windows"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Banjo-Kazooie",
+    "Banjo & Kazooie"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/92072878dd6bcea843fb557598077392.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/5c34dc67a4178be566ff98512d6721d5.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/be027802089f254b812afd4f8cd5937e.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/000c076c390a4c357313fca29e390ece.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/e6c2499a1ed8c47929d6680094dd4d3e.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ppgznqe4touixq64rhud.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/rm3ze6fnbbqloeeeotlk.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/giegccj6e1d5oypo8axo.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/mu3lsau8aupgqnlcvw4s.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/hi05yhdynudxzyvwbyll.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/kgsvg9uwcbtkq145jqhp.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 16,
+   "title": "Banjo-Tooie",
    "type": "Recompilation"
   },
   {
@@ -39156,63 +39243,6 @@
   {
    "archived": false,
    "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Open-source Rust engine & mod launcher for Carnivores 2, Ice Age, and MEE mods with automatic mod merging. Native on Windows, Linux, Android, 3DS, Wii U & VR. The Launcher also supports the assistance in making mods for MEE, C2RS and addons for the original game",
-   "features": [
-    "kbm",
-    "mods",
-    "online",
-    "res"
-   ],
-   "firstSeen": "2026-12-30",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "isaiahboland-dotcom/c2rs-hunter-engine",
-   "link": "https://github.com/isaiahboland-dotcom/C2RS-Hunter-Engine",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "Wii U",
-   "playable": true,
-   "pushed": "2026-12-31T17:25:21Z",
-   "release": {
-    "date": "2026-12-31T02:36:36Z",
-    "pre": false,
-    "tag": "v1.0.0",
-    "url": "https://github.com/isaiahboland-dotcom/C2RS-Hunter-Engine/releases/tag/v1.0.0"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows",
-    "Linux",
-    "Android",
-    "Steam Deck"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": [
-     "https://raw.githubusercontent.com/isaiahboland-dotcom/C2RS-Hunter-Engine/HEAD/assets/features/launcher-mods.png",
-     "https://raw.githubusercontent.com/isaiahboland-dotcom/C2RS-Hunter-Engine/HEAD/assets/platform-comparison/pc.png",
-     "https://raw.githubusercontent.com/isaiahboland-dotcom/C2RS-Hunter-Engine/HEAD/assets/platform-comparison/android.png",
-     "https://raw.githubusercontent.com/isaiahboland-dotcom/C2RS-Hunter-Engine/HEAD/assets/platform-comparison/3ds.png",
-     "https://raw.githubusercontent.com/isaiahboland-dotcom/C2RS-Hunter-Engine/HEAD/assets/platform-comparison/wiiu.png"
-    ]
-   },
-   "source": "Decomp Buddy",
-   "stars": 3,
-   "title": "C2RS Hunter Engine",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
    "cover": "https://cdn2.steamgriddb.com/grid/547e8abaf07ab700950df4b6073a3744.png",
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/547e8abaf07ab700950df4b6073a3744.jpg",
    "desc": "",
@@ -52631,7 +52661,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2026-12-27T14:35:41Z",
+   "pushed": "2027-01-01T23:17:59Z",
    "release": {
     "date": "2026-12-21T01:37:48Z",
     "pre": false,
@@ -66518,7 +66548,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2027-01-01T23:08:52Z",
+   "pushed": "2027-01-01T23:17:52Z",
    "release": {
     "date": "2026-12-28T13:10:47Z",
     "pre": false,
@@ -66591,7 +66621,7 @@
    ],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2027-01-01T23:08:52Z",
+   "pushed": "2027-01-01T23:17:52Z",
    "release": {
     "date": "2026-12-28T13:10:47Z",
     "pre": false,
@@ -70862,7 +70892,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 735,
+   "stars": 736,
    "title": "Demon's Souls",
    "type": "Recompilation"
   },
@@ -71101,7 +71131,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 702,
+   "stars": 703,
    "title": "Demon's Souls",
    "type": "Recompilation"
   },
@@ -71337,7 +71367,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 735,
+   "stars": 736,
    "title": "Demon's Souls (Soulbrandt)",
    "type": "Recompilation"
   },
@@ -89164,7 +89194,7 @@
    ],
    "platform": "DS",
    "playable": true,
-   "pushed": "2027-01-01T16:47:25Z",
+   "pushed": "2027-01-01T23:15:38Z",
    "release": {
     "date": "2026-12-30T14:02:03Z",
     "pre": false,
@@ -89720,7 +89750,7 @@
    "planned": [],
    "platform": "3DS",
    "playable": true,
-   "pushed": "2026-12-27T18:26:19Z",
+   "pushed": "2027-01-01T23:18:12Z",
    "release": {
     "date": "2026-12-27T18:44:08Z",
     "pre": false,
@@ -91320,7 +91350,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 458,
+   "stars": 459,
    "title": "Drakengard 3 (Drakengard 3 Recompiled)",
    "type": "Recompilation"
   },
@@ -99173,7 +99203,7 @@
    ],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2027-01-01T21:49:32Z",
+   "pushed": "2027-01-01T23:15:53Z",
    "release": {
     "date": "2026-10-22T04:26:39Z",
     "pre": true,
@@ -104293,7 +104323,7 @@
    "planned": [],
    "platform": "PSP",
    "playable": true,
-   "pushed": "2027-01-01T22:43:27Z",
+   "pushed": "2027-01-01T23:18:38Z",
    "release": {
     "date": "2027-01-01T20:24:39Z",
     "pre": true,
@@ -113099,6 +113129,81 @@
    ],
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Fire%20Emblem%20-%20Path%20of%20Radiance%20%28USA%2C%20Canada%29.png",
    "coverThumb": "",
+   "desc": "Native PC port of Fire Emblem: Path of Radiance (macOS, Linux, Windows) built from the decompilation. Source only, no game data.",
+   "features": [
+    "aa",
+    "kbm",
+    "mods",
+    "online",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2027-01-01",
+   "games": [],
+   "genres": [
+    "Fantasy",
+    "RPG",
+    "Strategy",
+    "Tactics"
+   ],
+   "hack": "",
+   "k": "cenzo239/radiant-path-the-mad-king",
+   "link": "https://github.com/Cenzo239/radiant-path-the-mad-king",
+   "mirrors": [],
+   "note": "",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "GameCube",
+   "playable": true,
+   "pushed": "2027-01-01T21:36:52Z",
+   "release": {
+    "date": "2027-01-01T16:17:21Z",
+    "pre": false,
+    "tag": "v1.0.1",
+    "url": "https://github.com/Cenzo239/radiant-path-the-mad-king/releases/tag/v1.0.1"
+   },
+   "risk": null,
+   "runsOn": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Fire Emblem"
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/010036f8916f9feae80f97a35b101f1d.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/cfa258af990f9cb188d36ddb5c6eb650.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/349f36aa789af083b8e26839bd498af9.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/2fd07f875ca298ebc205bb8a54bcd506.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/0b96d81f0494fde5428c7aea243c9157.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/tyopqpbs3htu6tqkp4uv.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/luemg2l322zgfousn8km.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/galyl9bxgohwsqny1qm0.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/qwcazvnx8mzxbkwgyf5j.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/smapwcx5wjqnr1mzb07f.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/fqaduoiqcenijazckt2b.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 13,
+   "title": "Fire Emblem: Path of Radiance",
+   "type": "Decompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/rjsvkmafd1zdpimjdmyv.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/uflarttts5ycjbei56eq.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Fire%20Emblem%20-%20Path%20of%20Radiance%20%28USA%2C%20Canada%29.png",
+   "coverThumb": "",
    "desc": "Decompilation of Fire Emblem Path of Radiance, with PC port using Aurora",
    "features": [
     "aa",
@@ -116079,7 +116184,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 276,
+   "stars": 277,
    "title": "Forza Horizon 2 (FH2 Recompiled)",
    "type": "Recompilation"
   },
@@ -122836,7 +122941,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 393,
+   "stars": 394,
    "title": "Ghost of Yōtei",
    "type": "Compatibility layer"
   },
@@ -126591,12 +126696,12 @@
    ],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2027-01-01T23:10:25Z",
+   "pushed": "2027-01-01T23:10:54Z",
    "release": {
-    "date": "2027-01-01T04:38:56Z",
+    "date": "2027-01-01T23:10:55Z",
     "pre": false,
-    "tag": "v0.2.3",
-    "url": "https://github.com/paulocesarjesus2016-crypto/GOD-OF-WAR-3-RECOMP/releases/tag/v0.2.3"
+    "tag": "v0.2.4",
+    "url": "https://github.com/paulocesarjesus2016-crypto/GOD-OF-WAR-3-RECOMP/releases/tag/v0.2.4"
    },
    "risk": null,
    "runsOn": [
@@ -132639,7 +132744,7 @@
    "planned": [],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2027-01-01T17:46:39Z",
+   "pushed": "2027-01-01T23:18:31Z",
    "release": {
     "date": "2026-12-31T09:29:10Z",
     "pre": false,
@@ -132757,7 +132862,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 201,
+   "stars": 202,
    "title": "Gran Turismo 4 (GT4 R-Spec)",
    "type": "Decompilation"
   },
@@ -132899,7 +133004,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 201,
+   "stars": 202,
    "title": "Gran Turismo 4 Spec II",
    "type": "Recompilation"
   },
@@ -132944,7 +133049,7 @@
    ],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2027-01-01T22:18:17Z",
+   "pushed": "2027-01-01T23:14:43Z",
    "release": {
     "date": "2027-01-01T05:59:51Z",
     "pre": false,
@@ -132954,7 +133059,8 @@
    "risk": null,
    "runsOn": [
     "Windows",
-    "Linux"
+    "Linux",
+    "Steam Deck"
    ],
    "runsOnFrom": "release",
    "series": [
@@ -135115,7 +135221,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2027-01-01T23:03:29Z",
+   "pushed": "2027-01-01T23:15:58Z",
    "release": {
     "date": "2026-12-21T22:16:24Z",
     "pre": false,
@@ -155808,7 +155914,7 @@
    "planned": [],
    "platform": "PS3",
    "playable": true,
-   "pushed": "2027-01-01T18:10:07Z",
+   "pushed": "2027-01-01T23:10:46Z",
    "release": {
     "date": "2026-12-01T15:04:07Z",
     "pre": false,
@@ -156078,7 +156184,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 239,
+   "stars": 240,
    "title": "inFAMOUS",
    "type": "Recompilation"
   },
@@ -162545,7 +162651,7 @@
    "planned": [],
    "platform": "Xbox (original)",
    "playable": true,
-   "pushed": "2027-01-01T23:05:56Z",
+   "pushed": "2027-01-01T23:09:56Z",
    "release": {
     "date": "2026-12-24T19:56:35Z",
     "pre": false,
@@ -165723,49 +165829,6 @@
    "source": "Port Watch",
    "stars": 6,
    "title": "Kartia: The Word of Fate",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Kazooie ported to Tooie",
-   "features": [],
-   "firstSeen": "2026-12-30",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "mirddes/kazooietooie",
-   "link": "https://github.com/mirddes/KazooieTooie",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "N64",
-   "playable": true,
-   "pushed": "2026-12-29T11:21:26Z",
-   "release": {
-    "date": "2026-12-29T11:21:27Z",
-    "pre": false,
-    "tag": "v0.0.79",
-    "url": "https://github.com/mirddes/KazooieTooie/releases/tag/v0.0.79"
-   },
-   "risk": null,
-   "runsOn": [
-    "Windows"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 16,
-   "title": "KazooieTooie",
    "type": "Recompilation"
   },
   {
@@ -175169,7 +175232,10 @@
    "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Legacy%20of%20Kain%20-%20Soul%20Reaver%20%28USA%29.png",
    "coverThumb": "",
    "desc": "Open source PC port of Soul Reaver, which reincorporates originally planned features for the game.",
-   "features": [],
+   "features": [
+    "kbm",
+    "single"
+   ],
    "firstSeen": "2026-11-21",
    "games": [],
    "genres": [
@@ -175188,7 +175254,7 @@
    "planned": [],
    "platform": "PS1",
    "playable": true,
-   "pushed": "2027-01-01T19:14:13Z",
+   "pushed": "2027-01-01T23:15:35Z",
    "release": {
     "date": "2027-01-01T13:58:34Z",
     "pre": true,
@@ -182172,7 +182238,7 @@
    "planned": [],
    "platform": "Dreamcast",
    "playable": true,
-   "pushed": "2027-01-01T22:51:18Z",
+   "pushed": "2027-01-01T23:13:32Z",
    "release": {
     "date": "2027-01-01T02:24:39Z",
     "pre": true,
@@ -187226,7 +187292,7 @@
    "planned": [],
    "platform": "3DS",
    "playable": true,
-   "pushed": "2026-12-29T17:47:40Z",
+   "pushed": "2027-01-01T23:18:09Z",
    "release": {
     "date": "2026-12-29T18:07:02Z",
     "pre": false,
@@ -187449,10 +187515,10 @@
    "playable": true,
    "pushed": "2027-01-01T23:04:34Z",
    "release": {
-    "date": "2027-01-01T15:56:34Z",
+    "date": "2027-01-01T23:10:29Z",
     "pre": false,
-    "tag": "v0.1.15",
-    "url": "https://github.com/meandmydawgcoco-collab/superstar-saga-pc/releases/tag/v0.1.15"
+    "tag": "v0.1.16",
+    "url": "https://github.com/meandmydawgcoco-collab/superstar-saga-pc/releases/tag/v0.1.16"
    },
    "risk": null,
    "runsOn": [
@@ -187484,6 +187550,113 @@
    "source": "Awesome Decomp Games",
    "stars": 18,
    "title": "Mario & Luigi: Superstar Saga + Bowser's Minions (Superstar Saga PC)",
+   "type": "Recompilation"
+  },
+  {
+   "archived": false,
+   "art": [
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar2o3a.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_1080p/ar2o3e.jpg"
+   ],
+   "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Party%20%28USA%29.png",
+   "coverThumb": "",
+   "desc": "Unofficial native Nintendo Switch port of Mario Party Trinity: Recompiled. Bring your own ROMs.",
+   "features": [
+    "aspect",
+    "hfr",
+    "kbm",
+    "mods",
+    "online",
+    "res",
+    "tex"
+   ],
+   "firstSeen": "2027-01-01",
+   "games": [
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar2eg3.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar2o3d.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Party%202%20%28USA%29.png",
+     "platform": "N64",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/c7a45163eda01f63ab1ddb70d0f086fe.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/18df51b97ccd68128e994804f3eccc87.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/779efbd24d5a7e37ce8dc93e7c04d572.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/7bb7a62681a8a0f94ab424b06d172ca3.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/fd4c60e065083a53c3f3be98df24bf44.png"
+     },
+     "title": "Mario Party 2"
+    },
+    {
+     "art": [
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar2o3i.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_1080p/ar21zd.jpg"
+     ],
+     "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Party%203%20%28USA%29.png",
+     "platform": "N64",
+     "sgdb": {
+      "capsule": "https://cdn2.steamgriddb.com/grid/5529e315db37fe1e54be2e67a06a07f5.png",
+      "hero": "https://cdn2.steamgriddb.com/hero/5eed2924bb4dd16357ee68f6c160befa.png",
+      "icon": "https://cdn2.steamgriddb.com/icon/d1c373ab1570cfb9a7dbb53c186b37a2.png",
+      "logo": "https://cdn2.steamgriddb.com/logo/6a37887d2b55c87ad45dabf3ceb968b0.png",
+      "wide": "https://cdn2.steamgriddb.com/grid/c480540d4e8c0cf7ad03ba949e3a5280.png"
+     },
+     "title": "Mario Party 3"
+    }
+   ],
+   "genres": [
+    "Card & board",
+    "Party",
+    "Quiz"
+   ],
+   "hack": "",
+   "k": "belacmu/mario-party-trinity-nx",
+   "link": "https://github.com/belacmu/mario-party-trinity-nx",
+   "mirrors": [],
+   "note": "Switch port of Mario Party Trinity: Recompiled (Mario Party 1, 2 and 3 as one game).",
+   "nsfw": false,
+   "pcRelease": "",
+   "planned": [],
+   "platform": "N64",
+   "playable": true,
+   "pushed": "2027-01-01T21:36:54Z",
+   "release": {
+    "date": "2027-01-01T21:36:55Z",
+    "pre": false,
+    "tag": "v0.2.42",
+    "url": "https://github.com/belacmu/mario-party-trinity-nx/releases/tag/v0.2.42"
+   },
+   "risk": null,
+   "runsOn": [
+    "Switch"
+   ],
+   "runsOnFrom": "release",
+   "series": [
+    "Mario Party",
+    "Super Mario",
+    "Mario Bros."
+   ],
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/3c490f9f5813cb310f1dd3a68d752852.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/baa67ffe986af10906830246751f8246.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/4c27cea8526af8cfee3be5e183ac9605.png",
+    "logo": "https://cdn2.steamgriddb.com/logo/03fcd68e5673f08be96d2b6bb5be8261.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/9aad2ccc9f08f1592e10a15a46af8dee.png"
+   },
+   "shots": {
+    "original": [
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xrnkwpylp4qv6tnrdcb9.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/raw4xjo66da2auaxgrmi.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/yyghyxjdouwvbzdhbddf.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/u96ocnssuyzdyrgb4gc6.jpg",
+     "https://images.igdb.com/igdb/image/upload/t_screenshot_big/mxcx2iwmelvwormzkyl0.jpg"
+    ],
+    "port": []
+   },
+   "source": "Decomp Buddy",
+   "stars": 0,
+   "title": "Mario Party",
    "type": "Recompilation"
   },
   {
@@ -189083,57 +189256,6 @@
    "source": "Awesome Decomp Games",
    "stars": 38,
    "title": "Mario Party Superstars (SuperstarsRecomp)",
-   "type": "Recompilation"
-  },
-  {
-   "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Unofficial native Nintendo Switch port of Mario Party Trinity: Recompiled. Bring your own ROMs.",
-   "features": [
-    "aspect",
-    "hfr",
-    "kbm",
-    "mods",
-    "online",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2027-01-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "belacmu/mario-party-trinity-nx",
-   "link": "https://github.com/belacmu/mario-party-trinity-nx",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "N64",
-   "playable": true,
-   "pushed": "2027-01-01T21:36:54Z",
-   "release": {
-    "date": "2027-01-01T21:36:55Z",
-    "pre": false,
-    "tag": "v0.2.42",
-    "url": "https://github.com/belacmu/mario-party-trinity-nx/releases/tag/v0.2.42"
-   },
-   "risk": null,
-   "runsOn": [
-    "Switch"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 0,
-   "title": "Mario Party Trinity: Recompiled",
    "type": "Recompilation"
   },
   {
@@ -202703,7 +202825,7 @@
     ]
    },
    "source": "Awesome Decomp Games",
-   "stars": 422,
+   "stars": 423,
    "title": "Metal Slug (GunRun)",
    "type": "Recompilation"
   },
@@ -211526,7 +211648,7 @@
    "planned": [],
    "platform": "3DS",
    "playable": true,
-   "pushed": "2027-01-01T23:08:45Z",
+   "pushed": "2027-01-01T23:13:42Z",
    "release": {
     "date": "2027-01-01T23:06:46Z",
     "pre": true,
@@ -212103,7 +212225,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 220,
+   "stars": 221,
    "title": "Monster Hunter Freedom Unite",
    "type": "Recompilation"
   },
@@ -235541,15 +235663,15 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 92,
+   "stars": 93,
    "title": "OutRun 2 SP",
    "type": "Recompilation"
   },
   {
    "archived": false,
    "art": [],
-   "cover": "",
-   "coverThumb": "",
+   "cover": "https://cdn2.steamgriddb.com/grid/18f8ffdd98b088f3cdb333746af57570.png",
+   "coverThumb": "https://cdn2.steamgriddb.com/thumb/18f8ffdd98b088f3cdb333746af57570.jpg",
    "desc": "",
    "features": [
     "aspect",
@@ -235582,14 +235704,20 @@
    ],
    "runsOnFrom": "release",
    "series": [],
-   "sgdb": {},
+   "sgdb": {
+    "capsule": "https://cdn2.steamgriddb.com/grid/18f8ffdd98b088f3cdb333746af57570.png",
+    "hero": "https://cdn2.steamgriddb.com/hero/60b2149f6bafd1cc9d505496f09160ba.png",
+    "icon": "https://cdn2.steamgriddb.com/icon/efa1dbb2b7d612be36bdb89ccbe848a5.ico",
+    "logo": "https://cdn2.steamgriddb.com/logo/d60d6b7ccc7aaa8147be3af0840ba17b.png",
+    "wide": "https://cdn2.steamgriddb.com/grid/47c4dbc856fdd6e30e60e57bd7c59a35.png"
+   },
    "shots": {
     "original": [],
     "port": []
    },
    "source": "Decomp Buddy",
    "stars": 4,
-   "title": "OutRun 2 SP SDX",
+   "title": "OutRun 2 SP",
    "type": "Recompilation"
   },
   {
@@ -247812,9 +247940,9 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2027-01-01T22:57:04Z",
+   "pushed": "2027-01-01T23:09:48Z",
    "release": {
-    "date": "2027-01-01T20:29:41Z",
+    "date": "2027-01-01T23:09:48Z",
     "pre": true,
     "tag": "beta",
     "url": "https://github.com/chasem-dev/orre-launcher/releases/tag/beta"
@@ -248021,9 +248149,9 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2027-01-01T22:57:04Z",
+   "pushed": "2027-01-01T23:09:48Z",
    "release": {
-    "date": "2027-01-01T20:29:41Z",
+    "date": "2027-01-01T23:09:48Z",
     "pre": true,
     "tag": "beta",
     "url": "https://github.com/chasem-dev/orre-launcher/releases/tag/beta"
@@ -251495,7 +251623,7 @@
    "planned": [],
    "platform": "Game Boy",
    "playable": true,
-   "pushed": "2027-01-01T20:42:05Z",
+   "pushed": "2027-01-01T23:15:23Z",
    "release": {
     "date": "2026-12-31T18:25:11Z",
     "pre": false,
@@ -253917,7 +254045,7 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2026-12-30T20:22:30Z",
+   "pushed": "2027-01-01T23:14:53Z",
    "release": {
     "date": "2026-12-29T01:05:27Z",
     "pre": false,
@@ -254117,7 +254245,7 @@
     "port": []
    },
    "source": "Port Watch",
-   "stars": 255,
+   "stars": 256,
    "title": "Pokemon Black Version",
    "type": "Decompilation"
   },
@@ -256470,7 +256598,7 @@
    "planned": [],
    "platform": "N64",
    "playable": true,
-   "pushed": "2027-01-01T22:24:03Z",
+   "pushed": "2027-01-01T23:20:37Z",
    "release": {
     "date": "2027-01-01T10:31:59Z",
     "pre": true,
@@ -257606,9 +257734,9 @@
    "playable": true,
    "pushed": "2027-01-01T22:45:06.938Z",
    "release": {
-    "date": "2026-12-13T03:18:33.587Z",
+    "date": "2027-01-01T23:18:14.484Z",
     "pre": false,
-    "tag": "Release",
+    "tag": "v9.9.99",
     "url": "https://gitlab.com/rolandhazoto/E-R/-/releases"
    },
    "risk": null,
@@ -264589,58 +264717,6 @@
   },
   {
    "archived": false,
-   "art": [],
-   "cover": "",
-   "coverThumb": "",
-   "desc": "Native PC port of Fire Emblem: Path of Radiance (macOS, Linux, Windows) built from the decompilation. Source only, no game data.",
-   "features": [
-    "aa",
-    "kbm",
-    "mods",
-    "online",
-    "res",
-    "tex"
-   ],
-   "firstSeen": "2027-01-01",
-   "games": [],
-   "genres": [],
-   "hack": "",
-   "k": "cenzo239/radiant-path-the-mad-king",
-   "link": "https://github.com/Cenzo239/radiant-path-the-mad-king",
-   "mirrors": [],
-   "note": "",
-   "nsfw": false,
-   "pcRelease": "",
-   "planned": [],
-   "platform": "GameCube",
-   "playable": true,
-   "pushed": "2027-01-01T21:36:52Z",
-   "release": {
-    "date": "2027-01-01T16:17:21Z",
-    "pre": false,
-    "tag": "v1.0.1",
-    "url": "https://github.com/Cenzo239/radiant-path-the-mad-king/releases/tag/v1.0.1"
-   },
-   "risk": null,
-   "runsOn": [
-    "macOS",
-    "Windows",
-    "Linux"
-   ],
-   "runsOnFrom": "release",
-   "series": [],
-   "sgdb": {},
-   "shots": {
-    "original": [],
-    "port": []
-   },
-   "source": "Decomp Buddy",
-   "stars": 13,
-   "title": "Radiant Path: The Mad King",
-   "type": "Decompilation"
-  },
-  {
-   "archived": false,
    "art": [
     "https://images.igdb.com/igdb/image/upload/t_1080p/scysmt.jpg"
    ],
@@ -267093,7 +267169,7 @@
     ]
    },
    "source": "Port Watch",
-   "stars": 219,
+   "stars": 220,
    "title": "Ratchet & Clank: Tools of Destruction",
    "type": "Recompilation"
   },
@@ -302629,12 +302705,12 @@
    "planned": [],
    "platform": "3DS",
    "playable": true,
-   "pushed": "2027-01-01T00:42:22Z",
+   "pushed": "2027-01-01T23:10:20Z",
    "release": {
-    "date": "2027-01-01T01:03:14Z",
+    "date": "2027-01-01T23:18:49Z",
     "pre": false,
-    "tag": "v0.1.15",
-    "url": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc/releases/tag/v0.1.15"
+    "tag": "v0.1.16",
+    "url": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc/releases/tag/v0.1.16"
    },
    "risk": null,
    "runsOn": [
@@ -305605,7 +305681,8 @@
    "coverThumb": "https://cdn2.steamgriddb.com/thumb/b80c0932cb6f7be27c8d37b4c847a8bd.jpg",
    "desc": "Private self-contained iOS build of Sonic Unleashed Recompiled with DualSense-style touch controls.",
    "features": [
-    "hfr"
+    "hfr",
+    "kbm"
    ],
    "firstSeen": "2026-12-08",
    "games": [],
@@ -305625,7 +305702,7 @@
    "planned": [],
    "platform": "Xbox 360",
    "playable": true,
-   "pushed": "2027-01-01T22:05:55Z",
+   "pushed": "2027-01-01T23:12:41Z",
    "release": {
     "date": "2027-01-01T22:05:15Z",
     "pre": false,
@@ -313539,7 +313616,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 17,
+   "stars": 18,
    "title": "Spyro the Dragon",
    "type": "Recompilation"
   },
@@ -315258,16 +315335,16 @@
    "nsfw": false,
    "pcRelease": "",
    "planned": [
-    "tex"
+    "mods"
    ],
    "platform": "PS2",
    "playable": true,
-   "pushed": "2026-12-31T21:57:24Z",
+   "pushed": "2027-01-01T23:08:35Z",
    "release": {
-    "date": "2026-12-30T17:30:59Z",
+    "date": "2027-01-01T23:08:35Z",
     "pre": false,
-    "tag": "v0.2.0",
-    "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.0"
+    "tag": "v0.2.1",
+    "url": "https://github.com/GiZcesi/OpenTricky/releases/tag/v0.2.1"
    },
    "risk": null,
    "runsOn": [
@@ -330663,7 +330740,7 @@
    "planned": [],
    "platform": "Wii",
    "playable": true,
-   "pushed": "2027-01-01T21:32:40Z",
+   "pushed": "2027-01-01T23:16:41Z",
    "release": {
     "date": "2026-12-30T20:56:01Z",
     "pre": false,
@@ -334264,7 +334341,7 @@
     ]
    },
    "source": "Decomp Buddy",
-   "stars": 41,
+   "stars": 44,
    "title": "Super Mario World 2: Yoshi's Island",
    "type": "Decompilation"
   },
@@ -334705,7 +334782,7 @@
    "planned": [],
    "platform": "SNES",
    "playable": true,
-   "pushed": "2027-01-01T22:49:51Z",
+   "pushed": "2027-01-01T23:13:00Z",
    "release": {
     "date": "2026-12-30T02:59:52Z",
     "pre": true,
@@ -334993,10 +335070,10 @@
    "playable": true,
    "pushed": "2027-01-01T22:48:29Z",
    "release": {
-    "date": "2027-01-01T20:03:33Z",
+    "date": "2027-01-01T23:13:12Z",
     "pre": false,
-    "tag": "v2.2.14",
-    "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.2.14"
+    "tag": "v2.2.15",
+    "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.2.15"
    },
    "risk": null,
    "runsOn": [
@@ -353856,7 +353933,7 @@
    "planned": [],
    "platform": "PS4",
    "playable": true,
-   "pushed": "2027-01-01T23:05:52Z",
+   "pushed": "2027-01-01T23:21:00Z",
    "release": {
     "date": "2026-12-30T21:36:05Z",
     "pre": false,
@@ -356488,7 +356565,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 353,
+   "stars": 354,
    "title": "The Legend of Zelda: A Link to the Past",
    "type": "Recompilation"
   },
@@ -364136,7 +364213,7 @@
     "port": []
    },
    "source": "Awesome Decomp Games",
-   "stars": 390,
+   "stars": 392,
    "title": "The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Oberon)",
    "type": "Recompilation"
   },
@@ -364803,7 +364880,7 @@
    "planned": [],
    "platform": "Game Boy Color",
    "playable": true,
-   "pushed": "2027-01-01T23:07:11Z",
+   "pushed": "2027-01-01T23:19:58Z",
    "release": {
     "date": "2026-12-17T21:45:16Z",
     "pre": false,
@@ -365146,7 +365223,7 @@
    "planned": [],
    "platform": "DS",
    "playable": true,
-   "pushed": "2027-01-01T23:03:29Z",
+   "pushed": "2027-01-01T23:12:24Z",
    "release": {
     "date": "2026-12-31T05:39:57Z",
     "pre": false,
@@ -365183,7 +365260,7 @@
     "port": []
    },
    "source": "Decomp Buddy",
-   "stars": 232,
+   "stars": 233,
    "title": "The Legend of Zelda: Phantom Hourglass",
    "type": "Recompilation"
   },
@@ -366131,7 +366208,7 @@
    "planned": [],
    "platform": "Switch",
    "playable": true,
-   "pushed": "2027-01-01T23:01:52Z",
+   "pushed": "2027-01-01T23:17:24Z",
    "release": {
     "date": "2027-01-01T05:48:11Z",
     "pre": false,
@@ -370510,7 +370587,7 @@
    "planned": [],
    "platform": "GameCube",
    "playable": true,
-   "pushed": "2027-01-01T22:46:18Z",
+   "pushed": "2027-01-01T23:10:41Z",
    "release": {
     "date": "2026-12-30T00:02:06Z",
     "pre": false,
