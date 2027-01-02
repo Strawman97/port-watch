@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:06:55+00:00",
+ "generated": "2027-01-02T13:39:55+00:00",
  "projects": [
   {
    "ai": true,
@@ -893,7 +893,7 @@
    ],
    "pr": "ActRaiser",
    "pre": false,
-   "rel": "v0.12.0",
+   "rel": "v0.12.1",
    "t": "Recompilation"
   },
   {
@@ -1614,23 +1614,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-12-24",
-   "d": "Native Windows static recompilation of All-Pro Football 2K8 (Xbox 360, USA) built with ReXGlue.",
-   "g": "All-Pro Football 2K8",
-   "id": "db:alpinestatic/alpines2k8recomp",
-   "k": "alpinestatic/alpines2k8recomp",
-   "lc": "2026-12-24T03:48:46Z",
-   "p": "Xbox 360",
-   "po": [
-    "Windows"
-   ],
-   "pr": "Alpines2k8Recomp",
-   "pre": false,
-   "rel": "v0.5.0",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2027-01-01",
    "d": "Unofficial native Windows port of Alter Echo (Xbox, 2003), made with XboxXBERecomp. HDR, ray tracing, FSR 3, up to 32:9, modern controls. No game files included.",
@@ -2098,6 +2081,23 @@
    "pre": false,
    "rel": "v0.21.0",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "Native Windows port of Ape Escape 2 (PS2), built from the matching decompilation ae2-decomp. American, European and Japanese discs. Test version: No game files included. Bring your own copy.",
+   "g": "Ape Escape 2",
+   "id": "db:getchuman/ae2-port",
+   "k": "getchuman/ae2-port",
+   "lc": "2027-01-02T04:22:59Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "ae2-port",
+   "pre": true,
+   "rel": "v0.1.0",
+   "t": "Decompilation"
   },
   {
    "ai": true,
@@ -3486,7 +3486,7 @@
    ],
    "pr": "Baroque-SaturnRecomp",
    "pre": false,
-   "rel": "v0.1.21",
+   "rel": "v0.1.22",
    "t": "Recompilation"
   },
   {
@@ -3793,7 +3793,7 @@
    ],
    "pr": "battletech",
    "pre": false,
-   "rel": "v1.3",
+   "rel": "v1.5",
    "t": "Recompilation"
   },
   {
@@ -4250,7 +4250,7 @@
    ],
    "pr": "cosmic-recharged",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.5",
    "t": "Recompilation"
   },
   {
@@ -4782,7 +4782,7 @@
    ],
    "pr": "black-knight-sword-recomp",
    "pre": false,
-   "rel": "v0.1.0",
+   "rel": "v0.2.0",
    "t": "Recompilation"
   },
   {
@@ -5155,6 +5155,24 @@
    "pre": false,
    "rel": "v0.4",
    "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-11-14",
+   "d": "Bloodborne (v1.09) on Windows & Linux with a decompiled C++20 graphics engine & direct Vulkan 1.3 renderer (built on bbport): native GLSL shaders, ~3–5 GB VRAM, draw batching/culling, in-game PC menus, DLSS 4.5 / FSR 4. Bring your own dump.",
+   "g": "Bloodborne",
+   "id": "db:lapothecary/bloodborne-pc-vulkan",
+   "k": "lapothecary/bloodborne-pc-vulkan",
+   "lc": "2026-11-13T11:20:44Z",
+   "p": "PS4",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "bloodborne-pc-vulkan",
+   "pre": false,
+   "rel": "v1.3.8",
+   "t": "Decompilation"
   },
   {
    "ai": false,
@@ -5723,25 +5741,6 @@
    "pr": "BreathOfFire3PCPort",
    "pre": true,
    "rel": "v0.6.5-beta.6",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
-   "at": "2026-12-25",
-   "d": "Breath of Fire III (PlayStation, USA) as a native game for Windows, Linux and Android: widescreen up to 32:9, sharp 3D, smooth motion, touch controls, save states, rewind, Field Guide, randomizer, Archipelago, hacks and translations. Bring your own disc.",
-   "g": "Breath of Fire III",
-   "id": "db:rages4calm/breathoffire3psxrecomp",
-   "k": "rages4calm/breathoffire3psxrecomp",
-   "lc": "2026-12-25T08:25:04Z",
-   "p": "PS1",
-   "po": [
-    "Linux",
-    "Android",
-    "Windows"
-   ],
-   "pr": "BreathOfFire3PSXRecomp",
-   "pre": false,
-   "rel": "v0.1.4",
    "t": "Recompilation"
   },
   {
@@ -7508,6 +7507,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2026-11-02",
+   "d": "Champions of Norrath (PS2, USA SLUS-20565) static recompilation to native PC code, on PS2Recomp's native renderer (bring your own disc)",
+   "g": "Champions of Norrath: Realms of EverQuest",
+   "id": "db:thebozos/championsofnorrath_recomp",
+   "k": "thebozos/championsofnorrath_recomp",
+   "lc": "2027-01-02T00:37:26Z",
+   "p": "PS2",
+   "po": [
+    "Linux"
+   ],
+   "pr": "ChampionsOfNorrath_Recomp",
+   "pre": false,
+   "rel": "v0.1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-11-25",
    "d": "Static recompilation of Chaos Break (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
@@ -7663,7 +7679,7 @@
    ],
    "pr": "SDF_Macross",
    "pre": false,
-   "rel": "v0.1.8",
+   "rel": "v0.1.9",
    "t": "Recompilation"
   },
   {
@@ -12953,7 +12969,7 @@
    ],
    "pr": "Donkey-Kong-NES-PC-Port-by-edremix",
    "pre": false,
-   "rel": "v1.2.1",
+   "rel": "v1.2.2",
    "t": "Recompilation"
   },
   {
@@ -17918,7 +17934,7 @@
    ],
    "pr": "FF6-Macos",
    "pre": true,
-   "rel": "v0.6.62",
+   "rel": "v0.6.66",
    "t": "Recompilation"
   },
   {
@@ -18112,7 +18128,7 @@
    ],
    "pr": "final-fantasy-x-pc",
    "pre": false,
-   "rel": "v0.3.5-alpha",
+   "rel": "v0.3.6-alpha",
    "t": "Decompilation"
   },
   {
@@ -22511,7 +22527,7 @@
    ],
    "pr": "GumshoeNESRecomp",
    "pre": false,
-   "rel": "v1.6.0",
+   "rel": "v1.6.1",
    "t": "Recompilation"
   },
   {
@@ -23542,6 +23558,23 @@
    "pr": "hp5-ootp-x360-port",
    "pre": false,
    "rel": "v0.1.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "Unofficial native Android port of Harry Potter and the Philosopher’s Stone (Xbox PAL) via static recompilation. ARM64, Vulkan 1.1, widescreen, touch and gamepad support. Requires your own Xbox game files.",
+   "g": "Harry Potter and the Philosopher's Stone",
+   "id": "db:antoninoventicinque50-a11y/hpps-xbox-android",
+   "k": "antoninoventicinque50-a11y/hpps-xbox-android",
+   "lc": "2027-01-02T03:22:31Z",
+   "p": "Xbox (original)",
+   "po": [
+    "Android"
+   ],
+   "pr": "HPPS-Xbox-Android",
+   "pre": false,
+   "rel": "v1.0",
    "t": "Recompilation"
   },
   {
@@ -27648,7 +27681,7 @@
    "po": [],
    "pr": "KHFM3DS",
    "pre": true,
-   "rel": "v0.2.0-beta.2",
+   "rel": "v0.3.1-beta.3",
    "t": "Recompilation"
   },
   {
@@ -32609,6 +32642,24 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "",
+   "g": "Mario & Luigi: Dream Team Bros.",
+   "id": "db:joao-rab/mario-luigi-dream-team-recomp",
+   "k": "joao-rab/mario-luigi-dream-team-recomp",
+   "lc": "2026-12-30T18:54:07Z",
+   "p": "3DS",
+   "po": [
+    "Linux",
+    "Windows"
+   ],
+   "pr": "mario-luigi-dream-team-recomp",
+   "pre": false,
+   "rel": "v1.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-12-29",
    "d": "",
@@ -33025,7 +33076,7 @@
    "po": [],
    "pr": "StarRoll-NX",
    "pre": false,
-   "rel": "v0.1.5",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -33596,7 +33647,7 @@
    ],
    "pr": "mvsc2-recomp",
    "pre": false,
-   "rel": "v1.1.6",
+   "rel": "v1.1.7",
    "t": "Recompilation"
   },
   {
@@ -33959,6 +34010,23 @@
   },
   {
    "ai": false,
+   "at": "2026-12-30",
+   "d": "Unofficial native Windows port of Medal of Honor: Rising Sun (GameCube), built from the decompilation. High frame rates, native widescreen, any resolution, full keyboard and mouse and controller support. Bring your own discs.",
+   "g": "Medal of Honor: Rising Sun",
+   "id": "db:kyleckroeger/moh-rising-sun-pc",
+   "k": "kyleckroeger/moh-rising-sun-pc",
+   "lc": "2027-01-01T18:16:22Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "moh-rising-sun-pc",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Decompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-17",
    "d": "",
    "g": "Medal of Honor: Underground",
@@ -34092,7 +34160,7 @@
    ],
    "pr": "MegaMan1NESRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -34214,7 +34282,7 @@
    ],
    "pr": "MegaMan4NESRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -34265,7 +34333,7 @@
    ],
    "pr": "MegaMan6NESRecomp",
    "pre": false,
-   "rel": "v0.3.0",
+   "rel": "v0.3.1",
    "t": "Recompilation"
   },
   {
@@ -35887,6 +35955,21 @@
    "pr": "MC_LA_Recompiled",
    "pre": false,
    "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-09",
+   "d": "Native port of Midnight Club Los Angeles for the Nintendo Switch.",
+   "g": "Midnight Club: Los Angeles",
+   "id": "db:wivi2013/mcla-nx",
+   "k": "wivi2013/mcla-nx",
+   "lc": "2026-11-30T15:58:27Z",
+   "p": "Xbox 360",
+   "po": [],
+   "pr": "mcla-nx",
+   "pre": false,
+   "rel": "Beta-2",
    "t": "Recompilation"
   },
   {
@@ -38016,7 +38099,7 @@
    ],
    "pr": "N2O-Nitrous-Oxide-Recomp",
    "pre": false,
-   "rel": "v0.1.4",
+   "rel": "v0.1.6",
    "t": "Recompilation"
   },
   {
@@ -41641,7 +41724,7 @@
    ],
    "pr": "Color-Splash-NX",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.0.4",
    "t": "Recompilation"
   },
   {
@@ -42941,6 +43024,23 @@
    "pr": "pocket-native",
    "pre": false,
    "rel": "v0.7.5",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "A native C recompilation of Pocky & Rocky 2 with SDL2, OpenGL, and RecompLauncher setup.",
+   "g": "Pocky & Rocky 2",
+   "id": "db:spacefarergames/pockyrocky2recomp",
+   "k": "spacefarergames/pockyrocky2recomp",
+   "lc": "2027-01-02T05:33:42Z",
+   "p": "SNES",
+   "po": [
+    "Windows"
+   ],
+   "pr": "PockyRocky2Recomp",
+   "pre": false,
+   "rel": "v1.0.2",
    "t": "Recompilation"
   },
   {
@@ -44541,6 +44641,23 @@
    "t": "Recompilation"
   },
   {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "Power Rangers: Super Legends (PS2) as a native Nintendo Switch homebrew port, made from your own disc image in the browser",
+   "g": "Power Rangers: Super Legends",
+   "id": "db:orpheus-byte/prsl-nx",
+   "k": "orpheus-byte/prsl-nx",
+   "lc": "2027-01-02T05:11:30Z",
+   "p": "PS2",
+   "po": [
+    "Windows"
+   ],
+   "pr": "prsl-nx",
+   "pre": false,
+   "rel": "v1.0.0",
+   "t": "Recompilation"
+  },
+  {
    "ai": true,
    "at": "2026-12-29",
    "d": "A recomp of the Dreamcast versions of Power Stone 1 and 2 and their VMU programs in one program for PC. Builds from your own game files. Added at the developer's request, 29 Dec 2026.",
@@ -45152,7 +45269,7 @@
    ],
    "pr": "Project.Gotham.Racing.4-Zen",
    "pre": false,
-   "rel": "v1.0.0-beta.9",
+   "rel": "v1.0.0-beta.10",
    "t": "Recompilation"
   },
   {
@@ -45935,24 +46052,6 @@
    "pr": "Quantum-Redshift-Recompiled",
    "pre": false,
    "rel": "0.2.1",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-14",
-   "d": "R: Racing Evolution PS2 recompilation launcher for your own disc",
-   "g": "R: Racing Evolution",
-   "id": "db:pipeknight/r-racing-evolution",
-   "k": "pipeknight/r-racing-evolution",
-   "lc": "2026-12-14T10:59:28Z",
-   "p": "PS2",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "r-racing-evolution",
-   "pre": false,
-   "rel": "v1.0.4",
    "t": "Recompilation"
   },
   {
@@ -48449,7 +48548,7 @@
    ],
    "pr": "Saints-Row-Recomp",
    "pre": true,
-   "rel": "Test",
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -49323,24 +49422,6 @@
    "t": "Recompilation"
   },
   {
-   "ai": false,
-   "at": "2026-12-14",
-   "d": "Sega Rally 2006 PS2 recompilation launcher for your own disc",
-   "g": "Sega Rally 2006",
-   "id": "db:pipeknight/sega-rally-2006",
-   "k": "pipeknight/sega-rally-2006",
-   "lc": "2026-12-14T10:59:47Z",
-   "p": "PS2",
-   "po": [
-    "Linux",
-    "Windows"
-   ],
-   "pr": "sega-rally-2006",
-   "pre": false,
-   "rel": "v1.0.6",
-   "t": "Recompilation"
-  },
-  {
    "ai": true,
    "at": "2026-12-14",
    "d": "Stratos: PC port of Sega Rally for the Saturn",
@@ -50031,6 +50112,16 @@
    "at": "2026-10-26",
    "d": "Shenmue I & II C++ reimplementation/decompilation and tooling",
    "g": "Shenmue I & II",
+   "games": [
+    {
+     "platform": "Dreamcast",
+     "title": "What's Shenmue"
+    },
+    {
+     "platform": "Arcade",
+     "title": "Hang-On"
+    }
+   ],
    "id": "db:lemonhaze420/shenmue",
    "k": "lemonhaze420/shenmue",
    "lc": "2026-11-05T21:34:15Z",
@@ -50040,7 +50131,7 @@
    ],
    "pr": "shenmue",
    "pre": false,
-   "rel": "hangon-39d0af81cbeddb881f3810d33df40bf2db94c95f8bf1bb0047be0d5bddd9e820",
+   "rel": "pc-79c02ea7e7721422a38bb2085125889f4e1b534265d9ed147ea3386fec02954f",
    "t": "Decompilation"
   },
   {
@@ -50182,7 +50273,7 @@
    ],
    "pr": "Masakado",
    "pre": true,
-   "rel": "v0.5.0",
+   "rel": "v0.5.1",
    "t": "Recompilation"
   },
   {
@@ -50217,7 +50308,7 @@
    ],
    "pr": "Dagda",
    "pre": true,
-   "rel": "v0.5.1",
+   "rel": "v0.5.3",
    "t": "Recompilation"
   },
   {
@@ -50442,6 +50533,23 @@
    "pr": "Shinobido-Way-of-the-Ninja-Native-PC-Port",
    "pre": false,
    "rel": "1.6.29",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "Unofficial native PC port of One Piece: Pirates' Carnival (GameCube). No game assets included.",
+   "g": "Shonen Jump's One Piece: Pirates' Carnival",
+   "id": "db:ybgara/onepiece-piratescarnival-pc",
+   "k": "ybgara/onepiece-piratescarnival-pc",
+   "lc": "2027-01-02T07:23:32Z",
+   "p": "GameCube",
+   "po": [
+    "Windows"
+   ],
+   "pr": "OnePiece-PiratesCarnival-PC",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -51722,7 +51830,7 @@
    ],
    "pr": "GiantsRecomp",
    "pre": true,
-   "rel": "v0.12.0-beta.3",
+   "rel": "v0.12.0-beta.4",
    "t": "Recompilation"
   },
   {
@@ -52319,6 +52427,24 @@
   },
   {
    "ai": false,
+   "at": "2027-01-02",
+   "d": "This is a project that will allow the game Solatorobo to be played on PC with widescreen support. And included is a studio that will allow you to edit the game and turn this project into a true remaster!",
+   "g": "Solatorobo: Red the Hunter",
+   "id": "db:kamon-fox/solatorobo-hd-studio-and-pc-port",
+   "k": "kamon-fox/solatorobo-hd-studio-and-pc-port",
+   "lc": "2027-01-02T04:49:47Z",
+   "p": "DS",
+   "po": [
+    "Windows",
+    "Linux"
+   ],
+   "pr": "Solatorobo-HD-Studio-and-PC-Port",
+   "pre": false,
+   "rel": "v1.13.0",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
    "at": "2026-10-19",
    "d": "An open-source .NET remake of the NES version of Solomon's Key with new features, new levels, and an integrated level editor",
    "g": "Solomon's Key",
@@ -52367,6 +52493,25 @@
    "pr": "sonicadvance-nx",
    "pre": false,
    "rel": "v0.1.3",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2026-12-31",
+   "d": "",
+   "g": "Sonic Advance 3",
+   "id": "db:playerzin13mv/sa3-recompiled",
+   "k": "playerzin13mv/sa3-recompiled",
+   "lc": "2027-01-02T01:06:10Z",
+   "p": "GBA",
+   "po": [
+    "Android",
+    "Linux",
+    "macOS"
+   ],
+   "pr": "SA3-Recompiled",
+   "pre": false,
+   "rel": "build-30-1",
    "t": "Recompilation"
   },
   {
@@ -52686,6 +52831,21 @@
    "pr": "sonic-generations-pc",
    "pre": false,
    "rel": "v0.1.17",
+   "t": "Recompilation"
+  },
+  {
+   "ai": false,
+   "at": "2027-01-02",
+   "d": "",
+   "g": "Sonic Heroes",
+   "id": "db:savageforengland-hue/heroesrecomp-ps5",
+   "k": "savageforengland-hue/heroesrecomp-ps5",
+   "lc": "2027-01-01T23:52:53Z",
+   "p": "GameCube",
+   "po": [],
+   "pr": "HeroesRecomp-PS5",
+   "pre": false,
+   "rel": "v1.0.0",
    "t": "Recompilation"
   },
   {
@@ -56579,7 +56739,7 @@
    ],
    "pr": "sm64ds-dx",
    "pre": false,
-   "rel": "v2026.12.31.3",
+   "rel": "v2027.01.02",
    "t": "Recompilation"
   },
   {
@@ -59109,7 +59269,7 @@
    ],
    "pr": "Tenchu-Fatal-Shadows-Recomp",
    "pre": false,
-   "rel": "v0.1.10",
+   "rel": "v0.1.12",
    "t": "Recompilation"
   },
   {
@@ -60041,7 +60201,7 @@
    ],
    "pr": "timesplitters-collection",
    "pre": false,
-   "rel": "v0.1.12-rp5",
+   "rel": "v0.1.14-rp5",
    "t": "Recompilation"
   },
   {
@@ -60300,24 +60460,6 @@
   },
   {
    "ai": true,
-   "at": "2026-12-03",
-   "d": "Native recompilation launcher for TOCA Race Driver 2 on PlayStation 2",
-   "g": "TOCA Race Driver 2",
-   "id": "db:pipeknight/toca-race-driver-2",
-   "k": "pipeknight/toca-race-driver-2",
-   "lc": "2026-12-03T07:29:09Z",
-   "p": "PS2",
-   "po": [
-    "Windows",
-    "Linux"
-   ],
-   "pr": "toca-race-driver-2",
-   "pre": false,
-   "rel": "v1.1.5",
-   "t": "Recompilation"
-  },
-  {
-   "ai": true,
    "at": "2026-12-25",
    "d": "",
    "g": "ToeJam & Earl",
@@ -60414,25 +60556,6 @@
   },
   {
    "ai": false,
-   "at": "2026-12-18",
-   "d": "Windows launcher for Tokyo Xtreme Racer 3. Builds locally from your own PlayStation 2 disc image using ps2-native-recomp.",
-   "g": "tokyo xtreme racer 3",
-   "id": "db:pipeknight/tokyo-xtreme-racer-3",
-   "k": "pipeknight/tokyo-xtreme-racer-3",
-   "lc": "2026-12-18T16:40:32Z",
-   "p": "PS2",
-   "po": [
-    "Windows",
-    "Linux",
-    "macOS"
-   ],
-   "pr": "tokyo-xtreme-racer-3",
-   "pre": false,
-   "rel": "v1.0.5",
-   "t": "Recompilation"
-  },
-  {
-   "ai": false,
    "at": "2026-11-16",
    "d": "Complete matching decompilation of Tokyo Xtreme Racer Advance (GBA): C and assembly that rebuild the cartridge byte for byte, plus a native PC recompiler. No ROM included.",
    "g": "Tokyo Xtreme Racer Advance",
@@ -60448,25 +60571,6 @@
    "pre": false,
    "rel": "v1.1.0",
    "t": "Decompilation"
-  },
-  {
-   "ai": false,
-   "at": "2026-12-18",
-   "d": "Windows launcher for Tokyo Xtreme Racer Zero. Builds locally from your own PlayStation 2 disc image using ps2-native-recomp.",
-   "g": "tokyo xtreme racer zero",
-   "id": "db:pipeknight/tokyo-xtreme-racer-zero",
-   "k": "pipeknight/tokyo-xtreme-racer-zero",
-   "lc": "2026-12-18T13:38:33Z",
-   "p": "PS2",
-   "po": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "pr": "tokyo-xtreme-racer-zero",
-   "pre": false,
-   "rel": "v1.0.5",
-   "t": "Recompilation"
   },
   {
    "ai": false,
@@ -61080,7 +61184,7 @@
    ],
    "pr": "KoharuRecompiler",
    "pre": true,
-   "rel": "v1.1.0-beta.5",
+   "rel": "v1.1.0-beta.8",
    "t": "Recompilation"
   },
   {
@@ -63815,7 +63919,7 @@
    ],
    "pr": "wangan-midnight",
    "pre": false,
-   "rel": "v1.0.2",
+   "rel": "v1.1.0",
    "t": "Recompilation"
   },
   {
@@ -66434,7 +66538,7 @@
    ],
    "pr": "CraftedRecomp",
    "pre": false,
-   "rel": "v0.4.7",
+   "rel": "v0.4.8",
    "t": "Recompilation"
   },
   {
@@ -66638,7 +66742,7 @@
    ],
    "pr": "YuGiOh_The_Duelists_Of_The_Roses_Recomp",
    "pre": false,
-   "rel": "v0.2.3",
+   "rel": "v0.2.5",
    "t": "Recompilation"
   },
   {
